@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/top-10-cng-cars-oct-2026-ertiga-dzire-wagonr-victoris-brezza-punc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:00:53+00:00</news:publication_date>
+      <news:title>Top 10 CNG Cars Oct 2026 - Ertiga, Dzire, WagonR, Victoris, Brezza, Punch, Nexon, EECO</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/maruti-ertiga-cng-sales-new.jpeg</image:loc>
+      <image:title>Top 10 CNG Cars Oct 2026 - Ertiga, Dzire, WagonR, Victoris, Brezza, Punch, Nexon, EECO</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/honda-alpha-ev-to-bring-multiple-charging-networks-into-one-app-e/</loc>
     <news:news>
       <news:publication>
@@ -735,51 +750,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/toyota_hycross_facelift_changes_7af22cbf80.webp</image:loc>
       <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-for-india-revealed-from-teaser-video-ahe/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:35:40+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/alpha_ev_revealed_featured_75af080e69.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-adventure-touring-motorcycle-launched/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:32:48+00:00</news:publication_date>
-      <news:title>Royal Enfield Himalayan 750 Adventure Touring Motorcycle Launched In India At Rs. 4.89 Lakh</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan_750_launched_india_motoverse_featured_a8f9108b95.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750 Adventure Touring Motorcycle Launched In India At Rs. 4.89 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-india-launch-price-rs-489-lakh-bookin/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:17:59+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-royal-enfield-himalayan-750-launch-price-22.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
