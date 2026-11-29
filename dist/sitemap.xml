@@ -3,39 +3,139 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-11-29T10:43:44Z</lastmod>
+    <lastmod>2026-11-29T15:06:15Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-11-29T10:43:44Z</lastmod>
+    <lastmod>2026-11-29T15:06:15Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-11-29T10:43:44Z</lastmod>
+    <lastmod>2026-11-29T15:06:15Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-11-29T10:43:44Z</lastmod>
+    <lastmod>2026-11-29T15:06:15Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-11-29T10:43:44Z</lastmod>
+    <lastmod>2026-11-29T15:06:15Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-11-29T10:43:44Z</lastmod>
+    <lastmod>2026-11-29T15:06:15Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-ev-to-bring-multiple-charging-networks-into-one-app-e/</loc>
+    <lastmod>2026-11-29T13:57:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Honda_Alpha_EV_Charging_Made_Simple_Featured_964b14674b.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-alpha-ev-to-bring-multiple-charging-networks-into-one-app-e/</loc>
+    <lastmod>2026-11-29T13:57:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Honda_Alpha_EV_Charging_Made_Simple_Featured_964b14674b.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/ducati-desertx-v2-launched-at-rs-1999-lakh-new-engine-frame-and-m/</loc>
+    <lastmod>2026-11-29T13:30:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2026_ducati_desert_x_v2_adventure_bike_launched_india_featured_3e215862e9.webp</image:loc>
+      <image:title>Ducati DesertX V2 Launched At Rs 19.99 Lakh: New Engine, Frame And More Off-Road Focus</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/ducati-desertx-v2-launched-at-rs-1999-lakh-new-engine-frame-and-m/</loc>
+    <lastmod>2026-11-29T13:30:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2026_ducati_desert_x_v2_adventure_bike_launched_india_featured_3e215862e9.webp</image:loc>
+      <image:title>Ducati DesertX V2 Launched At Rs 19.99 Lakh: New Engine, Frame And More Off-Road Focus</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hiding-number-plates-to-dodge-toll-pay-five-times-the-toll-nitin-/</loc>
+    <lastmod>2026-11-29T12:50:50+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/government_warns_motorists_evading_barrier_free_toll_featured_d940378c74.webp</image:loc>
+      <image:title>Hiding Number Plates To Dodge Toll? Pay Five Times The Toll, Nitin Gadkari&#x27;s Transport Department Warns Evaders</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hiding-number-plates-to-dodge-toll-pay-five-times-the-toll-nitin-/</loc>
+    <lastmod>2026-11-29T12:50:50+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/government_warns_motorists_evading_barrier_free_toll_featured_d940378c74.webp</image:loc>
+      <image:title>Hiding Number Plates To Dodge Toll? Pay Five Times The Toll, Nitin Gadkari&#x27;s Transport Department Warns Evaders</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/best-retro-motorcycles-under-rs-3-lakh-in-india-options-worth-con/</loc>
+    <lastmod>2026-11-29T11:30:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/triumph-bonneville-t40-side.jpeg</image:loc>
+      <image:title>Best Retro Motorcycles Under Rs. 3 Lakh In India: Options Worth Considering</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/best-retro-motorcycles-under-rs-3-lakh-in-india-options-worth-con/</loc>
+    <lastmod>2026-11-29T11:30:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/triumph-bonneville-t40-side.jpeg</image:loc>
+      <image:title>Best Retro Motorcycles Under Rs. 3 Lakh In India: Options Worth Considering</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/indian-govt-debunks-volkswagens-claim-says-mercedes-hyundai-paid-/</loc>
+    <lastmod>2026-11-29T11:06:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/indian_government_disputes_volkswagen_import_duty_allegation_mercedes_hyundai_featured_70b6024df4.webp</image:loc>
+      <image:title>Indian Govt Debunks Volkswagen&#x27;s Claim; Says Mercedes, Hyundai Paid Import Duty Correctly</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/indian-govt-debunks-volkswagens-claim-says-mercedes-hyundai-paid-/</loc>
+    <lastmod>2026-11-29T11:06:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/indian_government_disputes_volkswagen_import_duty_allegation_mercedes_hyundai_featured_70b6024df4.webp</image:loc>
+      <image:title>Indian Govt Debunks Volkswagen&#x27;s Claim; Says Mercedes, Hyundai Paid Import Duty Correctly</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/royal-enfield-himalayan-750s-official-tvc-out-deliveries-expected/</loc>
@@ -2935,106 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/05/Maruti-Victoris-10.jpg</image:loc>
       <image:title>Maruti Suzuki Increases Car Prices For The 4th Time Due To Rising Costs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/40-air-pollution-caused-by-fossil-fuels-need-to-move-to-biofuels-/</loc>
-    <lastmod>2026-11-25T05:10:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_fossil_fuels_pollution_ee41fc632c.webp</image:loc>
-      <image:title>40% Air Pollution Caused By Fossil Fuels, Need To Move To BioFuels: Gadkari</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/40-air-pollution-caused-by-fossil-fuels-need-to-move-to-biofuels-/</loc>
-    <lastmod>2026-11-25T05:10:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_fossil_fuels_pollution_ee41fc632c.webp</image:loc>
-      <image:title>40% Air Pollution Caused By Fossil Fuels, Need To Move To BioFuels: Gadkari</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/skoda-peaq-scores-5-stars-in-euro-ncap-crash-tests/</loc>
-    <lastmod>2026-11-25T04:30:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/skoda_peaq_euro_ncap_rating_362daf02c6.webp</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/skoda-peaq-scores-5-stars-in-euro-ncap-crash-tests/</loc>
-    <lastmod>2026-11-25T04:30:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/skoda_peaq_euro_ncap_rating_362daf02c6.webp</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/next-gen-rexton-suv-teased-with-jeep-range-rover-design-cues/</loc>
-    <lastmod>2026-11-25T04:00:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Next-Gen-KGM-Rexton.jpg</image:loc>
-      <image:title>Next Gen Rexton SUV Teased With Jeep &amp; Range Rover Design Cues</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/next-gen-rexton-suv-teased-with-jeep-range-rover-design-cues/</loc>
-    <lastmod>2026-11-25T04:00:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Next-Gen-KGM-Rexton.jpg</image:loc>
-      <image:title>Next Gen Rexton SUV Teased With Jeep &amp; Range Rover Design Cues</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/suzuki-access-rejigged-1-variant-1-colour-discontinued-1-new-colo/</loc>
-    <lastmod>2026-11-25T03:47:29+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/03/new-suzuki-access-blue-abs-2.jpeg</image:loc>
-      <image:title>Suzuki Access Rejigged - 1 Variant, 1 Colour Discontinued; 1 New Colour</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/suzuki-access-rejigged-1-variant-1-colour-discontinued-1-new-colo/</loc>
-    <lastmod>2026-11-25T03:47:29+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/03/new-suzuki-access-blue-abs-2.jpeg</image:loc>
-      <image:title>Suzuki Access Rejigged - 1 Variant, 1 Colour Discontinued; 1 New Colour</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-hyundai-creta-n-line-spied-testing-for-the-first-time-details/</loc>
-    <lastmod>2026-11-25T03:36:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-hyundai-creta-n-line-spied-for-the-first-time-4.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-hyundai-creta-n-line-spied-testing-for-the-first-time-details/</loc>
-    <lastmod>2026-11-25T03:36:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-hyundai-creta-n-line-spied-for-the-first-time-4.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
