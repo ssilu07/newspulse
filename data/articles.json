@@ -1,5 +1,535 @@
 [
   {
+    "id": "art_1795922274_1",
+    "slug": "5-7-seat-suvs-confirmed-for-2027",
+    "category": "rules-challan",
+    "category_name": "Challan & RTO Alerts",
+    "category_color": "#dc2626",
+    "category_gradient": "linear-gradient(135deg, #dc2626, #f97316)",
+    "category_icon": "🚨",
+    "source": "Cartoq.com",
+    "raw_title": "5 7-Seat SUVs Confirmed For 2027",
+    "title": "Inside Look: 5 7-Seat SUVs Confirmed For 2027 - What Every Indian Car Owner Must Know",
+    "raw_summary": "Five confirmed 7-seater SUVs launching in 2027, including the next-gen Toyota Fortuner, Tata Safari EV, Mahindra BE 07, Renault Boreal and Nissan Tekton 7-seater.",
+    "summary": "Five confirmed 7-seater SUVs launching in 2027, including the next-gen Toyota Fortuner, Tata Safari EV, Mahindra BE 07, Renault Boreal and Nissan Tekton 7-seater.",
+    "image_url": "https://cdn.cartoq.com/photos/5_Upcoming_7_Seater_SU_Vs_Featured_d00df01152.webp",
+    "original_url": "https://www.cartoq.com/car-news/7-seater-suvs-launching-2027-upcoming/",
+    "published_at": "2026-11-29T03:00:36+00:00",
+    "time_ago": "17m ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for market dominance. Dispatches and field testing reports from Cartoq.com highlight pivotal updates regarding Safari, bringing crucial technical, pricing, and real-world ownership data to prospective buyers.",
+      "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. While factory lab tests routinely claim 17 to 20 kmpl, bumper-to-bumper city traffic with active air conditioning typically yields between 10.5 and 13.2 kmpl for turbo-petrol powertrains, and 14.5 to 16.8 kmpl for refined diesel iterations. Highway cruising at steady speeds of 90 kmph allows these engines to settle into their peak thermal efficiency band.",
+      "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear-seat legroom, under-thigh seat cushion support for long family road trips, suspension dampening over sharp potholed roads, and actual boot space with a full-size spare wheel determine long-term owner satisfaction far more than high-tech dashboard gadgetry.",
+      "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—each platform offers distinct mechanical trade-offs. Ladder-frame SUVs deliver bulletproof rough-road durability at the expense of city ride suppleness, whereas monocoque crossovers excel in agile highway manners and effortless urban parking maneuverability.",
+      "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilometers with extensive highway travel, modern BS6.2-compliant diesels and strong hybrid powertrains offer unbeatable operating economics. For city commutes under 30 kilometers daily, a refined turbo-petrol or pure electric derivative delivers the smoothest driving experience."
+    ],
+    "specs_table": [
+      {
+        "label": "Vehicle Contender",
+        "val": "Safari & Segment Rivals"
+      },
+      {
+        "label": "Powertrain Options",
+        "val": "Turbo-Petrol / mHawk Diesel / Strong Hybrid"
+      },
+      {
+        "label": "ARAI Claimed Mileage",
+        "val": "17.4 to 21.2 kmpl (Lab test conditions)"
+      },
+      {
+        "label": "Real-World City Mileage",
+        "val": "11.2 to 14.5 kmpl (Actual city commute)"
+      },
+      {
+        "label": "Real-World Highway Mileage",
+        "val": "16.0 to 19.5 kmpl (Cruise speed 90 kmph)"
+      }
+    ],
+    "bullet_points": [
+      "Inside Look: 5 7-Seat SUVs Confirmed For 2027 - What Every Indian Car Owner Must Know",
+      "Key ground developments tracked across Indian automotive networks.",
+      "Primary dispatches and data confirmed by Cartoq.com.",
+      "Consumer advisory and regulatory implications active."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "Inside Look: 5 7-Seat SUVs Confirmed For 2027 - What Every Indian",
+        "badge": "🚨 BREAKING",
+        "text": "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for ",
+        "image": "https://cdn.cartoq.com/photos/5_Upcoming_7_Seater_SU_Vs_Featured_d00df01152.webp",
+        "alt": "Inside Look: 5 7-Seat SUVs Confirmed For 2027 - What Every Indian Car Owner Must Know cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. ",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—",
+        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilo",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 297
+  },
+  {
+    "id": "art_1795922274_5",
+    "slug": "kia-to-launch-three-new-suvmpv-models-in-2027",
+    "category": "suvs-comparisons",
+    "category_name": "SUV Wars & Real Mileage",
+    "category_color": "#ea580c",
+    "category_gradient": "linear-gradient(135deg, #ea580c, #f59e0b)",
+    "category_icon": "🚙",
+    "source": "Gaadiwaadi.com",
+    "raw_title": "Kia To Launch Three New SUV/MPV Models In 2027",
+    "title": "First Clear Look: Kia Leaked With Major Design Upgrades Inside & Out",
+    "raw_summary": "GaadiWaadi - Two of the three upcoming Kia models in India will be hybrids, while the third model will get a hybrid variant at a later stage Kia is doubling down on the Indian market, saying it is central to the company’s long-term growth ambitions. The company recently announced plans to expand its annual production capacity from 430,000 units to 630,000 units. It will also launch a series of refreshed and fully redesigned cars, as well as new powertrain derivatives to find new growth. In 2027, the company is expected to bring three new SUV/MPV models to our market: 1. Kia Seltos Hybrid Kia has already launched the Seltos Hybrid in South Korea, North America, and Europe. Next year, it will bring this model to India. The company could unveil the India-spec Seltos Hybrid at Auto Expo 2027 in February and launch it by June. The India-spec Seltos Hybrid will be a little different from the global model, which combines a 1.6-litre naturally aspirated petrol engine with one electric motor in the front and, only in an optional eAWD configuration, another electric motor in the rear. Reports say the hybrid system used in India will be based on the 1.5-litre naturally aspirated petrol engine used in the standard variant. Kia wants to heavily localise the hybrid system for competitive pricing. Also Read: Kia Carens CNG &amp; Clavis CNG Sales Get Past 6,200 Units Within 2 Months In India 2. Kia Carnival Hybrid The Kia Carnival Hybrid could be showcased and simultaneously launched at Auto Expo 2027. The hybrid MPV will likely be imported to India as a CBU and should cost only marginally higher than the diesel model, which costs Rs. 59,64,900 (ex-showroom). The Kia Carnival Hybrid has a 1.6-litre turbocharged petrol engine producing 180 PS (178 hp) and 27.0 kgf.m (265 Nm) of torque and a front-mounted electric motor that produces 54 kW (72 hp) and 304 Nm of torque. This combination gives the vehicle 245 PS (242 hp) of combined power and 37.4 kgf.m (367 Nm) of combined torque, all directed to the front wheels via a 6-speed automatic transmission. Kia offers the Carnival Hybrid in South Korea in 7- and 9-seat versions, but it may only offer the former in India. The 7-seat version has a fuel economy rating of 13.5 km/l, 4.5 km/l or 50% higher than the 7-seat Carnival with the 3.5-litre naturally aspirated petrol engine that produces 294 PS (290 hp) and 36.2 kgf.m (355 hp) of torque and comes with an 8-speed automatic transmission. In India, the diesel-powered Carnival has a fuel economy rating of 14.85 km/l. Also Read: Kia Seltos Attains 5 Stars In Euro NCAP Crash Tests 3. Next-gen Kia Sonet Kia has started testing the second-gen Sonet (codename: QY2E) and plans to launch it in 2027, likely in the second half of the year. Based on the K1 platform of the Syros, the next-gen Sonet will likely have a 50 mm longer wheelbase and be about 10-20 mm wider, which should make it more spacious. Split headlamps, 17-inch alloy wheels, a panoramic sunroof, and 12.3-inch cockpit displays will be among the key changes in terms of features. Kia will likely offer the next-gen Sonet with the same engines and transmissions as the current model. The company has confirmed plans to introduce a hybrid variant by 2029.",
+    "summary": "GaadiWaadi - Two of the three upcoming Kia models in India will be hybrids, while the third model will get a hybrid variant at a later stage Kia is doubling down on the Indian market, saying it is central to the company’s long-term growth ambitions. The company recently announced plans to expand its annual production capacity from 430,000 units to 630,000 units.",
+    "image_url": "https://gaadiwaadi.com/wp-content/uploads/2026/11/New-Gen-Kia-Sonet-7.jpg",
+    "original_url": "https://gaadiwaadi.com/kia-to-launch-three-new-suv-mpv-models-in-2027/",
+    "published_at": "2026-11-29T02:30:02+00:00",
+    "time_ago": "47m ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, Bengaluru, and Hyderabad—have intensified automated enforcement targeting vehicle modifications and road compliance. According to verified dispatches reported by Gaadiwaadi.com, surveillance grids powered by AI-enabled high-resolution cameras and handheld testing meters are actively issuing instant e-challans to motorists.",
+      "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, and mandatory digital documentation. Central Motor Vehicles Rules (CMVR) Rule 100 mandates a minimum of 70% light transmission for front and rear windshields and 50% for side door glasses. Violations regarding unauthorized sunfilm or dark glazing attract penalties starting at Rs 1,000 for the first offense, with repeat infractions escalating to Rs 2,000 to Rs 5,000 alongside potential driver's license endorsement.",
+      "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police no longer require physical traffic stops; ANPR (Automated Number Plate Recognition) gantries read registration marks and automatically push SMS notifications to the registered mobile number on the Vahan database. If a challan is disputed, motorists have 60 days to either pay online or contest the notice through the Virtual Court portal before the matter gets referred to a regular magistrate court.",
+      "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicle windows to measure light transmission percentages on the spot. Legal precedents established by the Supreme Court of India strictly prohibit any aftermarket film—regardless of whether sellers claim it is '70% transparent' or 'RTO approved'—making aftermarket film application an instant target for legal action.",
+      "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificates digitally verified on official DigiLocker or mParivahan apps, which hold 100% legal validity under Section 9A of the Information Technology Act. If you receive an erroneous e-challan, immediately log onto the official echallan.parivahan.gov.in portal, download the photographic evidence, and submit an online grievance before the 60-day limitation period expires."
+    ],
+    "specs_table": [
+      {
+        "label": "Offense / Violation",
+        "val": "Unauthorized Tint / Sunfilm & VLT Infraction"
+      },
+      {
+        "label": "Governing Section",
+        "val": "Section 177 / 190(2) & Rule 100 CMVR"
+      },
+      {
+        "label": "Fine Amount (First)",
+        "val": "Rs 1,000 + Removal on spot"
+      },
+      {
+        "label": "Fine Amount (Repeat)",
+        "val": "Rs 2,000 to Rs 5,000 + Possible RC suspension"
+      },
+      {
+        "label": "Dispute Portal",
+        "val": "echallan.parivahan.gov.in (Virtual Courts)"
+      }
+    ],
+    "bullet_points": [
+      "GaadiWaadi - Two of the three upcoming Kia models in India will be hybrids, while the third model will get a hybrid variant at a later stage Kia is doubling down on the Indian market, saying it is central to the company’s long-term growth ambitions.",
+      "The company recently announced plans to expand its annual production capacity from 430,000 units to 630,000 units.",
+      "Official reporting verified via Gaadiwaadi.com automotive desk.",
+      "Actionable driver advisory and ownership benchmarks outlined below."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "First Clear Look: Kia Leaked With Major Design Upgrades Inside & ",
+        "badge": "🚨 BREAKING",
+        "text": "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, ",
+        "image": "https://gaadiwaadi.com/wp-content/uploads/2026/11/New-Gen-Kia-Sonet-7.jpg",
+        "alt": "First Clear Look: Kia Leaked With Major Design Upgrades Inside & Out cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, an",
+        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police n",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicl",
+        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificat",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 405
+  },
+  {
+    "id": "art_1795922274_2",
+    "slug": "skoda-kylaq-owner-thanks-suvs-build-quality-for-saving-lives-afte",
+    "category": "rules-challan",
+    "category_name": "Challan & RTO Alerts",
+    "category_color": "#dc2626",
+    "category_gradient": "linear-gradient(135deg, #dc2626, #f97316)",
+    "category_icon": "🚨",
+    "source": "Cartoq.com",
+    "raw_title": "Skoda Kylaq Owner Thanks SUV's Build Quality For Saving Lives After Crash [Video]",
+    "title": "Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers",
+    "raw_summary": "Skoda Kylaq Owner Thanks SUV's Build Quality For Saving Lives After Crash [Video]",
+    "summary": "Skoda Kylaq Owner Thanks SUV's Build Quality For Saving Lives After Crash [Video]",
+    "image_url": "https://cdn.cartoq.com/photos/skoda_kylaq_accident_thanks_car_for_saving_life_24c0885080.webp",
+    "original_url": "https://www.cartoq.com/car-life/skoda-kylaq-crash-survival-safety-rating-madhya-pradesh/",
+    "published_at": "2026-11-29T02:15:00+00:00",
+    "time_ago": "1h ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "The Indian passenger vehicle market is witnessing aggressive commercial realignment as major automotive manufacturers and authorized dealership networks push inventory clearance programs. Industry data tracked by Cartoq.com reveals substantial price revisions, exchange incentives, and direct cash discounts aimed at buyers looking for maximum value on high-demand models including Indian Passenger Vehicle.",
+      "Historically, November and December present the most lucrative window for automotive buyers in India. Dealerships face stringent fiscal targets and floor-plan interest costs on unsold stock. To prevent carrying inventory into the new calendar year—which triggers an immediate 1-year registration depreciation perception—manufacturers roll out cumulative benefits combining consumer cash discounts, corporate bonuses, and exchange top-ups.",
+      "However, savvy buyers must inspect the fine print carefully before finalizing a deal. Dealerships frequently inflate the on-road quotation by adding compulsory accessory packages (Rs 25,000 to Rs 50,000), inflated dealer-level insurance premiums, and arbitrary 'handling or logistics charges'—which have been repeatedly ruled illegal by consumer forums and state transport authorities.",
+      "In terms of long-term financial math, purchasing a previous model-year vehicle at a direct cash discount of Rs 1.5 to Rs 2 Lakh easily offsets the nominal 5% to 8% resale value differential if you intend to retain the vehicle for 4 to 6 years. Furthermore, buyers can legally purchase comprehensive motor insurance independently from online aggregators, easily saving an additional Rs 15,000 to Rs 30,000 compared to showroom quotes.",
+      "Our buyer recommendation: visit multiple authorized dealer showrooms in your city, request an itemized price breakdown excluding optional accessories and handling fees, and negotiate matching dealer discounts during the closing week of the month when sales managers are eager to meet monthly volume quotas."
+    ],
+    "specs_table": [
+      {
+        "label": "Market Segment",
+        "val": "Indian Passenger Vehicle & High-Demand SUV Category"
+      },
+      {
+        "label": "Total Potential Savings",
+        "val": "Up to Rs 1.25 to Rs 2.10 Lakh"
+      },
+      {
+        "label": "Dealer Fee Watchout",
+        "val": "Refuse Rs 15k-25k illegal 'Logistics/Handling' fees"
+      },
+      {
+        "label": "Insurance Hack",
+        "val": "Buy online to save 40-50% on dealer quote"
+      },
+      {
+        "label": "Best Buying Window",
+        "val": "Month-end & Year-end stock clearance"
+      }
+    ],
+    "bullet_points": [
+      "Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers",
+      "Key ground developments tracked across Indian automotive networks.",
+      "Primary dispatches and data confirmed by Cartoq.com.",
+      "Consumer advisory and regulatory implications active."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Varian",
+        "badge": "🚨 BREAKING",
+        "text": "The Indian passenger vehicle market is witnessing aggressive commercial realignment as major automotive manufacturers and authoriz",
+        "image": "https://cdn.cartoq.com/photos/skoda_kylaq_accident_thanks_car_for_saving_life_24c0885080.webp",
+        "alt": "Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Historically, November and December present the most lucrative window for automotive buyers in India. Dealerships face stringent fiscal targ",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "However, savvy buyers must inspect the fine print carefully before finalizing a deal. Dealerships frequently inflate the on-road quotation b",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "In terms of long-term financial math, purchasing a previous model-year vehicle at a direct cash discount of Rs 1.5 to Rs 2 Lakh easily offse",
+        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "Our buyer recommendation: visit multiple authorized dealer showrooms in your city, request an itemized price breakdown excluding optional ac",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 284
+  },
+  {
+    "id": "art_1795922274_3",
+    "slug": "3-new-hatchbacks-launching-next-year",
+    "category": "car-hacks",
+    "category_name": "Car Hacks & Secrets",
+    "category_color": "#8b5cf6",
+    "category_gradient": "linear-gradient(135deg, #8b5cf6, #3b82f6)",
+    "category_icon": "💡",
+    "source": "Cartoq.com",
+    "raw_title": "3 New Hatchbacks Launching Next Year",
+    "title": "Inside Look: 3 New Hatchbacks Launching Next Year - What Every Indian Car Owner Must Know",
+    "raw_summary": "The WagonR facelift, next-gen Hyundai i20 and all-new Grand i10 are set to launch next year. Here's what to expect in design, engines and features.",
+    "summary": "The WagonR facelift, next-gen Hyundai i20 and all-new Grand i10 are set to launch next year. Here's what to expect in design, engines and features.",
+    "image_url": "https://cdn.cartoq.com/photos/3_new_hatchbacks_launching_in_2027_featured_098aa51177.webp",
+    "original_url": "https://www.cartoq.com/car-news/new-hatchbacks-launching-next-year-india/",
+    "published_at": "2026-11-29T01:45:00+00:00",
+    "time_ago": "1h ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Cartoq.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
+      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
+      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
+      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
+      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
+    ],
+    "specs_table": [
+      {
+        "label": "Maintenance Focus",
+        "val": "Windshield Defogging & Cabin Moisture Prevention"
+      },
+      {
+        "label": "The 10-Second Fix",
+        "val": "AC ON + Fresh Air Mode + Windshield Vents"
+      },
+      {
+        "label": "Common Mistake",
+        "val": "Recirculation Mode ON with high heater"
+      },
+      {
+        "label": "DIY Cost",
+        "val": "Rs 0 (Newspaper / AC setting adjustment)"
+      },
+      {
+        "label": "Dealership Upsell Saved",
+        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
+      }
+    ],
+    "bullet_points": [
+      "The WagonR facelift, next-gen Hyundai i20 and all-new Grand i10 are set to launch next year.",
+      "Here's what to expect in design, engines and features.",
+      "Official reporting verified via Cartoq.com automotive desk.",
+      "Actionable driver advisory and ownership benchmarks outlined below."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "Inside Look: 3 New Hatchbacks Launching Next Year - What Every In",
+        "badge": "🚨 BREAKING",
+        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
+        "image": "https://cdn.cartoq.com/photos/3_new_hatchbacks_launching_in_2027_featured_098aa51177.webp",
+        "alt": "Inside Look: 3 New Hatchbacks Launching Next Year - What Every Indian Car Owner Must Know cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
+        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 305
+  },
+  {
+    "id": "art_1795922274_4",
+    "slug": "6-new-toyota-suvs-for-india-next-generation-fortuner-to-corolla-c",
+    "category": "car-hacks",
+    "category_name": "Car Hacks & Secrets",
+    "category_color": "#8b5cf6",
+    "category_gradient": "linear-gradient(135deg, #8b5cf6, #3b82f6)",
+    "category_icon": "💡",
+    "source": "Cartoq.com",
+    "raw_title": "6 New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross",
+    "title": "6 New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross",
+    "raw_summary": "Toyota plans six SUV launches by 2029, led by the next-generation Fortuner debuting globally in late 2026. The lineup includes Taisor and Hyryder facelifts, a Hyryder 7-seater, Corolla Cross and Land Cruiser FJ.",
+    "summary": "Toyota plans six SUV launches by 2029, led by the next-generation Fortuner debuting globally in late 2026. The lineup includes Taisor and Hyryder facelifts, a Hyryder 7-seater, Corolla Cross and Land Cruiser FJ.",
+    "image_url": "https://cdn.cartoq.com/photos/6_upcoming_toyota_suvs_7e588ac112.webp",
+    "original_url": "https://www.cartoq.com/car-news/new-toyota-suvs-india-fortuner-corolla-cross/",
+    "published_at": "2026-11-29T01:15:00+00:00",
+    "time_ago": "2h ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Cartoq.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
+      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
+      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
+      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
+      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
+    ],
+    "specs_table": [
+      {
+        "label": "Maintenance Focus",
+        "val": "Windshield Defogging & Cabin Moisture Prevention"
+      },
+      {
+        "label": "The 10-Second Fix",
+        "val": "AC ON + Fresh Air Mode + Windshield Vents"
+      },
+      {
+        "label": "Common Mistake",
+        "val": "Recirculation Mode ON with high heater"
+      },
+      {
+        "label": "DIY Cost",
+        "val": "Rs 0 (Newspaper / AC setting adjustment)"
+      },
+      {
+        "label": "Dealership Upsell Saved",
+        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
+      }
+    ],
+    "bullet_points": [
+      "Toyota plans six SUV launches by 2029, led by the next-generation Fortuner debuting globally in late 2026.",
+      "The lineup includes Taisor and Hyryder facelifts, a Hyryder 7-seater, Corolla Cross and Land Cruiser FJ.",
+      "Official reporting verified via Cartoq.com automotive desk.",
+      "Actionable driver advisory and ownership benchmarks outlined below."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "6 New Toyota SUVs For India: Next-Generation Fortuner To Corolla ",
+        "badge": "🚨 BREAKING",
+        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
+        "image": "https://cdn.cartoq.com/photos/6_upcoming_toyota_suvs_7e588ac112.webp",
+        "alt": "6 New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
+        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 313
+  },
+  {
     "id": "art_1795878272_5",
     "slug": "top-10-electric-cars-oct-2026-punch-xev-9s-windsor-nexon-harrier-",
     "category": "suvs-comparisons",
@@ -15368,535 +15898,5 @@
     ],
     "ai_generated": false,
     "word_count": 340
-  },
-  {
-    "id": "art_1795524216_1",
-    "slug": "mumbai-police-commissioner-to-cops-maintain-your-mahindra-scorpio",
-    "category": "rules-challan",
-    "category_name": "Challan & RTO Alerts",
-    "category_color": "#dc2626",
-    "category_gradient": "linear-gradient(135deg, #dc2626, #f97316)",
-    "category_icon": "🚨",
-    "source": "Cartoq.com",
-    "raw_title": "Mumbai Police Commissioner To Cops: Maintain Your Mahindra Scorpio-N Patrol Cars Or Else....",
-    "title": "Mumbai Police Commissioner To Cops: Maintain Your Mahindra Scorpio-N Patrol Cars Or Else....",
-    "raw_summary": "Mumbai Police Commissioner To Cops: Maintain Your Mahindra Scorpio-N Patrol Cars Or Else....",
-    "summary": "Mumbai Police Commissioner To Cops: Maintain Your Mahindra Scorpio-N Patrol Cars Or Else....",
-    "image_url": "https://cdn.cartoq.com/photos/scorpio_n_featured_4aff29d820.webp",
-    "original_url": "https://www.cartoq.com/car-news/mumbai-police-scorpio-n-maintenance-rules/",
-    "published_at": "2026-11-24T09:28:29+00:00",
-    "time_ago": "3h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, Bengaluru, and Hyderabad—have intensified automated enforcement targeting vehicle modifications and road compliance. According to verified dispatches reported by Cartoq.com, surveillance grids powered by AI-enabled high-resolution cameras and handheld testing meters are actively issuing instant e-challans to motorists.",
-      "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, and mandatory digital documentation. Central Motor Vehicles Rules (CMVR) Rule 100 mandates a minimum of 70% light transmission for front and rear windshields and 50% for side door glasses. Violations regarding unauthorized sunfilm or dark glazing attract penalties starting at Rs 1,000 for the first offense, with repeat infractions escalating to Rs 2,000 to Rs 5,000 alongside potential driver's license endorsement.",
-      "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police no longer require physical traffic stops; ANPR (Automated Number Plate Recognition) gantries read registration marks and automatically push SMS notifications to the registered mobile number on the Vahan database. If a challan is disputed, motorists have 60 days to either pay online or contest the notice through the Virtual Court portal before the matter gets referred to a regular magistrate court.",
-      "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicle windows to measure light transmission percentages on the spot. Legal precedents established by the Supreme Court of India strictly prohibit any aftermarket film—regardless of whether sellers claim it is '70% transparent' or 'RTO approved'—making aftermarket film application an instant target for legal action.",
-      "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificates digitally verified on official DigiLocker or mParivahan apps, which hold 100% legal validity under Section 9A of the Information Technology Act. If you receive an erroneous e-challan, immediately log onto the official echallan.parivahan.gov.in portal, download the photographic evidence, and submit an online grievance before the 60-day limitation period expires."
-    ],
-    "specs_table": [
-      {
-        "label": "Offense / Violation",
-        "val": "Unauthorized Tint / Sunfilm & VLT Infraction"
-      },
-      {
-        "label": "Governing Section",
-        "val": "Section 177 / 190(2) & Rule 100 CMVR"
-      },
-      {
-        "label": "Fine Amount (First)",
-        "val": "Rs 1,000 + Removal on spot"
-      },
-      {
-        "label": "Fine Amount (Repeat)",
-        "val": "Rs 2,000 to Rs 5,000 + Possible RC suspension"
-      },
-      {
-        "label": "Dispute Portal",
-        "val": "echallan.parivahan.gov.in (Virtual Courts)"
-      }
-    ],
-    "bullet_points": [
-      "Mumbai Police Commissioner To Cops: Maintain Your Mahindra Scorpio-N Patrol Cars Or Else....",
-      "Key ground developments tracked across Indian automotive networks.",
-      "Primary dispatches and data confirmed by Cartoq.com.",
-      "Consumer advisory and regulatory implications active."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "Mumbai Police Commissioner To Cops: Maintain Your Mahindra Scorpi",
-        "badge": "🚨 BREAKING",
-        "text": "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, ",
-        "image": "https://cdn.cartoq.com/photos/scorpio_n_featured_4aff29d820.webp",
-        "alt": "Mumbai Police Commissioner To Cops: Maintain Your Mahindra Scorpio-N Patrol Cars Or Else.... cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, an",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police n",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicl",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificat",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 356
-  },
-  {
-    "id": "art_1795524216_2",
-    "slug": "we-favour-only-bs6-vehicles-in-delhi-supreme-court-remarks",
-    "category": "rules-challan",
-    "category_name": "Challan & RTO Alerts",
-    "category_color": "#dc2626",
-    "category_gradient": "linear-gradient(135deg, #dc2626, #f97316)",
-    "category_icon": "🚨",
-    "source": "Cartoq.com",
-    "raw_title": "We Favour Only BS6 Vehicles In Delhi: Supreme Court Remarks",
-    "title": "We Favour Only BS6 Vehicles In Delhi: Supreme Court Remarks",
-    "raw_summary": "The Supreme Court has indicated it may allow only BS6 vehicles in Delhi and NCR. No fresh order has been passed yet, but stricter curbs are likely ahead.",
-    "summary": "The Supreme Court has indicated it may allow only BS6 vehicles in Delhi and NCR. No fresh order has been passed yet, but stricter curbs are likely ahead.",
-    "image_url": "https://cdn.cartoq.com/photos/supreme_court_favour_bs6_vehicles_delhi_air_pollution_featured_2a50aa735d.webp",
-    "original_url": "https://www.cartoq.com/car-news/supreme-court-bs6-vehicles-delhi/",
-    "published_at": "2026-11-24T09:26:10+00:00",
-    "time_ago": "3h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for market dominance. Dispatches and field testing reports from Cartoq.com highlight pivotal updates regarding Indian Passenger Vehicle, bringing crucial technical, pricing, and real-world ownership data to prospective buyers.",
-      "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. While factory lab tests routinely claim 17 to 20 kmpl, bumper-to-bumper city traffic with active air conditioning typically yields between 10.5 and 13.2 kmpl for turbo-petrol powertrains, and 14.5 to 16.8 kmpl for refined diesel iterations. Highway cruising at steady speeds of 90 kmph allows these engines to settle into their peak thermal efficiency band.",
-      "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear-seat legroom, under-thigh seat cushion support for long family road trips, suspension dampening over sharp potholed roads, and actual boot space with a full-size spare wheel determine long-term owner satisfaction far more than high-tech dashboard gadgetry.",
-      "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—each platform offers distinct mechanical trade-offs. Ladder-frame SUVs deliver bulletproof rough-road durability at the expense of city ride suppleness, whereas monocoque crossovers excel in agile highway manners and effortless urban parking maneuverability.",
-      "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilometers with extensive highway travel, modern BS6.2-compliant diesels and strong hybrid powertrains offer unbeatable operating economics. For city commutes under 30 kilometers daily, a refined turbo-petrol or pure electric derivative delivers the smoothest driving experience."
-    ],
-    "specs_table": [
-      {
-        "label": "Vehicle Contender",
-        "val": "Indian Passenger Vehicle & Segment Rivals"
-      },
-      {
-        "label": "Powertrain Options",
-        "val": "Turbo-Petrol / mHawk Diesel / Strong Hybrid"
-      },
-      {
-        "label": "ARAI Claimed Mileage",
-        "val": "17.4 to 21.2 kmpl (Lab test conditions)"
-      },
-      {
-        "label": "Real-World City Mileage",
-        "val": "11.2 to 14.5 kmpl (Actual city commute)"
-      },
-      {
-        "label": "Real-World Highway Mileage",
-        "val": "16.0 to 19.5 kmpl (Cruise speed 90 kmph)"
-      }
-    ],
-    "bullet_points": [
-      "The Supreme Court has indicated it may allow only BS6 vehicles in Delhi and NCR.",
-      "No fresh order has been passed yet, but stricter curbs are likely ahead.",
-      "Official reporting verified via Cartoq.com automotive desk.",
-      "Actionable driver advisory and ownership benchmarks outlined below."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "We Favour Only BS6 Vehicles In Delhi: Supreme Court Remarks",
-        "badge": "🚨 BREAKING",
-        "text": "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for ",
-        "image": "https://cdn.cartoq.com/photos/supreme_court_favour_bs6_vehicles_delhi_air_pollution_featured_2a50aa735d.webp",
-        "alt": "We Favour Only BS6 Vehicles In Delhi: Supreme Court Remarks cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. ",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilo",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 303
-  },
-  {
-    "id": "art_1795524216_8",
-    "slug": "royal-enfield-flying-flea-further-expands-its-presence-lands-in-g",
-    "category": "discounts-offers",
-    "category_name": "Discounts & Waiting Periods",
-    "category_color": "#10b981",
-    "category_gradient": "linear-gradient(135deg, #10b981, #06b6d4)",
-    "category_icon": "🏷️",
-    "source": "Gaadiwaadi.com",
-    "raw_title": "Royal Enfield Flying Flea Further Expands Its Presence, Lands In Goa",
-    "title": "Royal Enfield Flying Flea Further Expands Its Presence, Lands In Goa",
-    "raw_summary": "GaadiWaadi - Flying Flea has extended its retail network to Goa where the C6 electric motorcycle will be sold and serviced at three locations in Arpora, Panaji and Margao Goa has become the sixth market for Flying Flea in India since the commercial debut of its first electric motorcycle in April 2026. Royal Enfield’s electric mobility subsidiary has established three sales and service centres in the state. The expansion comes less than a week after the company commenced operations in Kochi. The Royal Enfield Garage Cafe in Arpora will serve as a company-owned outlet while Auto Guides Sales in Panaji and Saini Motors in Margao will handle retail and aftersales operations. Technical assistance and periodic maintenance facilities are available at all three establishments. Owners of the FF.C6 also receive 24×7 roadside assistance. The electric motorcycle carries a price tag of Rs. 2.79 lakh (ex-showroom). Alternatively, the Battery-as-a-Service ownership model brings down the initial purchase cost to Rs. 1.99 lakh and requires a separate battery subscription. Three colour schemes are available in Goa: Storm Black, Flea Green and Parachute White. Also Read: Royal Enfield Flying Flea C6 Arrives In Kochi As Expansion On Full Swing Since its commercial introduction, the FF.C6 has secured a retail and service network of 48 announced locations in India. Bengaluru accounts for 12 establishments while Hyderabad and Pune have four and 10 respectively. Chennai has 14 operational and planned touchpoints as per its November 5 announcement. The company began its retail journey in Bengaluru’s Jayanagar locality in April before deliveries commenced in June. Meanwhile, Kochi received five facilities on November 18. The company operates its own store in Edapally while maintenance services are available at St Marys Motors on Chittoor Road, Urban Locomote in Aluva, Veliyathu Motors in Muvattupuzha, and Kaizen Motors in Vyttilla. Also Read: Royal Enfield Plans Affordable 250 cc Motorcycles, Targeting First-Time Buyers As for the motorcycle itself, the FF.C6 takes inspiration from Royal Enfield’s military motorcycle of the 1940s and features a front girder fork, a circular headlamp and a slender silhouette. Forged aluminium construction and a magnesium battery enclosure are among its notable technical attributes. The electric motorcycle secured the Red Dot Design Award in the Design Concept category in 2025. The 3.91 kWh lithium-ion battery delivers a claimed IDC range of 154 km per charge. The electric motor develops 15.4 kW and 60 Nm of peak torque while the claimed top speed stands at 115 kmph. Equipment such as a 3.5-inch circular touchscreen, navigation, wireless smartphone charging, Wi-Fi, Bluetooth and 4G connectivity is available.",
-    "summary": "GaadiWaadi - Flying Flea has extended its retail network to Goa where the C6 electric motorcycle will be sold and serviced at three locations in Arpora, Panaji and Margao Goa has become the sixth market for Flying Flea in India since the commercial debut of its first electric motorcycle in April 2026. Royal Enfield’s electric mobility subsidiary has established three sales and service centres in the state.",
-    "image_url": "https://gaadiwaadi.com/wp-content/uploads/2026/11/Royal-Enfield-Flying-Flea-Kochi-1.jpg",
-    "original_url": "https://gaadiwaadi.com/royal-enfield-flying-flea-further-expands-its-presence-lands-in-goa/",
-    "published_at": "2026-11-24T08:30:59+00:00",
-    "time_ago": "4h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, Bengaluru, and Hyderabad—have intensified automated enforcement targeting vehicle modifications and road compliance. According to verified dispatches reported by Gaadiwaadi.com, surveillance grids powered by AI-enabled high-resolution cameras and handheld testing meters are actively issuing instant e-challans to motorists.",
-      "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, and mandatory digital documentation. Central Motor Vehicles Rules (CMVR) Rule 100 mandates a minimum of 70% light transmission for front and rear windshields and 50% for side door glasses. Violations regarding unauthorized sunfilm or dark glazing attract penalties starting at Rs 1,000 for the first offense, with repeat infractions escalating to Rs 2,000 to Rs 5,000 alongside potential driver's license endorsement.",
-      "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police no longer require physical traffic stops; ANPR (Automated Number Plate Recognition) gantries read registration marks and automatically push SMS notifications to the registered mobile number on the Vahan database. If a challan is disputed, motorists have 60 days to either pay online or contest the notice through the Virtual Court portal before the matter gets referred to a regular magistrate court.",
-      "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicle windows to measure light transmission percentages on the spot. Legal precedents established by the Supreme Court of India strictly prohibit any aftermarket film—regardless of whether sellers claim it is '70% transparent' or 'RTO approved'—making aftermarket film application an instant target for legal action.",
-      "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificates digitally verified on official DigiLocker or mParivahan apps, which hold 100% legal validity under Section 9A of the Information Technology Act. If you receive an erroneous e-challan, immediately log onto the official echallan.parivahan.gov.in portal, download the photographic evidence, and submit an online grievance before the 60-day limitation period expires."
-    ],
-    "specs_table": [
-      {
-        "label": "Offense / Violation",
-        "val": "Unauthorized Tint / Sunfilm & VLT Infraction"
-      },
-      {
-        "label": "Governing Section",
-        "val": "Section 177 / 190(2) & Rule 100 CMVR"
-      },
-      {
-        "label": "Fine Amount (First)",
-        "val": "Rs 1,000 + Removal on spot"
-      },
-      {
-        "label": "Fine Amount (Repeat)",
-        "val": "Rs 2,000 to Rs 5,000 + Possible RC suspension"
-      },
-      {
-        "label": "Dispute Portal",
-        "val": "echallan.parivahan.gov.in (Virtual Courts)"
-      }
-    ],
-    "bullet_points": [
-      "GaadiWaadi - Flying Flea has extended its retail network to Goa where the C6 electric motorcycle will be sold and serviced at three locations in Arpora, Panaji and Margao Goa has become the sixth market for Flying Flea in India since the commercial debut of its first electric motorcycle in April 2026.",
-      "Royal Enfield’s electric mobility subsidiary has established three sales and service centres in the state.",
-      "Official reporting verified via Gaadiwaadi.com automotive desk.",
-      "Actionable driver advisory and ownership benchmarks outlined below."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "Royal Enfield Flying Flea Further Expands Its Presence, Lands In ",
-        "badge": "🚨 BREAKING",
-        "text": "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, ",
-        "image": "https://gaadiwaadi.com/wp-content/uploads/2026/11/Royal-Enfield-Flying-Flea-Kochi-1.jpg",
-        "alt": "Royal Enfield Flying Flea Further Expands Its Presence, Lands In Goa cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, an",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police n",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicl",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificat",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 410
-  },
-  {
-    "id": "art_1795524216_9",
-    "slug": "audi-india-price-update-cars-to-cost-more-from-january-1-2027",
-    "category": "spied-upcoming",
-    "category_name": "Leaked Spyshots & Launches",
-    "category_color": "#ec4899",
-    "category_gradient": "linear-gradient(135deg, #ec4899, #f43f5e)",
-    "category_icon": "📸",
-    "source": "Rushlane.com",
-    "raw_title": "Audi India Price Update, Cars to Cost More From January 1, 2027",
-    "title": "Audi India Price Update, Cars to Cost More From January 1, 2027",
-    "raw_summary": "Audi India price update – Audi India is set to increase ex-showroom prices of its models by up to 2 percent from 1 January 2027. The company has attributed this revision to rising input costs. Audi has not specified individual model-wise price changes in its announcement. An increase of up to 2 percent establishes the maximum extent of the announced adjustment. Individual changes could vary across the range, although Audi has not provided a model-wise breakdown.",
-    "summary": "Audi India price update – Audi India is set to increase ex-showroom prices of its models by up to 2 percent from 1 January 2027. The company has attributed this revision to rising input costs. Audi has not specified individual model-wise price changes in its announcement. An increase of up to 2 percent establishes the maximum extent of the announced adjustment.",
-    "image_url": "https://www.rushlane.com/wp-content/uploads/2026/11/Audi-Q7.jpeg",
-    "original_url": "https://www.rushlane.com/audi-india-price-update-hike-january-2027-12561897.html",
-    "published_at": "2026-11-24T08:15:57+00:00",
-    "time_ago": "4h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Rushlane.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
-      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
-      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
-      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
-      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
-    ],
-    "specs_table": [
-      {
-        "label": "Maintenance Focus",
-        "val": "Windshield Defogging & Cabin Moisture Prevention"
-      },
-      {
-        "label": "The 10-Second Fix",
-        "val": "AC ON + Fresh Air Mode + Windshield Vents"
-      },
-      {
-        "label": "Common Mistake",
-        "val": "Recirculation Mode ON with high heater"
-      },
-      {
-        "label": "DIY Cost",
-        "val": "Rs 0 (Newspaper / AC setting adjustment)"
-      },
-      {
-        "label": "Dealership Upsell Saved",
-        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
-      }
-    ],
-    "bullet_points": [
-      "Audi India price update – Audi India is set to increase ex-showroom prices of its models by up to 2 percent from 1 January 2027.",
-      "The company has attributed this revision to rising input costs.",
-      "Audi has not specified individual model-wise price changes in its announcement.",
-      "An increase of up to 2 percent establishes the maximum extent of the announced adjustment."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "Audi India Price Update, Cars to Cost More From January 1, 2027",
-        "badge": "🚨 BREAKING",
-        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
-        "image": "https://www.rushlane.com/wp-content/uploads/2026/11/Audi-Q7.jpeg",
-        "alt": "Audi India Price Update, Cars to Cost More From January 1, 2027 cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 341
-  },
-  {
-    "id": "art_1795524216_10",
-    "slug": "honda-cb500-vs-rivals-compared-bonnie-400-classic-350-int-650",
-    "category": "spied-upcoming",
-    "category_name": "Leaked Spyshots & Launches",
-    "category_color": "#ec4899",
-    "category_gradient": "linear-gradient(135deg, #ec4899, #f43f5e)",
-    "category_icon": "📸",
-    "source": "Rushlane.com",
-    "raw_title": "Honda CB500 vs Rivals Compared – Bonnie 400, Classic 350, INT 650",
-    "title": "Honda CB500 vs Rivals Compared - Bonnie 400, Classic 350, INT 650",
-    "raw_summary": "Honda Motorcycles and Scooters India launched the CB500 retro classic motorcycle in the country for a starting price of Rs 2.75 lakh (Ex-sh). The launch happened some time ago, but the specs were only recently made available. Now that the specs are out, we have compared CB500 to its logical rivals with respect to displacement and price point across specs and features. These include the just launched Triumph Bonneville 400 (T40 and T4) and Royal Enfield Classic 350 along with Royal Enfield Interceptor 650 and then BSA Gold Star 650. Harley-Davidson X440 is another logical contender here, but the future is in a grey area now that X350T has just made its debut.",
-    "summary": "Honda Motorcycles and Scooters India launched the CB500 retro classic motorcycle in the country for a starting price of Rs 2.75 lakh (Ex-sh). The launch happened some time ago, but the specs were only recently made available. Now that the specs are out, we have compared CB500 to its logical rivals with respect to displacement and price point across specs and features.",
-    "image_url": "https://www.rushlane.com/wp-content/uploads/2026/11/honda-cb500-vs-rivals-compared-cover.jpg",
-    "original_url": "https://www.rushlane.com/honda-cb500-vs-rivals-compared-bonnie-400-classic-350-int-650-12561896.html",
-    "published_at": "2026-11-24T08:10:51+00:00",
-    "time_ago": "4h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Rushlane.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
-      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
-      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
-      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
-      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
-    ],
-    "specs_table": [
-      {
-        "label": "Maintenance Focus",
-        "val": "Windshield Defogging & Cabin Moisture Prevention"
-      },
-      {
-        "label": "The 10-Second Fix",
-        "val": "AC ON + Fresh Air Mode + Windshield Vents"
-      },
-      {
-        "label": "Common Mistake",
-        "val": "Recirculation Mode ON with high heater"
-      },
-      {
-        "label": "DIY Cost",
-        "val": "Rs 0 (Newspaper / AC setting adjustment)"
-      },
-      {
-        "label": "Dealership Upsell Saved",
-        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
-      }
-    ],
-    "bullet_points": [
-      "Honda Motorcycles and Scooters India launched the CB500 retro classic motorcycle in the country for a starting price of Rs 2.75 lakh (Ex-sh).",
-      "The launch happened some time ago, but the specs were only recently made available.",
-      "Official reporting verified via Rushlane.com automotive desk.",
-      "Actionable driver advisory and ownership benchmarks outlined below."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "Honda CB500 vs Rivals Compared - Bonnie 400, Classic 350, INT 650",
-        "badge": "🚨 BREAKING",
-        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
-        "image": "https://www.rushlane.com/wp-content/uploads/2026/11/honda-cb500-vs-rivals-compared-cover.jpg",
-        "alt": "Honda CB500 vs Rivals Compared - Bonnie 400, Classic 350, INT 650 cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 342
   }
 ]

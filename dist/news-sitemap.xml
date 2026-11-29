@@ -3,6 +3,81 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/5-7-seat-suvs-confirmed-for-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T03:00:36+00:00</news:publication_date>
+      <news:title>Inside Look: 5 7-Seat SUVs Confirmed For 2027 - What Every Indian Car Owner Must Know</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_Upcoming_7_Seater_SU_Vs_Featured_d00df01152.webp</image:loc>
+      <image:title>Inside Look: 5 7-Seat SUVs Confirmed For 2027 - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-to-launch-three-new-suvmpv-models-in-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T02:30:02+00:00</news:publication_date>
+      <news:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/New-Gen-Kia-Sonet-7.jpg</image:loc>
+      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/skoda-kylaq-owner-thanks-suvs-build-quality-for-saving-lives-afte/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T02:15:00+00:00</news:publication_date>
+      <news:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/skoda_kylaq_accident_thanks_car_for_saving_life_24c0885080.webp</image:loc>
+      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-hatchbacks-launching-next-year/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:45:00+00:00</news:publication_date>
+      <news:title>Inside Look: 3 New Hatchbacks Launching Next Year - What Every Indian Car Owner Must Know</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_new_hatchbacks_launching_in_2027_featured_098aa51177.webp</image:loc>
+      <image:title>Inside Look: 3 New Hatchbacks Launching Next Year - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/6-new-toyota-suvs-for-india-next-generation-fortuner-to-corolla-c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:15:00+00:00</news:publication_date>
+      <news:title>6 New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/6_upcoming_toyota_suvs_7e588ac112.webp</image:loc>
+      <image:title>6 New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/top-10-electric-cars-oct-2026-punch-xev-9s-windsor-nexon-harrier-/</loc>
     <news:news>
       <news:publication>
@@ -869,81 +944,6 @@
     </news:news>
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-nissan-terrano-leaked-from-china-3-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-new-maruti-mpvs-launching-next-year-ymc-ev-to-ertiga-facelift/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T02:49:04+00:00</news:publication_date>
-      <news:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_upcoming_maruti_mpvs_2027_featured_e0a5f937df.webp</image:loc>
-      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2-new-vinfast-cars-launching-in-the-next-6-months-details/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T02:42:04+00:00</news:publication_date>
-      <news:title>2 New VinFast Cars Launching In The Next 6 Months: Details</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/2_new_vinfasts_in_6_months_5195b7ba6b.webp</image:loc>
-      <image:title>2 New VinFast Cars Launching In The Next 6 Months: Details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-hyundai-compact-ev-launch-nears-range-features-expected-price/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T02:30:05+00:00</news:publication_date>
-      <news:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Hyundai-Inster-2.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hondas-next-gen-hybrid-system-coming-to-indian-suvs-tech-explaine/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T01:45:00+00:00</news:publication_date>
-      <news:title>Honda&#x27;s Next-Gen Hybrid System Coming To Indian SUVs: Tech Explained [Video]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_new_generation_hybrid_explained_d594e00e20.webp</image:loc>
-      <image:title>Honda&#x27;s Next-Gen Hybrid System Coming To Indian SUVs: Tech Explained [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-jaecoo-j5-hybrid-suv-spotted-undisguised-ahead-of-india-launc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T01:15:00+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_jaecoo_j5_spied_d2ce0a67f8.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
