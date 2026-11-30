@@ -3,39 +3,199 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-11-30T11:57:57Z</lastmod>
+    <lastmod>2026-11-30T18:26:17Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-11-30T11:57:57Z</lastmod>
+    <lastmod>2026-11-30T18:26:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-11-30T11:57:57Z</lastmod>
+    <lastmod>2026-11-30T18:26:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-11-30T11:57:57Z</lastmod>
+    <lastmod>2026-11-30T18:26:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-11-30T11:57:57Z</lastmod>
+    <lastmod>2026-11-30T18:26:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-11-30T11:57:57Z</lastmod>
+    <lastmod>2026-11-30T18:26:17Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/500-units-of-jsw-combat-pioneers-edition-suv-sold-out-in-60-minut/</loc>
+    <lastmod>2026-11-30T16:41:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_pioneers_edition_phev_suv_sold_out_60_minutes_featured_e65425108b.webp</image:loc>
+      <image:title>500 Units Of JSW Combat Pioneers Edition SUV Sold Out In 60 Minutes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/500-units-of-jsw-combat-pioneers-edition-suv-sold-out-in-60-minut/</loc>
+    <lastmod>2026-11-30T16:41:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_pioneers_edition_phev_suv_sold_out_60_minutes_featured_e65425108b.webp</image:loc>
+      <image:title>500 Units Of JSW Combat Pioneers Edition SUV Sold Out In 60 Minutes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/200cc-to-350cc-motorcycle-sales-oct-2026-ronin-pulsar-ktm-avenger/</loc>
+    <lastmod>2026-11-30T15:27:14+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2022/07/tvs-ronin-details-photos-review-accessories-32.jpg</image:loc>
+      <image:title>200cc To 350cc Motorcycle Sales Oct 2026 - Ronin, Pulsar, KTM, Avenger, V Strom, Apache RTX, Xtreme</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/200cc-to-350cc-motorcycle-sales-oct-2026-ronin-pulsar-ktm-avenger/</loc>
+    <lastmod>2026-11-30T15:27:14+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2022/07/tvs-ronin-details-photos-review-accessories-32.jpg</image:loc>
+      <image:title>200cc To 350cc Motorcycle Sales Oct 2026 - Ronin, Pulsar, KTM, Avenger, V Strom, Apache RTX, Xtreme</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mercedes-benz-to-30000-employees-quit-well-pay-you-up-to-rs-426-c/</loc>
+    <lastmod>2026-11-30T14:42:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/meredes_benz_30_000_employees_Rs_4_26_crore_voluntary_retirement_scheme_featured_a1e3cc1855.webp</image:loc>
+      <image:title>Mercedes Benz To 30,000 Employees: Quit, We&#x27;ll Pay You Up To Rs 4.26 Crore</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mercedes-benz-to-30000-employees-quit-well-pay-you-up-to-rs-426-c/</loc>
+    <lastmod>2026-11-30T14:42:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/meredes_benz_30_000_employees_Rs_4_26_crore_voluntary_retirement_scheme_featured_a1e3cc1855.webp</image:loc>
+      <image:title>Mercedes Benz To 30,000 Employees: Quit, We&#x27;ll Pay You Up To Rs 4.26 Crore</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/skoda-volkswagen-faces-rs-11000-crore-tax-fight-bombay-high-court/</loc>
+    <lastmod>2026-11-30T13:42:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volkswagen_import_duty_evasion_case_bombay_high_court_verdict_december_14th_featured_a696f43e6e.webp</image:loc>
+      <image:title>Skoda-Volkswagen Faces Rs 11,000 Crore Tax Fight: Bombay High Court Verdict Pushed To December 14th</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/skoda-volkswagen-faces-rs-11000-crore-tax-fight-bombay-high-court/</loc>
+    <lastmod>2026-11-30T13:42:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volkswagen_import_duty_evasion_case_bombay_high_court_verdict_december_14th_featured_a696f43e6e.webp</image:loc>
+      <image:title>Skoda-Volkswagen Faces Rs 11,000 Crore Tax Fight: Bombay High Court Verdict Pushed To December 14th</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-sporteq-launching-on-december-8th-will-a-new-batt/</loc>
+    <lastmod>2026-11-30T13:30:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_XEV_9e_Sporteq_Launching_Soon_Featured_da96c8aae1.webp</image:loc>
+      <image:title>Mahindra XEV 9e Sporteq Launching On December 8th: Will A New Battery Make It A Better Buy?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-xev-9e-sporteq-launching-on-december-8th-will-a-new-batt/</loc>
+    <lastmod>2026-11-30T13:30:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_XEV_9e_Sporteq_Launching_Soon_Featured_da96c8aae1.webp</image:loc>
+      <image:title>Mahindra XEV 9e Sporteq Launching On December 8th: Will A New Battery Make It A Better Buy?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-en2-electric-coupe-suv-can-be-a-tata-curvvev-rival/</loc>
+    <lastmod>2026-11-30T12:58:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_en2_electric_coupe_suv_featured_3f0734fa98.webp</image:loc>
+      <image:title>Honda e:N2 Electric Coupe SUV Can Be A Tata Curvv.EV Rival</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-en2-electric-coupe-suv-can-be-a-tata-curvvev-rival/</loc>
+    <lastmod>2026-11-30T12:58:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_en2_electric_coupe_suv_featured_3f0734fa98.webp</image:loc>
+      <image:title>Honda e:N2 Electric Coupe SUV Can Be A Tata Curvv.EV Rival</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-gets-rs-2-crore-offers-before-launch-pioneers-500-resp/</loc>
+    <lastmod>2026-11-30T12:36:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/jsw-combat-teaser-launch-2.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-gets-rs-2-crore-offers-before-launch-pioneers-500-resp/</loc>
+    <lastmod>2026-11-30T12:36:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/jsw-combat-teaser-launch-2.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2027-tata-nexon-spied-with-sierra-like-headlight-and-touchscreen/</loc>
+    <lastmod>2026-11-30T12:05:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/2027-tata-nexon-spied-sierra-like-headlight-touchscreen.jpg</image:loc>
+      <image:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/2027-tata-nexon-spied-with-sierra-like-headlight-and-touchscreen/</loc>
+    <lastmod>2026-11-30T12:05:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/2027-tata-nexon-spied-sierra-like-headlight-touchscreen.jpg</image:loc>
+      <image:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/groom-demands-mahindra-scorpio-before-marriage-brides-family-gift/</loc>
@@ -218,6 +378,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/hyundai-developing-new-premium-mpv-to-rival-toyota-innova-hycross/</loc>
+    <lastmod>2026-11-30T06:50:40+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Hyundai-Stargazer-Global-Unveil.jpg</image:loc>
+      <image:title>Hyundai Developing New Premium MPV To Rival Toyota Innova Hycross, Could Get Diesel Engine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-developing-new-premium-mpv-to-rival-toyota-innova-hycross/</loc>
+    <lastmod>2026-11-30T06:50:40+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Hyundai-Stargazer-Global-Unveil.jpg</image:loc>
+      <image:title>Hyundai Developing New Premium MPV To Rival Toyota Innova Hycross, Could Get Diesel Engine</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/honda-2w-sales-breakup-oct-2026-activa-shine-unicorn-dio-hornet-c/</loc>
     <lastmod>2026-11-30T06:40:47+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -315,6 +495,46 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/indian_grandmas_gift_lamborghini_aventador_svj_07603501a7.webp</image:loc>
       <image:title>Indian Grandmas Gift Grandson A Rare Lamborghini [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-mercury-to-be-a-new-entry-level-ioniq-suv-coming-next-yea/</loc>
+    <lastmod>2026-11-30T04:00:02+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Hyundai-Mercury-Concept-4.jpg</image:loc>
+      <image:title>Hyundai Mercury To Be A New Entry Level Ioniq SUV Coming Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-mercury-to-be-a-new-entry-level-ioniq-suv-coming-next-yea/</loc>
+    <lastmod>2026-11-30T04:00:02+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Hyundai-Mercury-Concept-4.jpg</image:loc>
+      <image:title>Hyundai Mercury To Be A New Entry Level Ioniq SUV Coming Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/re-himalayan-750-vs-rivals-f450-gs-nx500-versys-650-atlas-585/</loc>
+    <lastmod>2026-11-30T03:45:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/re-himalayan-450-vs-rivals-cover.jpg</image:loc>
+      <image:title>RE Himalayan 750 vs Rivals - F450 GS, NX500, Versys 650, Atlas 585</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/re-himalayan-750-vs-rivals-f450-gs-nx500-versys-650-atlas-585/</loc>
+    <lastmod>2026-11-30T03:45:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/re-himalayan-450-vs-rivals-cover.jpg</image:loc>
+      <image:title>RE Himalayan 750 vs Rivals - F450 GS, NX500, Versys 650, Atlas 585</image:title>
     </image:image>
   </url>
   <url>
@@ -2815,226 +3035,6 @@
     <image:image>
       <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Toyota-Innova-Hycross-Facelift-Price.jpg</image:loc>
       <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-offers-free-10-year-warranty-in-uk-why-india-could-/</loc>
-    <lastmod>2026-11-25T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_10_year_warranty_a8509f02c4.webp</image:loc>
-      <image:title>Royal Enfield Offers Free 10-Year Warranty In UK: Why India Could Be Next!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/royal-enfield-offers-free-10-year-warranty-in-uk-why-india-could-/</loc>
-    <lastmod>2026-11-25T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_10_year_warranty_a8509f02c4.webp</image:loc>
-      <image:title>Royal Enfield Offers Free 10-Year Warranty In UK: Why India Could Be Next!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-facelift-brochure-variants-wise-features-g-/</loc>
-    <lastmod>2026-11-25T15:47:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/toyota-innova-hycross-facelift-brochure.jpg</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-facelift-brochure-variants-wise-features-g-/</loc>
-    <lastmod>2026-11-25T15:47:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/toyota-innova-hycross-facelift-brochure.jpg</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2026-toyota-innova-hycross-facelift-photo-gallery/</loc>
-    <lastmod>2026-11-25T15:14:51+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hycross_featured_68e749c8ac.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2026-toyota-innova-hycross-facelift-photo-gallery/</loc>
-    <lastmod>2026-11-25T15:14:51+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hycross_featured_68e749c8ac.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/the-ignis-is-back-and-youll-be-surprised-at-how-it-looks-now/</loc>
-    <lastmod>2026-11-25T14:59:51+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_ignis_coming_back_as_ev_d52768c7c8.webp</image:loc>
-      <image:title>The Ignis Is Back, And You&#x27;ll Be Surprised At How It Looks Now!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/the-ignis-is-back-and-youll-be-surprised-at-how-it-looks-now/</loc>
-    <lastmod>2026-11-25T14:59:51+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_ignis_coming_back_as_ev_d52768c7c8.webp</image:loc>
-      <image:title>The Ignis Is Back, And You&#x27;ll Be Surprised At How It Looks Now!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-does-a-mahindra-gifts-paralympian-sheetal-devi-bayon-suv/</loc>
-    <lastmod>2026-11-25T14:39:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_bayon_sheetal_devi_featured_5b49161d10.webp</image:loc>
-      <image:title>Hyundai Does A Mahindra: Gifts Paralympian Sheetal Devi Bayon SUV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-does-a-mahindra-gifts-paralympian-sheetal-devi-bayon-suv/</loc>
-    <lastmod>2026-11-25T14:39:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_bayon_sheetal_devi_featured_5b49161d10.webp</image:loc>
-      <image:title>Hyundai Does A Mahindra: Gifts Paralympian Sheetal Devi Bayon SUV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/electric-two-wheelers-tvs-motors-leads-with-26-marketshare-ola-el/</loc>
-    <lastmod>2026-11-25T14:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/electric_2_wheelers_rankings_72dda32464.webp</image:loc>
-      <image:title>Electric Two-Wheelers: TVS Motors Leads With 26% Marketshare, Ola Electric Crashes To 6.7%</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/electric-two-wheelers-tvs-motors-leads-with-26-marketshare-ola-el/</loc>
-    <lastmod>2026-11-25T14:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/electric_2_wheelers_rankings_72dda32464.webp</image:loc>
-      <image:title>Electric Two-Wheelers: TVS Motors Leads With 26% Marketshare, Ola Electric Crashes To 6.7%</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2026-toyota-innova-hycross-facelift-launched-at-rs-1959-lakh/</loc>
-    <lastmod>2026-11-25T12:52:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/2026-Toyota-Innova-HyCross-Facelift-3.jpg</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2026-toyota-innova-hycross-facelift-launched-at-rs-1959-lakh/</loc>
-    <lastmod>2026-11-25T12:52:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/2026-Toyota-Innova-HyCross-Facelift-3.jpg</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-facelift-e85-flex-fuel-hybrid-launch-price-/</loc>
-    <lastmod>2026-11-25T12:44:50+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Toyota-Innova-Hycross-Facelift-E85-Flex-Fuel-Hybrid-Launch-Price-Rs-19.99-L-1.jpg</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-facelift-e85-flex-fuel-hybrid-launch-price-/</loc>
-    <lastmod>2026-11-25T12:44:50+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Toyota-Innova-Hycross-Facelift-E85-Flex-Fuel-Hybrid-Launch-Price-Rs-19.99-L-1.jpg</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-toyota-innova-hycross-facelift-launched-in-india-at-rs-1959-l/</loc>
-    <lastmod>2026-11-25T12:38:46+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hycross_facelift_launched_featured_20bd6267ce.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-toyota-innova-hycross-facelift-launched-in-india-at-rs-1959-l/</loc>
-    <lastmod>2026-11-25T12:38:46+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hycross_facelift_launched_featured_20bd6267ce.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-hycross-facelift-final-production-version-revealed-launch-/</loc>
-    <lastmod>2026-11-25T12:11:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_hycross_faceliftp_live_blog_featured_3c337920b8.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-hycross-facelift-final-production-version-revealed-launch-/</loc>
-    <lastmod>2026-11-25T12:11:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_hycross_faceliftp_live_blog_featured_3c337920b8.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/suzuki-ignis-returns-as-small-electric-car-26-kwh-90-hp-36m-1080-/</loc>
-    <lastmod>2026-11-25T10:40:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-suzuki-ignis-electric-ev-debuts-2.jpg</image:loc>
-      <image:title>Suzuki Ignis Returns As Small Electric Car - 26 kWh, 90 hp, 3.6m, 1080 Kg</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/suzuki-ignis-returns-as-small-electric-car-26-kwh-90-hp-36m-1080-/</loc>
-    <lastmod>2026-11-25T10:40:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-suzuki-ignis-electric-ev-debuts-2.jpg</image:loc>
-      <image:title>Suzuki Ignis Returns As Small Electric Car - 26 kWh, 90 hp, 3.6m, 1080 Kg</image:title>
     </image:image>
   </url>
 </urlset>
