@@ -3,39 +3,299 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-01T04:16:39Z</lastmod>
+    <lastmod>2026-12-01T08:36:40Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-01T04:16:39Z</lastmod>
+    <lastmod>2026-12-01T08:36:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-01T04:16:39Z</lastmod>
+    <lastmod>2026-12-01T08:36:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-01T04:16:39Z</lastmod>
+    <lastmod>2026-12-01T08:36:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-01T04:16:39Z</lastmod>
+    <lastmod>2026-12-01T08:36:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-01T04:16:39Z</lastmod>
+    <lastmod>2026-12-01T08:36:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/toyota-japan-style-hybrid-taxi-for-bengaluru-under-study/</loc>
+    <lastmod>2026-12-01T08:26:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/toyota_jpn_hybrid_taxi_bengaluru_india_launch_under_consideration_featured_1632dd7d81.webp</image:loc>
+      <image:title>Toyota: Japan-Style Hybrid Taxi For Bengaluru Under Study</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/toyota-japan-style-hybrid-taxi-for-bengaluru-under-study/</loc>
+    <lastmod>2026-12-01T08:26:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/toyota_jpn_hybrid_taxi_bengaluru_india_launch_under_consideration_featured_1632dd7d81.webp</image:loc>
+      <image:title>Toyota: Japan-Style Hybrid Taxi For Bengaluru Under Study</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-p/</loc>
+    <lastmod>2026-12-01T07:53:08+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-ashok-leyland-bus-for-indian-army-after-pulwama-attack-3.jpg</image:loc>
+      <image:title>Ashok Leyland Flags Off India&#x27;s First 28 Seater Bullet And Blast Protected Vehicle</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-p/</loc>
+    <lastmod>2026-12-01T07:53:08+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-ashok-leyland-bus-for-indian-army-after-pulwama-attack-3.jpg</image:loc>
+      <image:title>Ashok Leyland Flags Off India&#x27;s First 28 Seater Bullet And Blast Protected Vehicle</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/byd-sealion-7-dynamic-to-get-5-price-hike-from-january-2027-detai/</loc>
+    <lastmod>2026-12-01T07:52:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/byd-sealion-7-dynamic.jpg</image:loc>
+      <image:title>BYD Sealion 7 Dynamic To Get 5% Price Hike From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/byd-sealion-7-dynamic-to-get-5-price-hike-from-january-2027-detai/</loc>
+    <lastmod>2026-12-01T07:52:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/byd-sealion-7-dynamic.jpg</image:loc>
+      <image:title>BYD Sealion 7 Dynamic To Get 5% Price Hike From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/motovolt-urbn-x-launch-price-at-rs-58k-100-km-range-removable-bat/</loc>
+    <lastmod>2026-12-01T07:42:56+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Motovolt-URBN-X-electric-launch-price-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/motovolt-urbn-x-launch-price-at-rs-58k-100-km-range-removable-bat/</loc>
+    <lastmod>2026-12-01T07:42:56+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Motovolt-URBN-X-electric-launch-price-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline/</loc>
+    <lastmod>2026-12-01T07:21:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review-3.jpg</image:loc>
+      <image:title>Maruti Suzuki Sales Nov 2026 - Domestic Grows, Exports Decline</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline/</loc>
+    <lastmod>2026-12-01T07:21:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review-3.jpg</image:loc>
+      <image:title>Maruti Suzuki Sales Nov 2026 - Domestic Grows, Exports Decline</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-ioniq-p-wont-use-syros-platform-will-get-bigger-battery-p/</loc>
+    <lastmod>2026-12-01T07:16:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_ioniq_p_details_platform_battery_79152dbcd5.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-ioniq-p-wont-use-syros-platform-will-get-bigger-battery-p/</loc>
+    <lastmod>2026-12-01T07:16:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_ioniq_p_details_platform_battery_79152dbcd5.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/expensive-electric-cars-dont-make-economic-sense-says-athers-taru/</loc>
+    <lastmod>2026-12-01T06:59:16+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/ather_ceo_tarun_mehta_expensive_evs_donot_make_sense_e9e11ec859.webp</image:loc>
+      <image:title>Expensive Electric Cars Don&#x27;t Make Economic Sense Says Ather&#x27;s Tarun Mehta: What He Really Means</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/expensive-electric-cars-dont-make-economic-sense-says-athers-taru/</loc>
+    <lastmod>2026-12-01T06:59:16+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/ather_ceo_tarun_mehta_expensive_evs_donot_make_sense_e9e11ec859.webp</image:loc>
+      <image:title>Expensive Electric Cars Don&#x27;t Make Economic Sense Says Ather&#x27;s Tarun Mehta: What He Really Means</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renaults-new-turbo-petrol-engine-for-duster-surfaces-on-user-manu/</loc>
+    <lastmod>2026-12-01T06:44:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_renault_duster_s_140_bhp_turbo_mpfi_petrol_engine_revealed_featured_99b3554c33.webp</image:loc>
+      <image:title>Renault&#x27;s New Turbo Petrol Engine For Duster Surfaces On User Manual: 140 Bhp, G4H13 Turbo MPFI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/renaults-new-turbo-petrol-engine-for-duster-surfaces-on-user-manu/</loc>
+    <lastmod>2026-12-01T06:44:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_renault_duster_s_140_bhp_turbo_mpfi_petrol_engine_revealed_featured_99b3554c33.webp</image:loc>
+      <image:title>Renault&#x27;s New Turbo Petrol Engine For Duster Surfaces On User Manual: 140 Bhp, G4H13 Turbo MPFI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-garners-over-105-lakh-unit-sales-in-november-2026-in-ind/</loc>
+    <lastmod>2026-12-01T06:20:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-XUV-7XO-20.jpg</image:loc>
+      <image:title>Mahindra Garners Over 1.05 Lakh Unit Sales In November 2026 In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-garners-over-105-lakh-unit-sales-in-november-2026-in-ind/</loc>
+    <lastmod>2026-12-01T06:20:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-XUV-7XO-20.jpg</image:loc>
+      <image:title>Mahindra Garners Over 1.05 Lakh Unit Sales In November 2026 In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-jupiter-125-abs-spotted-at-dealership-gets-new-spectral-colou/</loc>
+    <lastmod>2026-12-01T06:04:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/TVS-Jupiter-125-ABS-2.jpeg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tvs-jupiter-125-abs-spotted-at-dealership-gets-new-spectral-colou/</loc>
+    <lastmod>2026-12-01T06:04:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/TVS-Jupiter-125-ABS-2.jpeg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-arriving-tomorrow-all-key-highlights-so-/</loc>
+    <lastmod>2026-12-01T05:30:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/honda-alpha-design-sketch-interior.jpg</image:loc>
+      <image:title>Inside Look: Honda Alpha Electric SUV Arriving Tomorrow - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-alpha-electric-suv-arriving-tomorrow-all-key-highlights-so-/</loc>
+    <lastmod>2026-12-01T05:30:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/honda-alpha-design-sketch-interior.jpg</image:loc>
+      <image:title>Inside Look: Honda Alpha Electric SUV Arriving Tomorrow - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/all-new-3rd-gen-toyota-fortuner-to-be-officially-unveiled-today-a/</loc>
+    <lastmod>2026-12-01T05:23:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/all_new_toyota_fortuner_official_unveil_today_featured_9dc5371fbe.webp</image:loc>
+      <image:title>All-New 3rd Gen Toyota Fortuner To Be Officially Unveiled Today: All You Need To Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/all-new-3rd-gen-toyota-fortuner-to-be-officially-unveiled-today-a/</loc>
+    <lastmod>2026-12-01T05:23:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/all_new_toyota_fortuner_official_unveil_today_featured_9dc5371fbe.webp</image:loc>
+      <image:title>All-New 3rd Gen Toyota Fortuner To Be Officially Unveiled Today: All You Need To Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/worlds-1st-customer-delivery-of-the-all-new-royal-enfield-himalay/</loc>
+    <lastmod>2026-12-01T04:24:14+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/world_s_first_royal_enfield_himalayan_750_delivered_cvs_motors_bengaluru_customer_featured_a58555141f.webp</image:loc>
+      <image:title>Delivery Timeline Crisis: Real Waiting Period On Top Selling SUVs &amp; Dealer Backdoor Truth</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/worlds-1st-customer-delivery-of-the-all-new-royal-enfield-himalay/</loc>
+    <lastmod>2026-12-01T04:24:14+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/world_s_first_royal_enfield_himalayan_750_delivered_cvs_motors_bengaluru_customer_featured_a58555141f.webp</image:loc>
+      <image:title>Delivery Timeline Crisis: Real Waiting Period On Top Selling SUVs &amp; Dealer Backdoor Truth</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/hyundai-records-highest-ever-november-sales-in-india-with-51850-u/</loc>
@@ -2775,266 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Mahindra-BE-07-2.jpg</image:loc>
       <image:title>All-New Mahindra BE 07 Electric SUV Arriving Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bajaj-pulsar-125-old-model-updated-for-2027-neon-edition-launched/</loc>
-    <lastmod>2026-11-26T11:15:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/updated-bajaj-pulsar-125-neon-reached-showrooms-new-7.jpg</image:loc>
-      <image:title>Bajaj Pulsar 125 Old Model Updated For 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/bajaj-pulsar-125-old-model-updated-for-2027-neon-edition-launched/</loc>
-    <lastmod>2026-11-26T11:15:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/updated-bajaj-pulsar-125-neon-reached-showrooms-new-7.jpg</image:loc>
-      <image:title>Bajaj Pulsar 125 Old Model Updated For 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-facelift-tv-commercial-released-video/</loc>
-    <lastmod>2026-11-26T11:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_hycross_facelift_tvc_featured_c0bf554874.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-facelift-tv-commercial-released-video/</loc>
-    <lastmod>2026-11-26T11:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_hycross_facelift_tvc_featured_c0bf554874.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/apj-abdul-kalams-tata-nano-is-back-and-its-going-straight-to-a-mu/</loc>
-    <lastmod>2026-11-26T10:25:01+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/abdul_kalam_tata_nano_donated_to_museum_9fd22ef244.webp</image:loc>
-      <image:title>APJ Abdul Kalam&#x27;s Tata Nano Is Back, And It&#x27;s Going Straight To A Museum</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/apj-abdul-kalams-tata-nano-is-back-and-its-going-straight-to-a-mu/</loc>
-    <lastmod>2026-11-26T10:25:01+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/abdul_kalam_tata_nano_donated_to_museum_9fd22ef244.webp</image:loc>
-      <image:title>APJ Abdul Kalam&#x27;s Tata Nano Is Back, And It&#x27;s Going Straight To A Museum</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/govt-plans-to-link-motor-insurance-premiums-to-traffic-violations/</loc>
-    <lastmod>2026-11-26T10:20:50+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Traffic-Challan.jpg</image:loc>
-      <image:title>Govt Plans To Link Motor Insurance Premiums To Traffic Violations</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/govt-plans-to-link-motor-insurance-premiums-to-traffic-violations/</loc>
-    <lastmod>2026-11-26T10:20:50+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Traffic-Challan.jpg</image:loc>
-      <image:title>Govt Plans To Link Motor Insurance Premiums To Traffic Violations</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-invicto-to-get-e85-flex-fuel-hybrid-report/</loc>
-    <lastmod>2026-11-26T09:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_invicto_flex_fuel_hybrid_091f136cdd.webp</image:loc>
-      <image:title>Maruti Invicto To Get E85 Flex-Fuel Hybrid: Report</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/maruti-invicto-to-get-e85-flex-fuel-hybrid-report/</loc>
-    <lastmod>2026-11-26T09:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_invicto_flex_fuel_hybrid_091f136cdd.webp</image:loc>
-      <image:title>Maruti Invicto To Get E85 Flex-Fuel Hybrid: Report</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/vinfast-vf5-facelift-spied-again-ahead-of-india-launch-interiors-/</loc>
-    <lastmod>2026-11-26T08:55:45+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/vinfast-vf5-new-electric-suv-spied.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/vinfast-vf5-facelift-spied-again-ahead-of-india-launch-interiors-/</loc>
-    <lastmod>2026-11-26T08:55:45+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/vinfast-vf5-new-electric-suv-spied.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bajaj-wego-electric-3w-covers-394-km-on-single-charge-completes-k/</loc>
-    <lastmod>2026-11-26T08:22:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/bajaj-wego-electric-3w-record-3.jpg</image:loc>
-      <image:title>Bajaj Wego Electric 3W Covers 394 Km On Single Charge</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/bajaj-wego-electric-3w-covers-394-km-on-single-charge-completes-k/</loc>
-    <lastmod>2026-11-26T08:22:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/bajaj-wego-electric-3w-record-3.jpg</image:loc>
-      <image:title>Bajaj Wego Electric 3W Covers 394 Km On Single Charge</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-new-vs-old-battery-power-features-and-varia/</loc>
-    <lastmod>2026-11-26T07:34:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/toyota-innova-hycross-facelift-brochure-8.jpg</image:loc>
-      <image:title>Toyota Innova Hycross New Vs Old - Battery, Power, Features And Variant Changes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-new-vs-old-battery-power-features-and-varia/</loc>
-    <lastmod>2026-11-26T07:34:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/toyota-innova-hycross-facelift-brochure-8.jpg</image:loc>
-      <image:title>Toyota Innova Hycross New Vs Old - Battery, Power, Features And Variant Changes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-to-invest-rs-1000-crores-in-tamil-nadu-heres-why/</loc>
-    <lastmod>2026-11-26T07:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_1000_cr_investment_tamil_nadu_72c711c5b2.webp</image:loc>
-      <image:title>Royal Enfield To Invest Rs 1000 Crores In Tamil Nadu: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/royal-enfield-to-invest-rs-1000-crores-in-tamil-nadu-heres-why/</loc>
-    <lastmod>2026-11-26T07:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_1000_cr_investment_tamil_nadu_72c711c5b2.webp</image:loc>
-      <image:title>Royal Enfield To Invest Rs 1000 Crores In Tamil Nadu: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/e20-petrol-keralam-wants-pure-petrol-samples-for-checking-ethanol/</loc>
-    <lastmod>2026-11-26T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/minister_ethanol_checking_pure_petrol_9e92dabb3b.webp</image:loc>
-      <image:title>E20 Petrol: Keralam Wants Pure Petrol Samples For Checking Ethanol Content</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/e20-petrol-keralam-wants-pure-petrol-samples-for-checking-ethanol/</loc>
-    <lastmod>2026-11-26T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/minister_ethanol_checking_pure_petrol_9e92dabb3b.webp</image:loc>
-      <image:title>E20 Petrol: Keralam Wants Pure Petrol Samples For Checking Ethanol Content</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-toyota-innova-hycross-flex-hybrid-electric-launched-all-you-n/</loc>
-    <lastmod>2026-11-26T05:41:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/11/toyota-innova-hycross-flex-hybrid-electric-launch-india.jpg</image:loc>
-      <image:title>New Toyota Innova Hycross Flex Hybrid Electric Launched - All You Need To Know!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-toyota-innova-hycross-flex-hybrid-electric-launched-all-you-n/</loc>
-    <lastmod>2026-11-26T05:41:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/11/toyota-innova-hycross-flex-hybrid-electric-launch-india.jpg</image:loc>
-      <image:title>New Toyota Innova Hycross Flex Hybrid Electric Launched - All You Need To Know!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-to-launch-four-new-models-in-the-coming-months/</loc>
-    <lastmod>2026-11-26T05:30:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/Mahindra-BE07.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-to-launch-four-new-models-in-the-coming-months/</loc>
-    <lastmod>2026-11-26T05:30:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/Mahindra-BE07.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/suzuki-ignis-ev-revealed-with-310-km-range-91-hp-motor/</loc>
-    <lastmod>2026-11-26T05:26:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Suzuki-Ignis-EV.jpg</image:loc>
-      <image:title>Suzuki Ignis EV Revealed With 310 Km Range, 91 HP Motor</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/suzuki-ignis-ev-revealed-with-310-km-range-91-hp-motor/</loc>
-    <lastmod>2026-11-26T05:26:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Suzuki-Ignis-EV.jpg</image:loc>
-      <image:title>Suzuki Ignis EV Revealed With 310 Km Range, 91 HP Motor</image:title>
     </image:image>
   </url>
 </urlset>
