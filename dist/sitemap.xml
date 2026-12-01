@@ -3,39 +3,219 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-01T08:36:40Z</lastmod>
+    <lastmod>2026-12-01T11:13:22Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-01T08:36:40Z</lastmod>
+    <lastmod>2026-12-01T11:13:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-01T08:36:40Z</lastmod>
+    <lastmod>2026-12-01T11:13:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-01T08:36:40Z</lastmod>
+    <lastmod>2026-12-01T11:13:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-01T08:36:40Z</lastmod>
+    <lastmod>2026-12-01T11:13:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-01T08:36:40Z</lastmod>
+    <lastmod>2026-12-01T11:13:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/toyota-fortuner-rival-honda-avancier-7-seater-suv-launched-at-tha/</loc>
+    <lastmod>2026-12-01T11:09:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/avancier_featured_3b2e4a6325.webp</image:loc>
+      <image:title>Toyota Fortuner Rival Honda Avancier 7-Seater SUV Launched At Thailand Motor Expo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/toyota-fortuner-rival-honda-avancier-7-seater-suv-launched-at-tha/</loc>
+    <lastmod>2026-12-01T11:09:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/avancier_featured_3b2e4a6325.webp</image:loc>
+      <image:title>Toyota Fortuner Rival Honda Avancier 7-Seater SUV Launched At Thailand Motor Expo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/fortuner-global-unveil-not-happening-on-1st-december-toyota-confi/</loc>
+    <lastmod>2026-12-01T10:56:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_toyota_fortuner_debut_december_1_019c68cea5.webp</image:loc>
+      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/fortuner-global-unveil-not-happening-on-1st-december-toyota-confi/</loc>
+    <lastmod>2026-12-01T10:56:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_toyota_fortuner_debut_december_1_019c68cea5.webp</image:loc>
+      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sales-nov-2026-crosses-27k-premium-service-launched-for-soren/</loc>
+    <lastmod>2026-12-01T10:53:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/kia-sorento-accessories-revealed.jpg</image:loc>
+      <image:title>Inside Look: Kia Sales Nov 2026 Crosses 27k - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-sales-nov-2026-crosses-27k-premium-service-launched-for-soren/</loc>
+    <lastmod>2026-12-01T10:53:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/kia-sorento-accessories-revealed.jpg</image:loc>
+      <image:title>Inside Look: Kia Sales Nov 2026 Crosses 27k - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/bajaj-auto-sales-nov-2026-domestic-decline-exports-grow/</loc>
+    <lastmod>2026-12-01T10:40:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-bajaj-pulsar-rs-200-launch-price-usd-forks-tft-display-23.jpg</image:loc>
+      <image:title>Bajaj Auto Sales Nov 2026 - Domestic Decline, Exports Grow</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/bajaj-auto-sales-nov-2026-domestic-decline-exports-grow/</loc>
+    <lastmod>2026-12-01T10:40:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-bajaj-pulsar-rs-200-launch-price-usd-forks-tft-display-23.jpg</image:loc>
+      <image:title>Bajaj Auto Sales Nov 2026 - Domestic Decline, Exports Grow</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-motors-dealer-leaks-combat-phevs-tech-specs-360-bhp-over-1200/</loc>
+    <lastmod>2026-12-01T09:38:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_motors_dealer_reveals_combat_phev_specs_featured_799a92aa0f.webp</image:loc>
+      <image:title>JSW Motors Dealer Leaks Combat PHEV&#x27;s Tech Specs: 360 Bhp, Over 1,200 Kms Range</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-motors-dealer-leaks-combat-phevs-tech-specs-360-bhp-over-1200/</loc>
+    <lastmod>2026-12-01T09:38:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_motors_dealer_reveals_combat_phev_specs_featured_799a92aa0f.webp</image:loc>
+      <image:title>JSW Motors Dealer Leaks Combat PHEV&#x27;s Tech Specs: 360 Bhp, Over 1,200 Kms Range</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-jupiter-125-abs-sxc-launch-price-rs-97k-new-spectral-jade-col/</loc>
+    <lastmod>2026-12-01T09:11:25+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-jupiter-125-abs-sxc-variant-launched-10.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tvs-jupiter-125-abs-sxc-launch-price-rs-97k-new-spectral-jade-col/</loc>
+    <lastmod>2026-12-01T09:11:25+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-jupiter-125-abs-sxc-variant-launched-10.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/bajaj-auto-sells-455-lakh-units-in-nov-2026-as-exports-rise-12/</loc>
+    <lastmod>2026-12-01T09:00:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/New-Bajaj-Pulsar-150-Pulsar-125-Launched-3.jpg</image:loc>
+      <image:title>Bajaj Auto Sells 4.55 Lakh Units In Nov 2026 As Exports Rise 12%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/bajaj-auto-sells-455-lakh-units-in-nov-2026-as-exports-rise-12/</loc>
+    <lastmod>2026-12-01T09:00:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/New-Bajaj-Pulsar-150-Pulsar-125-Launched-3.jpg</image:loc>
+      <image:title>Bajaj Auto Sells 4.55 Lakh Units In Nov 2026 As Exports Rise 12%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-car-sales-nov-2026-crosses-60k-evs-near-16k/</loc>
+    <lastmod>2026-12-01T08:34:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/tata-nexon-new-variant-launched-1.jpeg</image:loc>
+      <image:title>Tata Car Sales Nov 2026 Crosses 60k</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-car-sales-nov-2026-crosses-60k-evs-near-16k/</loc>
+    <lastmod>2026-12-01T08:34:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/tata-nexon-new-variant-launched-1.jpeg</image:loc>
+      <image:title>Tata Car Sales Nov 2026 Crosses 60k</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-posts-record-november-sales-of-27000-units-in-2026-up-75/</loc>
+    <lastmod>2026-12-01T08:30:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/12/New-Kia-Seltos-4-1.jpg</image:loc>
+      <image:title>Kia Posts Record November Sales Of 27,000+ Units In 2026, Up 7.5%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-posts-record-november-sales-of-27000-units-in-2026-up-75/</loc>
+    <lastmod>2026-12-01T08:30:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/12/New-Kia-Seltos-4-1.jpg</image:loc>
+      <image:title>Kia Posts Record November Sales Of 27,000+ Units In 2026, Up 7.5%</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/toyota-japan-style-hybrid-taxi-for-bengaluru-under-study/</loc>
@@ -2855,186 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/jsw-motors-hybrid-suv-chery-jaecoo-j5-spied-7.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bmw-m-1000-rr-india-launch-price-rs-5990-lakh-218-hp-300-kmph/</loc>
-    <lastmod>2026-11-26T15:18:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/BMW-M-1000-RR-india-launch-price-4.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/bmw-m-1000-rr-india-launch-price-rs-5990-lakh-218-hp-300-kmph/</loc>
-    <lastmod>2026-11-26T15:18:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/BMW-M-1000-RR-india-launch-price-4.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-motors-opens-new-office-in-china-ahead-of-first-car-launch/</loc>
-    <lastmod>2026-11-26T15:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_motors_wuhu_china_office_da6a330e7d.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-motors-opens-new-office-in-china-ahead-of-first-car-launch/</loc>
-    <lastmod>2026-11-26T15:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_motors_wuhu_china_office_da6a330e7d.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/brixton-crossfire-500-storr-indias-latest-twin-cylinder-adventure/</loc>
-    <lastmod>2026-11-26T14:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/brixton_crossfire_500_storr_showroom_video_81d23a6686.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/brixton-crossfire-500-storr-indias-latest-twin-cylinder-adventure/</loc>
-    <lastmod>2026-11-26T14:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/brixton_crossfire_500_storr_showroom_video_81d23a6686.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-motors-to-offer-combat-phev-special-edition-for-the-first-500/</loc>
-    <lastmod>2026-11-26T13:24:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_special_pioneers_edition_0b504f7679.webp</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-motors-to-offer-combat-phev-special-edition-for-the-first-500/</loc>
-    <lastmod>2026-11-26T13:24:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_special_pioneers_edition_0b504f7679.webp</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/this-toyota-innova-hycross-facelift-can-only-reach-up-to-80-kmph-/</loc>
-    <lastmod>2026-11-26T13:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_hycross_facelift_top_speed_3eba6511b9.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/this-toyota-innova-hycross-facelift-can-only-reach-up-to-80-kmph-/</loc>
-    <lastmod>2026-11-26T13:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_hycross_facelift_top_speed_3eba6511b9.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-combat-pioneers-500-edition-teased-applications-open-28th-nov/</loc>
-    <lastmod>2026-11-26T12:30:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/JSW-Combat-Pioneers-500-Edition-4.jpg</image:loc>
-      <image:title>Inside Look: JSW Combat Pioneers 500 Edition Teased - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-combat-pioneers-500-edition-teased-applications-open-28th-nov/</loc>
-    <lastmod>2026-11-26T12:30:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/JSW-Combat-Pioneers-500-Edition-4.jpg</image:loc>
-      <image:title>Inside Look: JSW Combat Pioneers 500 Edition Teased - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/pending-traffic-challans-to-make-car-insurance-costlier-governmen/</loc>
-    <lastmod>2026-11-26T12:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/pending_challans_costlier_car_insurance_e6d0961261.webp</image:loc>
-      <image:title>Pending Traffic Challans To Make Car Insurance Costlier :Government&#x27;s New Proposal</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/pending-traffic-challans-to-make-car-insurance-costlier-governmen/</loc>
-    <lastmod>2026-11-26T12:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/pending_challans_costlier_car_insurance_e6d0961261.webp</image:loc>
-      <image:title>Pending Traffic Challans To Make Car Insurance Costlier :Government&#x27;s New Proposal</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ultraviolette-invests-rs-779-crore-in-hosur-factory-targets-25-la/</loc>
-    <lastmod>2026-11-26T11:47:02+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Ultraviolette-Tesseract-Price.jpg</image:loc>
-      <image:title>Ultraviolette Invests Rs. 779 Crore In Hosur Factory, Targets 2.5 Lakh Units</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/ultraviolette-invests-rs-779-crore-in-hosur-factory-targets-25-la/</loc>
-    <lastmod>2026-11-26T11:47:02+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Ultraviolette-Tesseract-Price.jpg</image:loc>
-      <image:title>Ultraviolette Invests Rs. 779 Crore In Hosur Factory, Targets 2.5 Lakh Units</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/all-new-mahindra-be-07-electric-suv-arriving-next-year-key-info/</loc>
-    <lastmod>2026-11-26T11:30:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Mahindra-BE-07-2.jpg</image:loc>
-      <image:title>All-New Mahindra BE 07 Electric SUV Arriving Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/all-new-mahindra-be-07-electric-suv-arriving-next-year-key-info/</loc>
-    <lastmod>2026-11-26T11:30:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Mahindra-BE-07-2.jpg</image:loc>
-      <image:title>All-New Mahindra BE 07 Electric SUV Arriving Next Year</image:title>
     </image:image>
   </url>
 </urlset>
