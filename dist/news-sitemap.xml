@@ -3,6 +3,201 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/honda-alpha-launched-all-the-info-you-need-live-blog/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:41:49+00:00</news:publication_date>
+      <news:title>Honda ALPHA Launched: All The Info You Need (Live Blog)</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/alpha_live_featured_8c9d47e201.webp</image:loc>
+      <image:title>Honda ALPHA Launched: All The Info You Need (Live Blog)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/updated-bajaj-dominar-400-gets-5-inch-tft-launched-at-rs-214-lakh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:20:28+00:00</news:publication_date>
+      <news:title>Updated Bajaj Dominar 400 Gets 5-Inch TFT, Launched At Rs. 2.14 Lakh</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Dominar_400_Riding_Front_1400x800.jpg</image:loc>
+      <image:title>Updated Bajaj Dominar 400 Gets 5-Inch TFT, Launched At Rs. 2.14 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/chinese-company-foxconn-has-just-copied-the-tata-sierras-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:05:00+00:00</news:publication_date>
+      <news:title>Chinese Company Foxconn Has Just Copied The Tata Sierra&#x27;s Design!</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/chinese_company_copies_tata_sierra_design_2caf61cb11.webp</image:loc>
+      <image:title>Chinese Company Foxconn Has Just Copied The Tata Sierra&#x27;s Design!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-crosses-4-lakh-ev-sales-delivers-25000-cars-during-diwali/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:30:06+00:00</news:publication_date>
+      <news:title>Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2023/09/2023-tata-nexon-ev-facelift-30.jpg</image:loc>
+      <image:title>Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-honda-avancier-hybrid-suv-thailand-launch-price-188m-baht-rs-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:26:29+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-honda-avancier-production-starts-in-thailand-2-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-zr-v-price-hiked-by-rs-2-lakh-first-two-batches-sold-out/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:10:03+00:00</news:publication_date>
+      <news:title>Honda ZR-V Price Hiked By Rs 2 Lakh</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/honda-zr-v-review.jpg</image:loc>
+      <image:title>Honda ZR-V Price Hiked By Rs 2 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/plug-in-hybrid-suvs-promise-over-1000-km-range-but-what-happens-i/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T05:05:00+00:00</news:publication_date>
+      <news:title>Plug-In Hybrid SUVs Promise Over 1,000 Km Range: But What Happens If You Never Charge Them?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/what_if_you_dont_charge_a_plug_in_hybrid_ec60f57173.webp</image:loc>
+      <image:title>Plug-In Hybrid SUVs Promise Over 1,000 Km Range: But What Happens If You Never Charge Them?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renault-duster-hybrid-owner-shares-why-he-chose-it-over-tata-sier/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T04:10:18+00:00</news:publication_date>
+      <news:title>Renault Duster Hybrid Owner Shares Why He Chose It Over Tata Sierra and Others</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/renault_duster_hybrid_owner_explains_why_he_chose_the_car_f18d4b3cf6.webp</image:loc>
+      <image:title>Renault Duster Hybrid Owner Shares Why He Chose It Over Tata Sierra and Others</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/how-tata-plans-to-stay-market-leader-5-new-electric-suvs-lined-up/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:15:00+00:00</news:publication_date>
+      <news:title>The Truth Revealed: How Tata Plans To Stay Market Leader: 5 New Electric SUVs Lined Up</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/upcoming_tata_electric_suvs_ceb42f887d.webp</image:loc>
+      <image:title>The Truth Revealed: How Tata Plans To Stay Market Leader: 5 New Electric SUVs Lined Up</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-energy-suvs-from-jsw-motors-launching-in-2027-icaur-v23-to-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:42:00+00:00</news:publication_date>
+      <news:title>3 New Energy SUVs From JSW Motors Launching In 2027: iCaur V23 To Jaecoo J5</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_jsw_new_energy_suvs_a09d4e530f.webp</image:loc>
+      <image:title>3 New Energy SUVs From JSW Motors Launching In 2027: iCaur V23 To Jaecoo J5</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/4-new-honda-suvs-for-india-starting-today/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:15:00+00:00</news:publication_date>
+      <news:title>4 New Honda SUVs For India Starting Today</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_upcoming_suvs_india_featured_87fb629995.webp</image:loc>
+      <image:title>4 New Honda SUVs For India Starting Today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/5-new-royal-enfield-himalayan-750-challengers-coming-soon-norton-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:45:00+00:00</news:publication_date>
+      <news:title>5 New Royal Enfield Himalayan 750 Challengers Coming Soon: Norton Atlas To Kawasaki KLE500</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/himalayan_challenger_featured_00d8c74346.webp</image:loc>
+      <image:title>5 New Royal Enfield Himalayan 750 Challengers Coming Soon: Norton Atlas To Kawasaki KLE500</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renault-duster-13l-mpfi-turbo-140-ps-confirmed-in-owners-manual-l/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:31:32+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/renault-duster-new.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/vinfast-buys-nissans-mexico-factory-to-make-latin-america-entry/</loc>
     <news:news>
       <news:publication>
@@ -120,6 +315,21 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Ola_Electric_Falls_Greaves_Takes_Sixth_Place_Featured_2fd7b7a7b8.webp</image:loc>
       <image:title>Ola Electric Market Share Plummets To Below 4 %: Slips To 6th Spot Behind Greaves Electric</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/royal-enfield-2026-november-numbers-more-bikes-sold-at-home/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:07:49+00:00</news:publication_date>
+      <news:title>Royal Enfield 2026 November Numbers: More Bikes Sold at Home</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Himalayan-750.jpeg</image:loc>
+      <image:title>Royal Enfield 2026 November Numbers: More Bikes Sold at Home</image:title>
     </image:image>
   </url>
   <url>
@@ -870,231 +1080,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/kia_carens_clavis_ev_extended_battery_lifetime_warranty_1a7b2d7141.webp</image:loc>
       <image:title>Kia Carens Clavis EV Owners Get Lifetime Battery Warranty For Just Rs. 3,400</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/nissan-terrano-to-come-back-but-this-time-as-fortuner-rival/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:00:52+00:00</news:publication_date>
-      <news:title>Nissan Terrano To Come Back But This Time As Fortuner Rival</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/05/Nissan-Terrano-Concept.jpg</image:loc>
-      <image:title>Nissan Terrano To Come Back But This Time As Fortuner Rival</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-car-launches-in-dec-2026-mahindra-honda-vw-jsw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:53:19+00:00</news:publication_date>
-      <news:title>New Car Launches In Dec 2026 - Mahindra, Honda, VW, JSW</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/honda-alpha-electric-suv-india-exterior-interior-4.jpg</image:loc>
-      <image:title>New Car Launches In Dec 2026 - Mahindra, Honda, VW, JSW</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-developing-new-premium-mpv-to-rival-toyota-innova-hycross/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:50:40+00:00</news:publication_date>
-      <news:title>Hyundai Developing New Premium MPV To Rival Toyota Innova Hycross, Could Get Diesel Engine</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Hyundai-Stargazer-Global-Unveil.jpg</image:loc>
-      <image:title>Hyundai Developing New Premium MPV To Rival Toyota Innova Hycross, Could Get Diesel Engine</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-2w-sales-breakup-oct-2026-activa-shine-unicorn-dio-hornet-c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:40:47+00:00</news:publication_date>
-      <news:title>Honda 2W Sales Breakup Oct 2026 - Activa, Shine, Unicorn, Dio, Hornet, CB350, SP160</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/new-honda-activa-scooter-sales.jpg</image:loc>
-      <image:title>Honda 2W Sales Breakup Oct 2026 - Activa, Shine, Unicorn, Dio, Hornet, CB350, SP160</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/production-spec-honda-alpha-electric-suv-teased-again-new-details/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:30:55+00:00</news:publication_date>
-      <news:title>Production-Spec Honda Alpha Electric SUV Teased Again</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Honda-Alpha-02-Front-Details.jpg</image:loc>
-      <image:title>Production-Spec Honda Alpha Electric SUV Teased Again</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/10-jsw-combat-suvs-spied-together-multiple-units-spotted-before-l/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T05:59:44+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/jsw-combat-suv-spied-8.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/a-5-seat-electric-car-now-costs-only-rs-2-lakh-more-than-an-elect/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T05:58:13+00:00</news:publication_date>
-      <news:title>A 5 Seat Electric Car Now Costs Only Rs. 2 Lakh More Than An Electric Auto</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_tiago_ev_just_2_lakh_costlier_than_bajaj_electric_auto_featured_5cb9eaef11.webp</image:loc>
-      <image:title>A 5 Seat Electric Car Now Costs Only Rs. 2 Lakh More Than An Electric Auto</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indian-grandmas-gift-grandson-a-rare-lamborghini-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T05:07:37+00:00</news:publication_date>
-      <news:title>Indian Grandmas Gift Grandson A Rare Lamborghini [Video]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_grandmas_gift_lamborghini_aventador_svj_07603501a7.webp</image:loc>
-      <image:title>Indian Grandmas Gift Grandson A Rare Lamborghini [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-mercury-to-be-a-new-entry-level-ioniq-suv-coming-next-yea/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T04:00:02+00:00</news:publication_date>
-      <news:title>Hyundai Mercury To Be A New Entry Level Ioniq SUV Coming Next Year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Hyundai-Mercury-Concept-4.jpg</image:loc>
-      <image:title>Hyundai Mercury To Be A New Entry Level Ioniq SUV Coming Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/re-himalayan-750-vs-rivals-f450-gs-nx500-versys-650-atlas-585/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T03:45:32+00:00</news:publication_date>
-      <news:title>RE Himalayan 750 vs Rivals - F450 GS, NX500, Versys 650, Atlas 585</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/re-himalayan-450-vs-rivals-cover.jpg</image:loc>
-      <image:title>RE Himalayan 750 vs Rivals - F450 GS, NX500, Versys 650, Atlas 585</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/e25-petrol-not-cleared-yet-govt-says-more-tests-needed-before-mov/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T03:28:13+00:00</news:publication_date>
-      <news:title>E25 Petrol Not Cleared Yet: Govt Says More Tests Needed Before Moving Beyond E20</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/oil_minister_hardeep_puri_on_e25_petrol_featured_aac269f1cf.webp</image:loc>
-      <image:title>E25 Petrol Not Cleared Yet: Govt Says More Tests Needed Before Moving Beyond E20</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/10-7-seat-cars-launching-in-2027-tata-safari-ev-to-all-new-toyota/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T03:01:09+00:00</news:publication_date>
-      <news:title>10 7 Seat Cars Launching In 2027: Tata Safari EV To All New Toyota Fortuner</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/10_new_7_seat_cars_for_2027_featured_40faf12384.webp</image:loc>
-      <image:title>10 7 Seat Cars Launching In 2027: Tata Safari EV To All New Toyota Fortuner</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-toyota-cars-launching-next-year/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T02:54:44+00:00</news:publication_date>
-      <news:title>3 New Toyota Cars Launching  Next Year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Three_New_Toyotas_for_2027_Featured_d082b34240.webp</image:loc>
-      <image:title>3 New Toyota Cars Launching  Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/electric-car-sales-surge-7291-during-festive-2026-tata-on-top/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T02:30:18+00:00</news:publication_date>
-      <news:title>Electric Car Sales Surge 72.91% During Festive 2026, Tata On Top</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/Tata-Sierra-EV-17.jpg</image:loc>
-      <image:title>Electric Car Sales Surge 72.91% During Festive 2026, Tata On Top</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-toyota-and-maruti-mpvs-launching-soon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T02:19:22+00:00</news:publication_date>
-      <news:title>5 New Toyota and Maruti MPVs Launching Soon</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_Upcoming_Maruti_and_Toyota_MP_Vs_Featured_91c1f4f56a.webp</image:loc>
-      <image:title>5 New Toyota and Maruti MPVs Launching Soon</image:title>
     </image:image>
   </url>
 </urlset>

@@ -3,39 +3,299 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-02T01:17:13Z</lastmod>
+    <lastmod>2026-12-02T07:09:22Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-02T01:17:13Z</lastmod>
+    <lastmod>2026-12-02T07:09:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-02T01:17:13Z</lastmod>
+    <lastmod>2026-12-02T07:09:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-02T01:17:13Z</lastmod>
+    <lastmod>2026-12-02T07:09:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-02T01:17:13Z</lastmod>
+    <lastmod>2026-12-02T07:09:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-02T01:17:13Z</lastmod>
+    <lastmod>2026-12-02T07:09:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-launched-all-the-info-you-need-live-blog/</loc>
+    <lastmod>2026-12-02T06:41:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/alpha_live_featured_8c9d47e201.webp</image:loc>
+      <image:title>Honda ALPHA Launched: All The Info You Need (Live Blog)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-alpha-launched-all-the-info-you-need-live-blog/</loc>
+    <lastmod>2026-12-02T06:41:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/alpha_live_featured_8c9d47e201.webp</image:loc>
+      <image:title>Honda ALPHA Launched: All The Info You Need (Live Blog)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/updated-bajaj-dominar-400-gets-5-inch-tft-launched-at-rs-214-lakh/</loc>
+    <lastmod>2026-12-02T06:20:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Dominar_400_Riding_Front_1400x800.jpg</image:loc>
+      <image:title>Updated Bajaj Dominar 400 Gets 5-Inch TFT, Launched At Rs. 2.14 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/updated-bajaj-dominar-400-gets-5-inch-tft-launched-at-rs-214-lakh/</loc>
+    <lastmod>2026-12-02T06:20:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Dominar_400_Riding_Front_1400x800.jpg</image:loc>
+      <image:title>Updated Bajaj Dominar 400 Gets 5-Inch TFT, Launched At Rs. 2.14 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/chinese-company-foxconn-has-just-copied-the-tata-sierras-design/</loc>
+    <lastmod>2026-12-02T06:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/chinese_company_copies_tata_sierra_design_2caf61cb11.webp</image:loc>
+      <image:title>Chinese Company Foxconn Has Just Copied The Tata Sierra&#x27;s Design!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/chinese-company-foxconn-has-just-copied-the-tata-sierras-design/</loc>
+    <lastmod>2026-12-02T06:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/chinese_company_copies_tata_sierra_design_2caf61cb11.webp</image:loc>
+      <image:title>Chinese Company Foxconn Has Just Copied The Tata Sierra&#x27;s Design!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-crosses-4-lakh-ev-sales-delivers-25000-cars-during-diwali/</loc>
+    <lastmod>2026-12-02T05:30:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2023/09/2023-tata-nexon-ev-facelift-30.jpg</image:loc>
+      <image:title>Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-crosses-4-lakh-ev-sales-delivers-25000-cars-during-diwali/</loc>
+    <lastmod>2026-12-02T05:30:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2023/09/2023-tata-nexon-ev-facelift-30.jpg</image:loc>
+      <image:title>Tata Crosses 4 Lakh EV Sales, Delivers 25,000+ Cars During Diwali</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-honda-avancier-hybrid-suv-thailand-launch-price-188m-baht-rs-/</loc>
+    <lastmod>2026-12-02T05:26:29+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-honda-avancier-production-starts-in-thailand-2-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-honda-avancier-hybrid-suv-thailand-launch-price-188m-baht-rs-/</loc>
+    <lastmod>2026-12-02T05:26:29+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-honda-avancier-production-starts-in-thailand-2-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-zr-v-price-hiked-by-rs-2-lakh-first-two-batches-sold-out/</loc>
+    <lastmod>2026-12-02T05:10:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/honda-zr-v-review.jpg</image:loc>
+      <image:title>Honda ZR-V Price Hiked By Rs 2 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-zr-v-price-hiked-by-rs-2-lakh-first-two-batches-sold-out/</loc>
+    <lastmod>2026-12-02T05:10:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/honda-zr-v-review.jpg</image:loc>
+      <image:title>Honda ZR-V Price Hiked By Rs 2 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/plug-in-hybrid-suvs-promise-over-1000-km-range-but-what-happens-i/</loc>
+    <lastmod>2026-12-02T05:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/what_if_you_dont_charge_a_plug_in_hybrid_ec60f57173.webp</image:loc>
+      <image:title>Plug-In Hybrid SUVs Promise Over 1,000 Km Range: But What Happens If You Never Charge Them?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/plug-in-hybrid-suvs-promise-over-1000-km-range-but-what-happens-i/</loc>
+    <lastmod>2026-12-02T05:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/what_if_you_dont_charge_a_plug_in_hybrid_ec60f57173.webp</image:loc>
+      <image:title>Plug-In Hybrid SUVs Promise Over 1,000 Km Range: But What Happens If You Never Charge Them?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renault-duster-hybrid-owner-shares-why-he-chose-it-over-tata-sier/</loc>
+    <lastmod>2026-12-02T04:10:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/renault_duster_hybrid_owner_explains_why_he_chose_the_car_f18d4b3cf6.webp</image:loc>
+      <image:title>Renault Duster Hybrid Owner Shares Why He Chose It Over Tata Sierra and Others</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/renault-duster-hybrid-owner-shares-why-he-chose-it-over-tata-sier/</loc>
+    <lastmod>2026-12-02T04:10:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/renault_duster_hybrid_owner_explains_why_he_chose_the_car_f18d4b3cf6.webp</image:loc>
+      <image:title>Renault Duster Hybrid Owner Shares Why He Chose It Over Tata Sierra and Others</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/how-tata-plans-to-stay-market-leader-5-new-electric-suvs-lined-up/</loc>
+    <lastmod>2026-12-02T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/upcoming_tata_electric_suvs_ceb42f887d.webp</image:loc>
+      <image:title>The Truth Revealed: How Tata Plans To Stay Market Leader: 5 New Electric SUVs Lined Up</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/how-tata-plans-to-stay-market-leader-5-new-electric-suvs-lined-up/</loc>
+    <lastmod>2026-12-02T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/upcoming_tata_electric_suvs_ceb42f887d.webp</image:loc>
+      <image:title>The Truth Revealed: How Tata Plans To Stay Market Leader: 5 New Electric SUVs Lined Up</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-energy-suvs-from-jsw-motors-launching-in-2027-icaur-v23-to-/</loc>
+    <lastmod>2026-12-02T02:42:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_jsw_new_energy_suvs_a09d4e530f.webp</image:loc>
+      <image:title>3 New Energy SUVs From JSW Motors Launching In 2027: iCaur V23 To Jaecoo J5</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/3-new-energy-suvs-from-jsw-motors-launching-in-2027-icaur-v23-to-/</loc>
+    <lastmod>2026-12-02T02:42:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_jsw_new_energy_suvs_a09d4e530f.webp</image:loc>
+      <image:title>3 New Energy SUVs From JSW Motors Launching In 2027: iCaur V23 To Jaecoo J5</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/4-new-honda-suvs-for-india-starting-today/</loc>
+    <lastmod>2026-12-02T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_upcoming_suvs_india_featured_87fb629995.webp</image:loc>
+      <image:title>4 New Honda SUVs For India Starting Today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/4-new-honda-suvs-for-india-starting-today/</loc>
+    <lastmod>2026-12-02T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_upcoming_suvs_india_featured_87fb629995.webp</image:loc>
+      <image:title>4 New Honda SUVs For India Starting Today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/5-new-royal-enfield-himalayan-750-challengers-coming-soon-norton-/</loc>
+    <lastmod>2026-12-02T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/himalayan_challenger_featured_00d8c74346.webp</image:loc>
+      <image:title>5 New Royal Enfield Himalayan 750 Challengers Coming Soon: Norton Atlas To Kawasaki KLE500</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/5-new-royal-enfield-himalayan-750-challengers-coming-soon-norton-/</loc>
+    <lastmod>2026-12-02T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/himalayan_challenger_featured_00d8c74346.webp</image:loc>
+      <image:title>5 New Royal Enfield Himalayan 750 Challengers Coming Soon: Norton Atlas To Kawasaki KLE500</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renault-duster-13l-mpfi-turbo-140-ps-confirmed-in-owners-manual-l/</loc>
+    <lastmod>2026-12-02T01:31:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/renault-duster-new.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/renault-duster-13l-mpfi-turbo-140-ps-confirmed-in-owners-manual-l/</loc>
+    <lastmod>2026-12-02T01:31:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/renault-duster-new.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/vinfast-buys-nissans-mexico-factory-to-make-latin-america-entry/</loc>
@@ -195,6 +455,26 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Ola_Electric_Falls_Greaves_Takes_Sixth_Place_Featured_2fd7b7a7b8.webp</image:loc>
       <image:title>Ola Electric Market Share Plummets To Below 4 %: Slips To 6th Spot Behind Greaves Electric</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/royal-enfield-2026-november-numbers-more-bikes-sold-at-home/</loc>
+    <lastmod>2026-12-01T12:07:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Himalayan-750.jpeg</image:loc>
+      <image:title>Royal Enfield 2026 November Numbers: More Bikes Sold at Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/royal-enfield-2026-november-numbers-more-bikes-sold-at-home/</loc>
+    <lastmod>2026-12-01T12:07:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Himalayan-750.jpeg</image:loc>
+      <image:title>Royal Enfield 2026 November Numbers: More Bikes Sold at Home</image:title>
     </image:image>
   </url>
   <url>
@@ -2755,286 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mini-Cooper-SE-Electric-3.jpg</image:loc>
       <image:title>New Gen Mini Cooper SE Launched In India At Rs. 53.9 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/harley-davidson-turns-17-in-india-with-mission-the-big-ride/</loc>
-    <lastmod>2026-11-27T10:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Artie-Starrs-Pawan-Munjal.jpeg</image:loc>
-      <image:title>Harley-Davidson Turns 17 in India With Mission: The Big RIDE</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/harley-davidson-turns-17-in-india-with-mission-the-big-ride/</loc>
-    <lastmod>2026-11-27T10:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Artie-Starrs-Pawan-Munjal.jpeg</image:loc>
-      <image:title>Harley-Davidson Turns 17 in India With Mission: The Big RIDE</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/karnataka-govt-finds-evidence-of-excess-ethanol-being-dispensed-a/</loc>
-    <lastmod>2026-11-27T10:23:55+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/karnataka_govt_issues_IOC_showcase_notice_excess_ethanol_dispensed_featured_c1e8cb86d9.webp</image:loc>
-      <image:title>Karnataka Govt Finds Evidence Of Excess Ethanol Being Dispensed At Blending Terminal: Issues Showcause Notice To IOC</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/karnataka-govt-finds-evidence-of-excess-ethanol-being-dispensed-a/</loc>
-    <lastmod>2026-11-27T10:23:55+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/karnataka_govt_issues_IOC_showcase_notice_excess_ethanol_dispensed_featured_c1e8cb86d9.webp</image:loc>
-      <image:title>Karnataka Govt Finds Evidence Of Excess Ethanol Being Dispensed At Blending Terminal: Issues Showcause Notice To IOC</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mini-cooper-se-launch-price-rs-5390-l-paul-smith-editions-ice-and/</loc>
-    <lastmod>2026-11-27T10:13:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/bmw-india-mini-launch-kareena-kapoor-2.jpg.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mini-cooper-se-launch-price-rs-5390-l-paul-smith-editions-ice-and/</loc>
-    <lastmod>2026-11-27T10:13:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/bmw-india-mini-launch-kareena-kapoor-2.jpg.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/festive-2026-tractor-sales-cross-1-lakh-units-as-mahindra-dominat/</loc>
-    <lastmod>2026-11-27T10:00:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-tractors.jpg</image:loc>
-      <image:title>Festive 2026: Tractor Sales Cross 1 Lakh Units As Mahindra Dominates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/festive-2026-tractor-sales-cross-1-lakh-units-as-mahindra-dominat/</loc>
-    <lastmod>2026-11-27T10:00:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-tractors.jpg</image:loc>
-      <image:title>Festive 2026: Tractor Sales Cross 1 Lakh Units As Mahindra Dominates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indian-govts-stupid-new-rule-is-making-highway-travel-risky/</loc>
-    <lastmod>2026-11-27T09:52:45+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/govt_rule_making_highway_travel_risky_dcd92cb999.webp</image:loc>
-      <image:title>Indian Govt&#x27;s Stupid New Rule Is Making Highway Travel Risky</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/indian-govts-stupid-new-rule-is-making-highway-travel-risky/</loc>
-    <lastmod>2026-11-27T09:52:45+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/govt_rule_making_highway_travel_risky_dcd92cb999.webp</image:loc>
-      <image:title>Indian Govt&#x27;s Stupid New Rule Is Making Highway Travel Risky</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-800-chassis-100014-a-place-in-automotive-history/</loc>
-    <lastmod>2026-11-27T09:39:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Maruti-800-First-Car.jpeg</image:loc>
-      <image:title>Inside Look: Maruti 800 Chassis 100014 - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/maruti-800-chassis-100014-a-place-in-automotive-history/</loc>
-    <lastmod>2026-11-27T09:39:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Maruti-800-First-Car.jpeg</image:loc>
-      <image:title>Inside Look: Maruti 800 Chassis 100014 - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/how-hyundai-plans-to-steal-tatas-electric-car-market-share/</loc>
-    <lastmod>2026-11-27T07:48:27+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/how_hyundai_plans_to_steal_tata_ev_mmarket_share_16add49d5e.webp</image:loc>
-      <image:title>The Truth Revealed: How Hyundai Plans To Steal Tata&#x27;s Electric Car Market Share</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/how-hyundai-plans-to-steal-tatas-electric-car-market-share/</loc>
-    <lastmod>2026-11-27T07:48:27+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/how_hyundai_plans_to_steal_tata_ev_mmarket_share_16add49d5e.webp</image:loc>
-      <image:title>The Truth Revealed: How Hyundai Plans To Steal Tata&#x27;s Electric Car Market Share</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-big-january-2027-launches-from-tata-mahindra-and-hyundai/</loc>
-    <lastmod>2026-11-27T07:12:46+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/upcoming_jan_launches_d980128b0c.webp</image:loc>
-      <image:title>3 Big January 2027 Launches From Tata, Mahindra And Hyundai</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-big-january-2027-launches-from-tata-mahindra-and-hyundai/</loc>
-    <lastmod>2026-11-27T07:12:46+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/upcoming_jan_launches_d980128b0c.webp</image:loc>
-      <image:title>3 Big January 2027 Launches From Tata, Mahindra And Hyundai</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-facelift-vs-kia-sorento-who-should-buy-what/</loc>
-    <lastmod>2026-11-27T07:08:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Toyota_Innova_Hy_Cross_Hybrid_Facelift_vs_Kia_Sorento_Hybrid_Featured_63bd38ccb3.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-facelift-vs-kia-sorento-who-should-buy-what/</loc>
-    <lastmod>2026-11-27T07:08:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Toyota_Innova_Hy_Cross_Hybrid_Facelift_vs_Kia_Sorento_Hybrid_Featured_63bd38ccb3.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2026-festive-sales-car-volumes-decline-716-to-748-lakh-units/</loc>
-    <lastmod>2026-11-27T07:00:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/MAHINDRA-THAR-OG-2.jpg</image:loc>
-      <image:title>2026 Festive Sales: Car Volumes Decline 7.16% To 7.48 Lakh Units</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2026-festive-sales-car-volumes-decline-716-to-748-lakh-units/</loc>
-    <lastmod>2026-11-27T07:00:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/MAHINDRA-THAR-OG-2.jpg</image:loc>
-      <image:title>2026 Festive Sales: Car Volumes Decline 7.16% To 7.48 Lakh Units</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-mercury-electric-suv-debuts-previews-ioniq-m-with-battery/</loc>
-    <lastmod>2026-11-27T06:49:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-hyundai-ioniq-mercury-concept-suv-debuts-4.jpg</image:loc>
-      <image:title>Inside Look: Hyundai Mercury Electric SUV Debuts - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-mercury-electric-suv-debuts-previews-ioniq-m-with-battery/</loc>
-    <lastmod>2026-11-27T06:49:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-hyundai-ioniq-mercury-concept-suv-debuts-4.jpg</image:loc>
-      <image:title>Inside Look: Hyundai Mercury Electric SUV Debuts - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-facelift-vs-mg-hector-tomahawk-phev-who-sho/</loc>
-    <lastmod>2026-11-27T06:18:52+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/MG_Hector_Tomahawk_PHEV_vs_Toyota_Innova_Hybrid_Flex_Fuel_Facelift_Featured_c631ee71d9.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-facelift-vs-mg-hector-tomahawk-phev-who-sho/</loc>
-    <lastmod>2026-11-27T06:18:52+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/MG_Hector_Tomahawk_PHEV_vs_Toyota_Innova_Hybrid_Flex_Fuel_Facelift_Featured_c631ee71d9.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-punch-ev-has-done-what-no-other-electric-car-has-5000-cars-s/</loc>
-    <lastmod>2026-11-27T06:11:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_punch_ev_makes_history_5_000_monthly_dispatches_featured_eadecc2b6b.webp</image:loc>
-      <image:title>Tata Punch EV Has Done What No Other Electric Car Has: 5,000 Cars Sold In A Single Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tata-punch-ev-has-done-what-no-other-electric-car-has-5000-cars-s/</loc>
-    <lastmod>2026-11-27T06:11:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_punch_ev_makes_history_5_000_monthly_dispatches_featured_eadecc2b6b.webp</image:loc>
-      <image:title>Tata Punch EV Has Done What No Other Electric Car Has: 5,000 Cars Sold In A Single Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/350cc-to-500cc-motorcycle-sales-oct-2026-re-honda-triumph-ktm-baj/</loc>
-    <lastmod>2026-11-27T05:31:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-honda-cb350c-launch-price-5.jpg</image:loc>
-      <image:title>350cc To 500cc Motorcycle Sales Oct 2026 - RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/350cc-to-500cc-motorcycle-sales-oct-2026-re-honda-triumph-ktm-baj/</loc>
-    <lastmod>2026-11-27T05:31:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-honda-cb350c-launch-price-5.jpg</image:loc>
-      <image:title>350cc To 500cc Motorcycle Sales Oct 2026 - RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki</image:title>
     </image:image>
   </url>
 </urlset>
