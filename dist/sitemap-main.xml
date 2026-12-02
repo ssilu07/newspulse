@@ -3,39 +3,79 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-02T15:12:21Z</lastmod>
+    <lastmod>2026-12-02T17:52:24Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-02T15:12:21Z</lastmod>
+    <lastmod>2026-12-02T17:52:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-02T15:12:21Z</lastmod>
+    <lastmod>2026-12-02T17:52:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-02T15:12:21Z</lastmod>
+    <lastmod>2026-12-02T17:52:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-02T15:12:21Z</lastmod>
+    <lastmod>2026-12-02T17:52:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-02T15:12:21Z</lastmod>
+    <lastmod>2026-12-02T17:52:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/motovolt-urbn-x-launched-at-rs-57999-no-licence-needed-25-kph-top/</loc>
+    <lastmod>2026-12-02T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbn_x_launched_in_india_59c015de5e.webp</image:loc>
+      <image:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/motovolt-urbn-x-launched-at-rs-57999-no-licence-needed-25-kph-top/</loc>
+    <lastmod>2026-12-02T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbn_x_launched_in_india_59c015de5e.webp</image:loc>
+      <image:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-variants-explained-which-variant-offers-what/</loc>
+    <lastmod>2026-12-02T16:03:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_variants_explained_ce8c9ed4eb.webp</image:loc>
+      <image:title>Honda ALPHA Variants Explained: Which Variant Offers What?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-alpha-variants-explained-which-variant-offers-what/</loc>
+    <lastmod>2026-12-02T16:03:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_variants_explained_ce8c9ed4eb.webp</image:loc>
+      <image:title>Honda ALPHA Variants Explained: Which Variant Offers What?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/up-to-49-off-on-byd-electric-cars-whats-going-on/</loc>
@@ -2995,46 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/ayodhya_baba_buys_8_toyota_single_day_worth_5_crore_featured_dd38d61d50.webp</image:loc>
       <image:title>Ayodhya Baba Buys 8 Toyotas Worth Rs 5 Crore On A Single Day [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/150cc-to-200cc-motorcycle-sales-oct-2026-pulsar-apache-unicorn-fz/</loc>
-    <lastmod>2026-11-28T07:45:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-bajaj-pulsar-rs-200-launch-price-usd-forks-tft-display-11.jpg</image:loc>
-      <image:title>150cc to 200cc Motorcycle Sales Oct 2026 - Pulsar, Apache, Unicorn, FZ, MT15, R15, XSR, Xpulse, KTM, Xtreme</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/150cc-to-200cc-motorcycle-sales-oct-2026-pulsar-apache-unicorn-fz/</loc>
-    <lastmod>2026-11-28T07:45:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/new-bajaj-pulsar-rs-200-launch-price-usd-forks-tft-display-11.jpg</image:loc>
-      <image:title>150cc to 200cc Motorcycle Sales Oct 2026 - Pulsar, Apache, Unicorn, FZ, MT15, R15, XSR, Xpulse, KTM, Xtreme</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/on-video-volkswagen-sub-4-meter-suv-thats-launching-in-india-soon/</loc>
-    <lastmod>2026-11-28T07:27:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/volkswagen_tengo_video_featured_a5184a6f96.webp</image:loc>
-      <image:title>On Video: Volkswagen Sub-4 Meter SUV That&#x27;s Launching In India Soon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/on-video-volkswagen-sub-4-meter-suv-thats-launching-in-india-soon/</loc>
-    <lastmod>2026-11-28T07:27:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/volkswagen_tengo_video_featured_a5184a6f96.webp</image:loc>
-      <image:title>On Video: Volkswagen Sub-4 Meter SUV That&#x27;s Launching In India Soon</image:title>
     </image:image>
   </url>
 </urlset>

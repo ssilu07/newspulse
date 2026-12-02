@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/motovolt-urbn-x-launched-at-rs-57999-no-licence-needed-25-kph-top/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:05:00+00:00</news:publication_date>
+      <news:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbn_x_launched_in_india_59c015de5e.webp</image:loc>
+      <image:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-variants-explained-which-variant-offers-what/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:03:06+00:00</news:publication_date>
+      <news:title>Honda ALPHA Variants Explained: Which Variant Offers What?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_variants_explained_ce8c9ed4eb.webp</image:loc>
+      <image:title>Honda ALPHA Variants Explained: Which Variant Offers What?</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/up-to-49-off-on-byd-electric-cars-whats-going-on/</loc>
     <news:news>
       <news:publication>
@@ -1245,36 +1275,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/01/Jetour-T2-1.jpg</image:loc>
       <image:title>5+ New Car Launches Happening In December 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/500-units-of-jsw-combat-pioneers-edition-suv-sold-out-in-60-minut/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:41:10+00:00</news:publication_date>
-      <news:title>500 Units Of JSW Combat Pioneers Edition SUV Sold Out In 60 Minutes</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_pioneers_edition_phev_suv_sold_out_60_minutes_featured_e65425108b.webp</image:loc>
-      <image:title>500 Units Of JSW Combat Pioneers Edition SUV Sold Out In 60 Minutes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/200cc-to-350cc-motorcycle-sales-oct-2026-ronin-pulsar-ktm-avenger/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:27:14+00:00</news:publication_date>
-      <news:title>200cc To 350cc Motorcycle Sales Oct 2026 - Ronin, Pulsar, KTM, Avenger, V Strom, Apache RTX, Xtreme</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2022/07/tvs-ronin-details-photos-review-accessories-32.jpg</image:loc>
-      <image:title>200cc To 350cc Motorcycle Sales Oct 2026 - Ronin, Pulsar, KTM, Avenger, V Strom, Apache RTX, Xtreme</image:title>
     </image:image>
   </url>
 </urlset>
