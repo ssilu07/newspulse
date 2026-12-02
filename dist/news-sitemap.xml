@@ -3,6 +3,186 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-first-tv-commercial-released/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T11:05:00+00:00</news:publication_date>
+      <news:title>Honda ALPHA Electric SUV: First TV Commercial Released</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_tv_commercial_released_04725ab684.webp</image:loc>
+      <image:title>Honda ALPHA Electric SUV: First TV Commercial Released</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-iqube-st-with-android-auto-launched-at-rs-190-lakh-gets-8-inc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:34:09+00:00</news:publication_date>
+      <news:title>TVS iQube ST With Android Auto Launched At Rs. 1.90 Lakh, Gets 8-Inch TFT</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/TVS_iQube_ST_Android_Auto_01.jpg</image:loc>
+      <image:title>TVS iQube ST With Android Auto Launched At Rs. 1.90 Lakh, Gets 8-Inch TFT</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-be-07-interior-spied/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:05:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_be07_interior_spied_590d80f880.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-bajaj-dominar-400-launched-at-rs-214-lakh-tft-google-maps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:27:19+00:00</news:publication_date>
+      <news:title>New Bajaj Dominar 400 Launched At Rs 2.14 Lakh - TFT, Google Maps</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-bajaj-dominar-400-tft-display-launch-price-4.jpg</image:loc>
+      <image:title>New Bajaj Dominar 400 Launched At Rs 2.14 Lakh - TFT, Google Maps</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-iqube-st-with-android-auto-launch-price-rs-190-lakh-212-km-ra/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:17:32+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-iqube-android-auto-launch-price-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/american-buggy-maker-to-tvs-owned-norton-do-not-use-manx-name/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:05:00+00:00</news:publication_date>
+      <news:title>American Buggy-Maker To TVS-Owned Norton: Do Not Use &#x27;Manx&#x27; Name!</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/meyers_manx_sues_norton_d404880b73.webp</image:loc>
+      <image:title>American Buggy-Maker To TVS-Owned Norton: Do Not Use &#x27;Manx&#x27; Name!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-launched-in-india-priced-from-rs-1899-la/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:27:23+00:00</news:publication_date>
+      <news:title>Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Honda-Alpha.jpg</image:loc>
+      <image:title>Honda Alpha Electric SUV Launched In India, Priced From Rs. 18.99 Lakhs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-safariev-interior-spied-3-screens-and-digital-mirror-confirm/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:26:18+00:00</news:publication_date>
+      <news:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_safari_ev_interior_spied_a72ba04219.webp</image:loc>
+      <image:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-launched-in-india-at-rs-1899-lakh-deliveries-to-start/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:39:54+00:00</news:publication_date>
+      <news:title>Honda ALPHA Launched In India At Rs 18.99 Lakh: Deliveries To Start In January 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/alpha_ev_launched_featured_f998acdf5f.webp</image:loc>
+      <image:title>Honda ALPHA Launched In India At Rs 18.99 Lakh: Deliveries To Start In January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-launch-price-rs-1899-l-baas-rs-1089-l-51/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:39:41+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-honda-alpha-global-debut-india-launch-cover-2.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-launched-at-rs-1089-lakh-bookings-open/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:28:27+00:00</news:publication_date>
+      <news:title>Honda Alpha Electric SUV Launched At Rs. 10.89 Lakh, Bookings Open</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Honda_Alpha_05_1400x800.jpg</image:loc>
+      <image:title>Honda Alpha Electric SUV Launched At Rs. 10.89 Lakh, Bookings Open</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/bharat-ncap-20-from-october-2027-scoring-5-star-ratings-to-become/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:14:24+00:00</news:publication_date>
+      <news:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/bharat_ncap_2_what_to_expect_56e59670e5.webp</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/honda-alpha-launched-all-the-info-you-need-live-blog/</loc>
     <news:news>
       <news:publication>
@@ -108,6 +288,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/ford-to-end-car-production-in-germany-after-over-100-years/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T04:30:40+00:00</news:publication_date>
+      <news:title>Ford To End Car Production In Germany After Over 100 Years</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Ford_Mustang_1400x800.jpg</image:loc>
+      <image:title>Ford To End Car Production In Germany After Over 100 Years</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/renault-duster-hybrid-owner-shares-why-he-chose-it-over-tata-sier/</loc>
     <news:news>
       <news:publication>
@@ -195,6 +390,21 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/renault-duster-new.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-launches-today-what-to-expect-from-hondas-first-ev-fo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:15:00+00:00</news:publication_date>
+      <news:title>Honda Alpha Launches Today: What To Expect From Honda&#x27;s First EV For India</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/alpha_ev_featured_424eba5340.webp</image:loc>
+      <image:title>Honda Alpha Launches Today: What To Expect From Honda&#x27;s First EV For India</image:title>
     </image:image>
   </url>
   <url>
@@ -975,111 +1185,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/2027-tata-nexon-spied-sierra-like-headlight-touchscreen.jpg</image:loc>
       <image:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/groom-demands-mahindra-scorpio-before-marriage-brides-family-gift/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:41:29+00:00</news:publication_date>
-      <news:title>Groom Demands Mahindra Scorpio Before Marriage: Bride&#x27;s Family Gifts Toy Thar &amp; Cancels Wedding [Video]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/groom_demands_mahindra_scorpio_gets_thar_toy_featured_83f74ad0a7.webp</image:loc>
-      <image:title>Groom Demands Mahindra Scorpio Before Marriage: Bride&#x27;s Family Gifts Toy Thar &amp; Cancels Wedding [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-is-it-overpriced-we-analyze/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:28:46+00:00</news:publication_date>
-      <news:title>Royal Enfield Himalayan 750: Is It Overpriced? We Analyze</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/himalayan_750_overpriced_explained_4299b90ba3.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750: Is It Overpriced? We Analyze</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-electric-scooter-patented-in-india-next-from-keeway/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T09:02:42+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/ezi-tecojet-patented-in-india.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/buying-a-car-in-december-2026-instead-of-january-2027-how-much-re/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T08:53:56+00:00</news:publication_date>
-      <news:title>Buying A Car In December 2026 Instead Of January 2027: How Much Resale Value Will You Actually Lose?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/buy_car_in_december_or_january_featured_adc1200bf8.webp</image:loc>
-      <image:title>Buying A Car In December 2026 Instead Of January 2027: How Much Resale Value Will You Actually Lose?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/upcoming-jsw-combat-phev-fully-revealed-ahead-of-launch-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:36:23+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_phev_fully_revealed_new_video_featured_65565813ec.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/vinfast-vf6-electric-suv-owner-have-spent-zero-rupees-to-drive-29/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:24:42+00:00</news:publication_date>
-      <news:title>VinFast VF6 Electric SUV Owner: Have Spent Zero Rupees To Drive 29,000 km</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/vf5_featured_70d03c4136.webp</image:loc>
-      <image:title>VinFast VF6 Electric SUV Owner: Have Spent Zero Rupees To Drive 29,000 km</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-carens-clavis-ev-owners-get-lifetime-battery-warranty-for-jus/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:24:10+00:00</news:publication_date>
-      <news:title>Kia Carens Clavis EV Owners Get Lifetime Battery Warranty For Just Rs. 3,400</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kia_carens_clavis_ev_extended_battery_lifetime_warranty_1a7b2d7141.webp</image:loc>
-      <image:title>Kia Carens Clavis EV Owners Get Lifetime Battery Warranty For Just Rs. 3,400</image:title>
     </image:image>
   </url>
 </urlset>
