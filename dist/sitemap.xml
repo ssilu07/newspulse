@@ -3,39 +3,219 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-03T11:54:04Z</lastmod>
+    <lastmod>2026-12-03T16:06:52Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-03T11:54:04Z</lastmod>
+    <lastmod>2026-12-03T16:06:52Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-03T11:54:04Z</lastmod>
+    <lastmod>2026-12-03T16:06:52Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-03T11:54:04Z</lastmod>
+    <lastmod>2026-12-03T16:06:52Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-03T11:54:04Z</lastmod>
+    <lastmod>2026-12-03T16:06:52Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-03T11:54:04Z</lastmod>
+    <lastmod>2026-12-03T16:06:52Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-phev-launched-in-india-at-rs-4099-lakh-1100-km-range/</loc>
+    <lastmod>2026-12-03T15:48:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/Jetour-T2-3.jpg</image:loc>
+      <image:title>JSW Combat PHEV Launched In India At Rs. 40.99 Lakh - 1,100+ Km Range</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-phev-launched-in-india-at-rs-4099-lakh-1100-km-range/</loc>
+    <lastmod>2026-12-03T15:48:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/Jetour-T2-3.jpg</image:loc>
+      <image:title>JSW Combat PHEV Launched In India At Rs. 40.99 Lakh - 1,100+ Km Range</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-cars-price-hike-from-january-2027-up-to-35/</loc>
+    <lastmod>2026-12-03T15:39:23+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-XUV-3XO-ZNG.jpg</image:loc>
+      <image:title>Price Hike Alert: Mahindra Cars Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-cars-price-hike-from-january-2027-up-to-35/</loc>
+    <lastmod>2026-12-03T15:39:23+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-XUV-3XO-ZNG.jpg</image:loc>
+      <image:title>Price Hike Alert: Mahindra Cars Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/an-unplanned-ev-road-trip-to-goa-in-the-mahindra-xev-9s/</loc>
+    <lastmod>2026-12-03T15:34:39+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-XEV-9S-Mumbai-To-Goa.jpg</image:loc>
+      <image:title>An Unplanned EV Road Trip To Goa In The Mahindra XEV 9S</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/an-unplanned-ev-road-trip-to-goa-in-the-mahindra-xev-9s/</loc>
+    <lastmod>2026-12-03T15:34:39+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-XEV-9S-Mumbai-To-Goa.jpg</image:loc>
+      <image:title>An Unplanned EV Road Trip To Goa In The Mahindra XEV 9S</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-developing-new-strong-hybrid-flex-fuel-powertrain-for-india/</loc>
+    <lastmod>2026-12-03T14:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_developing_new_strong_hybrid_flex_fiuel_engine_21dd6de3ee.webp</image:loc>
+      <image:title>Honda Developing New Strong Hybrid Flex Fuel Powertrain For India!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-developing-new-strong-hybrid-flex-fuel-powertrain-for-india/</loc>
+    <lastmod>2026-12-03T14:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_developing_new_strong_hybrid_flex_fiuel_engine_21dd6de3ee.webp</image:loc>
+      <image:title>Honda Developing New Strong Hybrid Flex Fuel Powertrain For India!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mg-m9-sales-cross-3000-units-why-is-it-selling-so-well/</loc>
+    <lastmod>2026-12-03T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_m9_sales_milestone_86f962e82e.webp</image:loc>
+      <image:title>MG M9 Sales Cross 3,000 Units: Why Is It Selling So Well?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mg-m9-sales-cross-3000-units-why-is-it-selling-so-well/</loc>
+    <lastmod>2026-12-03T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_m9_sales_milestone_86f962e82e.webp</image:loc>
+      <image:title>MG M9 Sales Cross 3,000 Units: Why Is It Selling So Well?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-apache-rtr-310-first-impression-1500-km-later-a-streetfighter/</loc>
+    <lastmod>2026-12-03T12:43:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/tvs-apache-rtr-310-review.jpg</image:loc>
+      <image:title>TVS Apache RTR 310 First Impression: 1,500 km Later, A Streetfighter That Can Tour!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tvs-apache-rtr-310-first-impression-1500-km-later-a-streetfighter/</loc>
+    <lastmod>2026-12-03T12:43:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/tvs-apache-rtr-310-review.jpg</image:loc>
+      <image:title>TVS Apache RTR 310 First Impression: 1,500 km Later, A Streetfighter That Can Tour!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/toyota-fortuner-legender-limited-edition-launched-at-rs-4335-lakh/</loc>
+    <lastmod>2026-12-03T12:20:52+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Toyota-Fortuner-Legender-Limited-Edition.jpg</image:loc>
+      <image:title>Toyota Fortuner Legender Limited Edition Launched At Rs. 43.35 Lakhs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/toyota-fortuner-legender-limited-edition-launched-at-rs-4335-lakh/</loc>
+    <lastmod>2026-12-03T12:20:52+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Toyota-Fortuner-Legender-Limited-Edition.jpg</image:loc>
+      <image:title>Toyota Fortuner Legender Limited Edition Launched At Rs. 43.35 Lakhs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-developing-a-new-platform-for-its-future-models-details/</loc>
+    <lastmod>2026-12-03T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_developing_new_platform_943fc03546.webp</image:loc>
+      <image:title>Honda Developing A New Platform For Its Future Models: Details</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-developing-a-new-platform-for-its-future-models-details/</loc>
+    <lastmod>2026-12-03T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_developing_new_platform_943fc03546.webp</image:loc>
+      <image:title>Honda Developing A New Platform For Its Future Models: Details</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-phev-interior-spied-ahead-of-todays-launch/</loc>
+    <lastmod>2026-12-03T11:49:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_interior_spied_1d1a2f0606.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-phev-interior-spied-ahead-of-todays-launch/</loc>
+    <lastmod>2026-12-03T11:49:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_interior_spied_1d1a2f0606.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/kawasaki-kle500-s-launch-price-rs-670-lakh-52-ps-lcd-display/</loc>
@@ -258,6 +438,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-production-begins-ahead-of-december-11/</loc>
+    <lastmod>2026-12-03T07:50:58+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Volkswagen-Virtus-Facelift-Production-Starts.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/volkswagen-virtus-facelift-production-begins-ahead-of-december-11/</loc>
+    <lastmod>2026-12-03T07:50:58+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Volkswagen-Virtus-Facelift-Production-Starts.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/ap-dhillon-to-perform-at-jsw-combat-launch/</loc>
     <lastmod>2026-12-03T07:48:58+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -275,6 +475,26 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/ap_dhillon_jsw_combat_aea8928542.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-india-achieves-1-crore-car-sales-bayon-becomes-milestone-/</loc>
+    <lastmod>2026-12-03T07:29:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Hyundai-Bayon-1.jpg</image:loc>
+      <image:title>Hyundai India Achieves 1 Crore Car Sales, Bayon Becomes Milestone Vehicle</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-india-achieves-1-crore-car-sales-bayon-becomes-milestone-/</loc>
+    <lastmod>2026-12-03T07:29:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Hyundai-Bayon-1.jpg</image:loc>
+      <image:title>Hyundai India Achieves 1 Crore Car Sales, Bayon Becomes Milestone Vehicle</image:title>
     </image:image>
   </url>
   <url>
@@ -315,6 +535,26 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-edition-teased-before-launch-cover.jpg</image:loc>
       <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-volkswagen-virtus-e25-ready-production-starts-1st-car-rolls-o/</loc>
+    <lastmod>2026-12-03T06:13:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Virtus-Facelift-Production-Starts-1.jpg</image:loc>
+      <image:title>New Volkswagen Virtus E25 Ready Production Starts - 1st Car Rolls Out, Up To 95% Localisation</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-volkswagen-virtus-e25-ready-production-starts-1st-car-rolls-o/</loc>
+    <lastmod>2026-12-03T06:13:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Virtus-Facelift-Production-Starts-1.jpg</image:loc>
+      <image:title>New Volkswagen Virtus E25 Ready Production Starts - 1st Car Rolls Out, Up To 95% Localisation</image:title>
     </image:image>
   </url>
   <url>
@@ -458,6 +698,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-series-teased-ahead-of-launch-next-week/</loc>
+    <lastmod>2026-12-03T03:39:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/XEV_9e_Stiluxe_01_Front_LED.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-xev-9e-stiluxe-series-teased-ahead-of-launch-next-week/</loc>
+    <lastmod>2026-12-03T03:39:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/XEV_9e_Stiluxe_01_Front_LED.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/three-new-toyota-suvs-launching-in-2027-new-fortuner-to-hyryder-f/</loc>
     <lastmod>2026-12-03T03:15:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -495,6 +755,26 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/reel_goes_viral_boy_gets_joyride_in_cullinan_66803e15af.webp</image:loc>
       <image:title>Reel Goes Viral: Boy Gets A Joyride In Brand-New Rolls Royce Cullinan</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-sells-over-2-lakh-vehicles-domestically-in-nov-2026/</loc>
+    <lastmod>2026-12-03T02:30:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Maruti-Suzuki-Victoris-LXI-CNG.jpg</image:loc>
+      <image:title>Maruti Suzuki Sells Over 2 Lakh Vehicles Domestically In Nov 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-suzuki-sells-over-2-lakh-vehicles-domestically-in-nov-2026/</loc>
+    <lastmod>2026-12-03T02:30:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Maruti-Suzuki-Victoris-LXI-CNG.jpg</image:loc>
+      <image:title>Maruti Suzuki Sells Over 2 Lakh Vehicles Domestically In Nov 2026</image:title>
     </image:image>
   </url>
   <url>
@@ -2755,286 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/re-himalayan-450-vs-rivals-cover.jpg</image:loc>
       <image:title>RE Himalayan 750 vs Rivals - F450 GS, NX500, Versys 650, Atlas 585</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/e25-petrol-not-cleared-yet-govt-says-more-tests-needed-before-mov/</loc>
-    <lastmod>2026-11-30T03:28:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/oil_minister_hardeep_puri_on_e25_petrol_featured_aac269f1cf.webp</image:loc>
-      <image:title>E25 Petrol Not Cleared Yet: Govt Says More Tests Needed Before Moving Beyond E20</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/e25-petrol-not-cleared-yet-govt-says-more-tests-needed-before-mov/</loc>
-    <lastmod>2026-11-30T03:28:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/oil_minister_hardeep_puri_on_e25_petrol_featured_aac269f1cf.webp</image:loc>
-      <image:title>E25 Petrol Not Cleared Yet: Govt Says More Tests Needed Before Moving Beyond E20</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/10-7-seat-cars-launching-in-2027-tata-safari-ev-to-all-new-toyota/</loc>
-    <lastmod>2026-11-30T03:01:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/10_new_7_seat_cars_for_2027_featured_40faf12384.webp</image:loc>
-      <image:title>10 7 Seat Cars Launching In 2027: Tata Safari EV To All New Toyota Fortuner</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/10-7-seat-cars-launching-in-2027-tata-safari-ev-to-all-new-toyota/</loc>
-    <lastmod>2026-11-30T03:01:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/10_new_7_seat_cars_for_2027_featured_40faf12384.webp</image:loc>
-      <image:title>10 7 Seat Cars Launching In 2027: Tata Safari EV To All New Toyota Fortuner</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-toyota-cars-launching-next-year/</loc>
-    <lastmod>2026-11-30T02:54:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Three_New_Toyotas_for_2027_Featured_d082b34240.webp</image:loc>
-      <image:title>3 New Toyota Cars Launching  Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-new-toyota-cars-launching-next-year/</loc>
-    <lastmod>2026-11-30T02:54:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Three_New_Toyotas_for_2027_Featured_d082b34240.webp</image:loc>
-      <image:title>3 New Toyota Cars Launching  Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/electric-car-sales-surge-7291-during-festive-2026-tata-on-top/</loc>
-    <lastmod>2026-11-30T02:30:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/Tata-Sierra-EV-17.jpg</image:loc>
-      <image:title>Electric Car Sales Surge 72.91% During Festive 2026, Tata On Top</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/electric-car-sales-surge-7291-during-festive-2026-tata-on-top/</loc>
-    <lastmod>2026-11-30T02:30:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/Tata-Sierra-EV-17.jpg</image:loc>
-      <image:title>Electric Car Sales Surge 72.91% During Festive 2026, Tata On Top</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-toyota-and-maruti-mpvs-launching-soon/</loc>
-    <lastmod>2026-11-30T02:19:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_Upcoming_Maruti_and_Toyota_MP_Vs_Featured_91c1f4f56a.webp</image:loc>
-      <image:title>5 New Toyota and Maruti MPVs Launching Soon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-new-toyota-and-maruti-mpvs-launching-soon/</loc>
-    <lastmod>2026-11-30T02:19:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_Upcoming_Maruti_and_Toyota_MP_Vs_Featured_91c1f4f56a.webp</image:loc>
-      <image:title>5 New Toyota and Maruti MPVs Launching Soon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-10-cng-cars-oct-2026-ertiga-dzire-wagonr-victoris-brezza-punc/</loc>
-    <lastmod>2026-11-29T15:00:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/maruti-ertiga-cng-sales-new.jpeg</image:loc>
-      <image:title>Top 10 CNG Cars Oct 2026 - Ertiga, Dzire, WagonR, Victoris, Brezza, Punch, Nexon, EECO</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/top-10-cng-cars-oct-2026-ertiga-dzire-wagonr-victoris-brezza-punc/</loc>
-    <lastmod>2026-11-29T15:00:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/maruti-ertiga-cng-sales-new.jpeg</image:loc>
-      <image:title>Top 10 CNG Cars Oct 2026 - Ertiga, Dzire, WagonR, Victoris, Brezza, Punch, Nexon, EECO</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-ev-to-bring-multiple-charging-networks-into-one-app-e/</loc>
-    <lastmod>2026-11-29T13:57:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Honda_Alpha_EV_Charging_Made_Simple_Featured_964b14674b.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-alpha-ev-to-bring-multiple-charging-networks-into-one-app-e/</loc>
-    <lastmod>2026-11-29T13:57:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Honda_Alpha_EV_Charging_Made_Simple_Featured_964b14674b.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ducati-desertx-v2-launched-at-rs-1999-lakh-new-engine-frame-and-m/</loc>
-    <lastmod>2026-11-29T13:30:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/2026_ducati_desert_x_v2_adventure_bike_launched_india_featured_3e215862e9.webp</image:loc>
-      <image:title>Ducati DesertX V2 Launched At Rs 19.99 Lakh: New Engine, Frame And More Off-Road Focus</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/ducati-desertx-v2-launched-at-rs-1999-lakh-new-engine-frame-and-m/</loc>
-    <lastmod>2026-11-29T13:30:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/2026_ducati_desert_x_v2_adventure_bike_launched_india_featured_3e215862e9.webp</image:loc>
-      <image:title>Ducati DesertX V2 Launched At Rs 19.99 Lakh: New Engine, Frame And More Off-Road Focus</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hiding-number-plates-to-dodge-toll-pay-five-times-the-toll-nitin-/</loc>
-    <lastmod>2026-11-29T12:50:50+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/government_warns_motorists_evading_barrier_free_toll_featured_d940378c74.webp</image:loc>
-      <image:title>Hiding Number Plates To Dodge Toll? Pay Five Times The Toll, Nitin Gadkari&#x27;s Transport Department Warns Evaders</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hiding-number-plates-to-dodge-toll-pay-five-times-the-toll-nitin-/</loc>
-    <lastmod>2026-11-29T12:50:50+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/government_warns_motorists_evading_barrier_free_toll_featured_d940378c74.webp</image:loc>
-      <image:title>Hiding Number Plates To Dodge Toll? Pay Five Times The Toll, Nitin Gadkari&#x27;s Transport Department Warns Evaders</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/best-retro-motorcycles-under-rs-3-lakh-in-india-options-worth-con/</loc>
-    <lastmod>2026-11-29T11:30:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/triumph-bonneville-t40-side.jpeg</image:loc>
-      <image:title>Best Retro Motorcycles Under Rs. 3 Lakh In India: Options Worth Considering</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/best-retro-motorcycles-under-rs-3-lakh-in-india-options-worth-con/</loc>
-    <lastmod>2026-11-29T11:30:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/triumph-bonneville-t40-side.jpeg</image:loc>
-      <image:title>Best Retro Motorcycles Under Rs. 3 Lakh In India: Options Worth Considering</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indian-govt-debunks-volkswagens-claim-says-mercedes-hyundai-paid-/</loc>
-    <lastmod>2026-11-29T11:06:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_government_disputes_volkswagen_import_duty_allegation_mercedes_hyundai_featured_70b6024df4.webp</image:loc>
-      <image:title>Indian Govt Debunks Volkswagen&#x27;s Claim; Says Mercedes, Hyundai Paid Import Duty Correctly</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/indian-govt-debunks-volkswagens-claim-says-mercedes-hyundai-paid-/</loc>
-    <lastmod>2026-11-29T11:06:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_government_disputes_volkswagen_import_duty_allegation_mercedes_hyundai_featured_70b6024df4.webp</image:loc>
-      <image:title>Indian Govt Debunks Volkswagen&#x27;s Claim; Says Mercedes, Hyundai Paid Import Duty Correctly</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750s-official-tvc-out-deliveries-expected/</loc>
-    <lastmod>2026-11-29T10:40:12+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan_750_tvc_featured_0306bc31c9.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750&#x27;s Official TVC Out: Deliveries Expected To Commence In 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/royal-enfield-himalayan-750s-official-tvc-out-deliveries-expected/</loc>
-    <lastmod>2026-11-29T10:40:12+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan_750_tvc_featured_0306bc31c9.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750&#x27;s Official TVC Out: Deliveries Expected To Commence In 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/xev-9e-electric-suv-owner-praises-mahindras-service-recovery-afte/</loc>
-    <lastmod>2026-11-29T10:13:40+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_breakdown_good_service_featured_3de6ae1fac.webp</image:loc>
-      <image:title>XEV 9e Electric SUV Owner Praises Mahindra&#x27;s Service Recovery After Critical Breakdown Experience</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/xev-9e-electric-suv-owner-praises-mahindras-service-recovery-afte/</loc>
-    <lastmod>2026-11-29T10:13:40+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_breakdown_good_service_featured_3de6ae1fac.webp</image:loc>
-      <image:title>XEV 9e Electric SUV Owner Praises Mahindra&#x27;s Service Recovery After Critical Breakdown Experience</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/iphone-assembler-to-making-cars-foxconn-electric-suv-patented-in-/</loc>
-    <lastmod>2026-11-29T09:42:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Foxconn-Electric-SUV-Patented-In-India.jpg</image:loc>
-      <image:title>Inside Look: iPhone Assembler To Making Cars - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/iphone-assembler-to-making-cars-foxconn-electric-suv-patented-in-/</loc>
-    <lastmod>2026-11-29T09:42:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Foxconn-Electric-SUV-Patented-In-India.jpg</image:loc>
-      <image:title>Inside Look: iPhone Assembler To Making Cars - What Every Indian Car Owner Must Know</image:title>
     </image:image>
   </url>
 </urlset>

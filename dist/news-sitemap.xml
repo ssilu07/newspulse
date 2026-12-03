@@ -3,6 +3,141 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/jsw-combat-phev-launched-in-india-at-rs-4099-lakh-1100-km-range/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:48:33+00:00</news:publication_date>
+      <news:title>JSW Combat PHEV Launched In India At Rs. 40.99 Lakh - 1,100+ Km Range</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/Jetour-T2-3.jpg</image:loc>
+      <image:title>JSW Combat PHEV Launched In India At Rs. 40.99 Lakh - 1,100+ Km Range</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-cars-price-hike-from-january-2027-up-to-35/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:39:23+00:00</news:publication_date>
+      <news:title>Price Hike Alert: Mahindra Cars Becomes More Expensive Starting This Month</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-XUV-3XO-ZNG.jpg</image:loc>
+      <image:title>Price Hike Alert: Mahindra Cars Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/an-unplanned-ev-road-trip-to-goa-in-the-mahindra-xev-9s/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:34:39+00:00</news:publication_date>
+      <news:title>An Unplanned EV Road Trip To Goa In The Mahindra XEV 9S</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-XEV-9S-Mumbai-To-Goa.jpg</image:loc>
+      <image:title>An Unplanned EV Road Trip To Goa In The Mahindra XEV 9S</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-developing-new-strong-hybrid-flex-fuel-powertrain-for-india/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:05:00+00:00</news:publication_date>
+      <news:title>Honda Developing New Strong Hybrid Flex Fuel Powertrain For India!</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_developing_new_strong_hybrid_flex_fiuel_engine_21dd6de3ee.webp</image:loc>
+      <image:title>Honda Developing New Strong Hybrid Flex Fuel Powertrain For India!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mg-m9-sales-cross-3000-units-why-is-it-selling-so-well/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:05:00+00:00</news:publication_date>
+      <news:title>MG M9 Sales Cross 3,000 Units: Why Is It Selling So Well?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_m9_sales_milestone_86f962e82e.webp</image:loc>
+      <image:title>MG M9 Sales Cross 3,000 Units: Why Is It Selling So Well?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-apache-rtr-310-first-impression-1500-km-later-a-streetfighter/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:43:48+00:00</news:publication_date>
+      <news:title>TVS Apache RTR 310 First Impression: 1,500 km Later, A Streetfighter That Can Tour!</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/tvs-apache-rtr-310-review.jpg</image:loc>
+      <image:title>TVS Apache RTR 310 First Impression: 1,500 km Later, A Streetfighter That Can Tour!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/toyota-fortuner-legender-limited-edition-launched-at-rs-4335-lakh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:20:52+00:00</news:publication_date>
+      <news:title>Toyota Fortuner Legender Limited Edition Launched At Rs. 43.35 Lakhs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Toyota-Fortuner-Legender-Limited-Edition.jpg</image:loc>
+      <image:title>Toyota Fortuner Legender Limited Edition Launched At Rs. 43.35 Lakhs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-developing-a-new-platform-for-its-future-models-details/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:05:00+00:00</news:publication_date>
+      <news:title>Honda Developing A New Platform For Its Future Models: Details</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_developing_new_platform_943fc03546.webp</image:loc>
+      <image:title>Honda Developing A New Platform For Its Future Models: Details</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-phev-interior-spied-ahead-of-todays-launch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:49:43+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_interior_spied_1d1a2f0606.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/kawasaki-kle500-s-launch-price-rs-670-lakh-52-ps-lcd-display/</loc>
     <news:news>
       <news:publication>
@@ -168,6 +303,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-production-begins-ahead-of-december-11/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:50:58+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Volkswagen-Virtus-Facelift-Production-Starts.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/ap-dhillon-to-perform-at-jsw-combat-launch/</loc>
     <news:news>
       <news:publication>
@@ -180,6 +330,21 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/ap_dhillon_jsw_combat_aea8928542.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-india-achieves-1-crore-car-sales-bayon-becomes-milestone-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:29:37+00:00</news:publication_date>
+      <news:title>Hyundai India Achieves 1 Crore Car Sales, Bayon Becomes Milestone Vehicle</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Hyundai-Bayon-1.jpg</image:loc>
+      <image:title>Hyundai India Achieves 1 Crore Car Sales, Bayon Becomes Milestone Vehicle</image:title>
     </image:image>
   </url>
   <url>
@@ -210,6 +375,21 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-edition-teased-before-launch-cover.jpg</image:loc>
       <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-volkswagen-virtus-e25-ready-production-starts-1st-car-rolls-o/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:13:53+00:00</news:publication_date>
+      <news:title>New Volkswagen Virtus E25 Ready Production Starts - 1st Car Rolls Out, Up To 95% Localisation</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Virtus-Facelift-Production-Starts-1.jpg</image:loc>
+      <image:title>New Volkswagen Virtus E25 Ready Production Starts - 1st Car Rolls Out, Up To 95% Localisation</image:title>
     </image:image>
   </url>
   <url>
@@ -318,6 +498,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-series-teased-ahead-of-launch-next-week/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:39:57+00:00</news:publication_date>
+      <news:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/XEV_9e_Stiluxe_01_Front_LED.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/three-new-toyota-suvs-launching-in-2027-new-fortuner-to-hyryder-f/</loc>
     <news:news>
       <news:publication>
@@ -345,6 +540,21 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/reel_goes_viral_boy_gets_joyride_in_cullinan_66803e15af.webp</image:loc>
       <image:title>Reel Goes Viral: Boy Gets A Joyride In Brand-New Rolls Royce Cullinan</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-sells-over-2-lakh-vehicles-domestically-in-nov-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T02:30:49+00:00</news:publication_date>
+      <news:title>Maruti Suzuki Sells Over 2 Lakh Vehicles Domestically In Nov 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Maruti-Suzuki-Victoris-LXI-CNG.jpg</image:loc>
+      <image:title>Maruti Suzuki Sells Over 2 Lakh Vehicles Domestically In Nov 2026</image:title>
     </image:image>
   </url>
   <url>
@@ -1035,111 +1245,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Maruti_Suzuki_and_Tata_November_2026_Sales_Leaders_Featured_6d609bd2bb.webp</image:loc>
       <image:title>Car Retail Sales Of November 2026: Maruti Leads, Tata #2</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-car-sales-grow-16-in-nov-2026-ahead-of-alpha-ev-debut/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:38:52+00:00</news:publication_date>
-      <news:title>Honda Car Sales Grow 16% In Nov 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/honda-0-alpha-electric-suv-spied-manali-interiors-3.jpeg</image:loc>
-      <image:title>Honda Car Sales Grow 16% In Nov 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/aprilia-rs-457-platform-based-tuareg-457-adventure-bike-confirmed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:23:36+00:00</news:publication_date>
-      <news:title>Aprilia RS 457 Platform-based Tuareg 457 Adventure Bike Confirmed</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/arpilia_tuareg_457_white_b35668a587.webp</image:loc>
-      <image:title>Aprilia RS 457 Platform-based Tuareg 457 Adventure Bike Confirmed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/suzuki-sells-116-lakh-two-wheelers-in-november-2026-exports-lag/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:01:00+00:00</news:publication_date>
-      <news:title>Suzuki Sells 1.16 Lakh Two-Wheelers in November 2026, Exports Lag</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Metallic-Mat-Bordeaux-Red-colour-Suzuki-Access.jpeg</image:loc>
-      <image:title>Suzuki Sells 1.16 Lakh Two-Wheelers in November 2026, Exports Lag</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-motor-november-2026-sales-up-mom-down/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:24:09+00:00</news:publication_date>
-      <news:title>TVS Motor November 2026 Sales Up, MoM Down</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-jupiter-125-abs-sxc-variant-launched-6.jpg</image:loc>
-      <image:title>TVS Motor November 2026 Sales Up, MoM Down</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-honda-alpha-electric-suv-everything-we-know-so-far/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:37:00+00:00</news:publication_date>
-      <news:title>New Honda ALPHA Electric SUV - Everything We Know So Far!</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/11/honda-alpha-electric-suv-1.jpg</image:loc>
-      <image:title>New Honda ALPHA Electric SUV - Everything We Know So Far!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ola-electric-market-share-plummets-to-below-4-slips-to-6th-spot-b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:19:44+00:00</news:publication_date>
-      <news:title>Ola Electric Market Share Plummets To Below 4 %: Slips To 6th Spot Behind Greaves Electric</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Ola_Electric_Falls_Greaves_Takes_Sixth_Place_Featured_2fd7b7a7b8.webp</image:loc>
-      <image:title>Ola Electric Market Share Plummets To Below 4 %: Slips To 6th Spot Behind Greaves Electric</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-2026-november-numbers-more-bikes-sold-at-home/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:07:49+00:00</news:publication_date>
-      <news:title>Royal Enfield 2026 November Numbers: More Bikes Sold at Home</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Himalayan-750.jpeg</image:loc>
-      <image:title>Royal Enfield 2026 November Numbers: More Bikes Sold at Home</image:title>
     </image:image>
   </url>
 </urlset>
