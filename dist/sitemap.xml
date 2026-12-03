@@ -3,39 +3,119 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-03T16:06:52Z</lastmod>
+    <lastmod>2026-12-03T19:41:49Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-03T16:06:52Z</lastmod>
+    <lastmod>2026-12-03T19:41:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-03T16:06:52Z</lastmod>
+    <lastmod>2026-12-03T19:41:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-03T16:06:52Z</lastmod>
+    <lastmod>2026-12-03T19:41:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-03T16:06:52Z</lastmod>
+    <lastmod>2026-12-03T19:41:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-03T16:06:52Z</lastmod>
+    <lastmod>2026-12-03T19:41:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-launched-in-india-priced-from-rs-4099-lakhs/</loc>
+    <lastmod>2026-12-03T17:56:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/JSW-Combat-Price.jpg</image:loc>
+      <image:title>JSW Combat Launched In India, Priced From Rs. 40.99 Lakhs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-launched-in-india-priced-from-rs-4099-lakhs/</loc>
+    <lastmod>2026-12-03T17:56:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/JSW-Combat-Price.jpg</image:loc>
+      <image:title>JSW Combat Launched In India, Priced From Rs. 40.99 Lakhs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-phev-launch-price-rs-4099-l-359-hp-89-km-ev-range/</loc>
+    <lastmod>2026-12-03T16:13:22+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-launch-price-india-48.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-phev-launch-price-rs-4099-l-359-hp-89-km-ev-range/</loc>
+    <lastmod>2026-12-03T16:13:22+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-launch-price-india-48.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-plug-in-hybrid-suv-launched-in-india-at-rs-4099-lakh/</loc>
+    <lastmod>2026-12-03T16:05:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_launched_in_india_abb716b332.webp</image:loc>
+      <image:title>JSW Combat Plug-In Hybrid SUV Launched In India At Rs 40.99 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-plug-in-hybrid-suv-launched-in-india-at-rs-4099-lakh/</loc>
+    <lastmod>2026-12-03T16:05:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_launched_in_india_abb716b332.webp</image:loc>
+      <image:title>JSW Combat Plug-In Hybrid SUV Launched In India At Rs 40.99 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-suvs-and-electric-suvs-to-get-up-to-35-costlier-from-jan/</loc>
+    <lastmod>2026-12-03T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_india_price_hike_2f29a4736a.webp</image:loc>
+      <image:title>Mahindra SUVs And Electric SUVs To Get Up To 3.5% Costlier From January 1!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-suvs-and-electric-suvs-to-get-up-to-35-costlier-from-jan/</loc>
+    <lastmod>2026-12-03T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_india_price_hike_2f29a4736a.webp</image:loc>
+      <image:title>Mahindra SUVs And Electric SUVs To Get Up To 3.5% Costlier From January 1!</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/jsw-combat-phev-launched-in-india-at-rs-4099-lakh-1100-km-range/</loc>
@@ -2955,86 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/jsw-combat-suv-spied-8.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/a-5-seat-electric-car-now-costs-only-rs-2-lakh-more-than-an-elect/</loc>
-    <lastmod>2026-11-30T05:58:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_tiago_ev_just_2_lakh_costlier_than_bajaj_electric_auto_featured_5cb9eaef11.webp</image:loc>
-      <image:title>A 5 Seat Electric Car Now Costs Only Rs. 2 Lakh More Than An Electric Auto</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/a-5-seat-electric-car-now-costs-only-rs-2-lakh-more-than-an-elect/</loc>
-    <lastmod>2026-11-30T05:58:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_tiago_ev_just_2_lakh_costlier_than_bajaj_electric_auto_featured_5cb9eaef11.webp</image:loc>
-      <image:title>A 5 Seat Electric Car Now Costs Only Rs. 2 Lakh More Than An Electric Auto</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indian-grandmas-gift-grandson-a-rare-lamborghini-video/</loc>
-    <lastmod>2026-11-30T05:07:37+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_grandmas_gift_lamborghini_aventador_svj_07603501a7.webp</image:loc>
-      <image:title>Indian Grandmas Gift Grandson A Rare Lamborghini [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/indian-grandmas-gift-grandson-a-rare-lamborghini-video/</loc>
-    <lastmod>2026-11-30T05:07:37+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_grandmas_gift_lamborghini_aventador_svj_07603501a7.webp</image:loc>
-      <image:title>Indian Grandmas Gift Grandson A Rare Lamborghini [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-mercury-to-be-a-new-entry-level-ioniq-suv-coming-next-yea/</loc>
-    <lastmod>2026-11-30T04:00:02+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Hyundai-Mercury-Concept-4.jpg</image:loc>
-      <image:title>Hyundai Mercury To Be A New Entry Level Ioniq SUV Coming Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-mercury-to-be-a-new-entry-level-ioniq-suv-coming-next-yea/</loc>
-    <lastmod>2026-11-30T04:00:02+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Hyundai-Mercury-Concept-4.jpg</image:loc>
-      <image:title>Hyundai Mercury To Be A New Entry Level Ioniq SUV Coming Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/re-himalayan-750-vs-rivals-f450-gs-nx500-versys-650-atlas-585/</loc>
-    <lastmod>2026-11-30T03:45:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/re-himalayan-450-vs-rivals-cover.jpg</image:loc>
-      <image:title>RE Himalayan 750 vs Rivals - F450 GS, NX500, Versys 650, Atlas 585</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/re-himalayan-750-vs-rivals-f450-gs-nx500-versys-650-atlas-585/</loc>
-    <lastmod>2026-11-30T03:45:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/re-himalayan-450-vs-rivals-cover.jpg</image:loc>
-      <image:title>RE Himalayan 750 vs Rivals - F450 GS, NX500, Versys 650, Atlas 585</image:title>
     </image:image>
   </url>
 </urlset>

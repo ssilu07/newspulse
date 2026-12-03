@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/jsw-combat-launched-in-india-priced-from-rs-4099-lakhs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T17:56:46+00:00</news:publication_date>
+      <news:title>JSW Combat Launched In India, Priced From Rs. 40.99 Lakhs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/JSW-Combat-Price.jpg</image:loc>
+      <image:title>JSW Combat Launched In India, Priced From Rs. 40.99 Lakhs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-phev-launch-price-rs-4099-l-359-hp-89-km-ev-range/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:13:22+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-launch-price-india-48.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-plug-in-hybrid-suv-launched-in-india-at-rs-4099-lakh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:05:01+00:00</news:publication_date>
+      <news:title>JSW Combat Plug-In Hybrid SUV Launched In India At Rs 40.99 Lakh</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_launched_in_india_abb716b332.webp</image:loc>
+      <image:title>JSW Combat Plug-In Hybrid SUV Launched In India At Rs 40.99 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-suvs-and-electric-suvs-to-get-up-to-35-costlier-from-jan/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:05:00+00:00</news:publication_date>
+      <news:title>Mahindra SUVs And Electric SUVs To Get Up To 3.5% Costlier From January 1!</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_india_price_hike_2f29a4736a.webp</image:loc>
+      <image:title>Mahindra SUVs And Electric SUVs To Get Up To 3.5% Costlier From January 1!</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/jsw-combat-phev-launched-in-india-at-rs-4099-lakh-1100-km-range/</loc>
     <news:news>
       <news:publication>
@@ -1215,36 +1275,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/alpha_ev_featured_424eba5340.webp</image:loc>
       <image:title>Honda Alpha Launches Today: What To Expect From Honda&#x27;s First EV For India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/vinfast-buys-nissans-mexico-factory-to-make-latin-america-entry/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:26:48+00:00</news:publication_date>
-      <news:title>Vinfast Buys Nissan&#x27;s Mexico Factory To Make Latin America Entry</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/vinfast_buys_nissan_mercedes_mexico_factory_featured_c49f8f3498.webp</image:loc>
-      <image:title>Vinfast Buys Nissan&#x27;s Mexico Factory To Make Latin America Entry</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/car-retail-sales-of-november-2026-maruti-leads-tata-2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:18:15+00:00</news:publication_date>
-      <news:title>Car Retail Sales Of November 2026: Maruti Leads, Tata #2</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Maruti_Suzuki_and_Tata_November_2026_Sales_Leaders_Featured_6d609bd2bb.webp</image:loc>
-      <image:title>Car Retail Sales Of November 2026: Maruti Leads, Tata #2</image:title>
     </image:image>
   </url>
 </urlset>
