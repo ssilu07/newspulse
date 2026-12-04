@@ -3,39 +3,139 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-04T11:18:07Z</lastmod>
+    <lastmod>2026-12-04T14:22:37Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-04T11:18:07Z</lastmod>
+    <lastmod>2026-12-04T14:22:37Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-04T11:18:07Z</lastmod>
+    <lastmod>2026-12-04T14:22:37Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-04T11:18:07Z</lastmod>
+    <lastmod>2026-12-04T14:22:37Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-04T11:18:07Z</lastmod>
+    <lastmod>2026-12-04T14:22:37Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-04T11:18:07Z</lastmod>
+    <lastmod>2026-12-04T14:22:37Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/italjet-launches-three-dragster-scooters-in-india-starting-at-rs-/</loc>
+    <lastmod>2026-12-04T14:13:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/italjet_dragster_scooters_launched_in_india_e7bac88ca7.webp</image:loc>
+      <image:title>Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/italjet-launches-three-dragster-scooters-in-india-starting-at-rs-/</loc>
+    <lastmod>2026-12-04T14:13:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/italjet_dragster_scooters_launched_in_india_e7bac88ca7.webp</image:loc>
+      <image:title>Italjet Launches Three Dragster Scooters In India Starting At Rs 5.99 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renault-sales-grow-287-in-2026-duster-hybrid-already-sold-out/</loc>
+    <lastmod>2026-12-04T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/renault_sales_growth_2026_aadf83adec.webp</image:loc>
+      <image:title>Renault Sales Grow 28.7% In 2026, Duster Hybrid Already Sold Out!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/renault-sales-grow-287-in-2026-duster-hybrid-already-sold-out/</loc>
+    <lastmod>2026-12-04T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/renault_sales_growth_2026_aadf83adec.webp</image:loc>
+      <image:title>Renault Sales Grow 28.7% In 2026, Duster Hybrid Already Sold Out!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/barrier-less-tolling-could-save-rs-2000-crore-annually-icra/</loc>
+    <lastmod>2026-12-04T12:15:31+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Barrier-Free-Toll-Plaza-India.jpg</image:loc>
+      <image:title>Barrier-Less Tolling Could Save Rs. 2000 Crore Annually: ICRA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/barrier-less-tolling-could-save-rs-2000-crore-annually-icra/</loc>
+    <lastmod>2026-12-04T12:15:31+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Barrier-Free-Toll-Plaza-India.jpg</image:loc>
+      <image:title>Barrier-Less Tolling Could Save Rs. 2000 Crore Annually: ICRA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-cars-to-get-costlier-by-up-to-2-from-january-2027/</loc>
+    <lastmod>2026-12-04T12:08:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2026-Kia-Syros.jpg</image:loc>
+      <image:title>Kia Cars To Get Costlier By Up To 2% From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-cars-to-get-costlier-by-up-to-2-from-january-2027/</loc>
+    <lastmod>2026-12-04T12:08:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2026-Kia-Syros.jpg</image:loc>
+      <image:title>Kia Cars To Get Costlier By Up To 2% From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-phev-variants-explained/</loc>
+    <lastmod>2026-12-04T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_variants_explained_817f452a97.webp</image:loc>
+      <image:title>Inside Look: JSW Combat PHEV: Variants Explained! - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-phev-variants-explained/</loc>
+    <lastmod>2026-12-04T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_variants_explained_817f452a97.webp</image:loc>
+      <image:title>Inside Look: JSW Combat PHEV: Variants Explained! - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/govt-wants-to-end-ev-subsidies-carmakers-say-the-market-is-not-re/</loc>
@@ -158,6 +258,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/hyundai-crosses-1-crore-sales-in-india-in-30-years/</loc>
+    <lastmod>2026-12-04T08:17:08+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Hyundai-India-Lineup.jpg</image:loc>
+      <image:title>Hyundai Crosses 1 Crore Sales In India In 30 Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-crosses-1-crore-sales-in-india-in-30-years/</loc>
+    <lastmod>2026-12-04T08:17:08+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Hyundai-India-Lineup.jpg</image:loc>
+      <image:title>Hyundai Crosses 1 Crore Sales In India In 30 Years</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/jsw-motors-wants-to-build-its-own-car-platform-by-2030/</loc>
     <lastmod>2026-12-04T08:05:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -195,6 +315,26 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/jsw_combat_vs_fortuner_vs_sorento_cda8ef5a42.webp</image:loc>
       <image:title>JSW Combat vs Kia Sorento vs Toyota Fortuner</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-mg-motor-announces-december-offers-of-up-to-rs-240-lakh/</loc>
+    <lastmod>2026-12-04T07:00:22+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/MG-Windsor-INDULGE-Edition.jpg</image:loc>
+      <image:title>JSW MG Motor Announces December Offers Of Up To Rs. 2.40 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-mg-motor-announces-december-offers-of-up-to-rs-240-lakh/</loc>
+    <lastmod>2026-12-04T07:00:22+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/MG-Windsor-INDULGE-Edition.jpg</image:loc>
+      <image:title>JSW MG Motor Announces December Offers Of Up To Rs. 2.40 Lakh</image:title>
     </image:image>
   </url>
   <url>
@@ -298,6 +438,46 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/honda-alpha-ev-exports-to-begin-by-march-2027-even-japan-will-get/</loc>
+    <lastmod>2026-12-04T04:13:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_exports_0390301e18.webp</image:loc>
+      <image:title>Honda ALPHA EV Exports To Begin By March 2027: Even Japan Will Get The India-Made SUV</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-alpha-ev-exports-to-begin-by-march-2027-even-japan-will-get/</loc>
+    <lastmod>2026-12-04T04:13:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_exports_0390301e18.webp</image:loc>
+      <image:title>Honda ALPHA EV Exports To Begin By March 2027: Even Japan Will Get The India-Made SUV</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-to-hike-suv-prices-by-up-to-35-from-january-2027/</loc>
+    <lastmod>2026-12-04T04:00:09+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-Scorpio-One-Edition-1.jpg</image:loc>
+      <image:title>Mahindra To Hike SUV Prices By Up To 3.5% From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-to-hike-suv-prices-by-up-to-35-from-january-2027/</loc>
+    <lastmod>2026-12-04T04:00:09+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-Scorpio-One-Edition-1.jpg</image:loc>
+      <image:title>Mahindra To Hike SUV Prices By Up To 3.5% From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/mahindra-jan-2027-price-hike-up-to-35-xuv7xo-fastest-to-reach-1-l/</loc>
     <lastmod>2026-12-04T03:52:54+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -315,6 +495,26 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-08.49.41.jpg</image:loc>
       <image:title>Price Hike Alert: Mahindra Jan 2027 Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/suzuki-e-access-price-cut-from-rs-188-lakh-to-rs-175-lakh-down-rs/</loc>
+    <lastmod>2026-12-04T03:39:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-suzuki-e-access-price-cut.jpg</image:loc>
+      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/suzuki-e-access-price-cut-from-rs-188-lakh-to-rs-175-lakh-down-rs/</loc>
+    <lastmod>2026-12-04T03:39:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-suzuki-e-access-price-cut.jpg</image:loc>
+      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
     </image:image>
   </url>
   <url>
@@ -2835,206 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/world_s_first_royal_enfield_himalayan_750_delivered_cvs_motors_bengaluru_customer_featured_a58555141f.webp</image:loc>
       <image:title>Delivery Timeline Crisis: Real Waiting Period On Top Selling SUVs &amp; Dealer Backdoor Truth</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-records-highest-ever-november-sales-in-india-with-51850-u/</loc>
-    <lastmod>2026-12-01T04:11:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Hyundai-Bayon-2.jpg</image:loc>
-      <image:title>Hyundai Records Highest Ever November Sales In India With 51,850 Units</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-records-highest-ever-november-sales-in-india-with-51850-u/</loc>
-    <lastmod>2026-12-01T04:11:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Hyundai-Bayon-2.jpg</image:loc>
-      <image:title>Hyundai Records Highest Ever November Sales In India With 51,850 Units</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-motors-first-suv-receives-1693-price-offers-16-quote-rs-2-cro/</loc>
-    <lastmod>2026-12-01T03:30:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/Jetour-T2-3.jpg</image:loc>
-      <image:title>JSW Motors&#x27; First SUV Receives 1,693 Price Offers, 16 Quote Rs. 2 Crore Each</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-motors-first-suv-receives-1693-price-offers-16-quote-rs-2-cro/</loc>
-    <lastmod>2026-12-01T03:30:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/Jetour-T2-3.jpg</image:loc>
-      <image:title>JSW Motors&#x27; First SUV Receives 1,693 Price Offers, 16 Quote Rs. 2 Crore Each</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/250cc-royal-enfield-launch-planned-cheaper-than-hunter/</loc>
-    <lastmod>2026-12-01T03:30:12+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/04/2026-Royal-Enfield-Hunter-350-launch-price-17.jpeg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/250cc-royal-enfield-launch-planned-cheaper-than-hunter/</loc>
-    <lastmod>2026-12-01T03:30:12+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/04/2026-Royal-Enfield-Hunter-350-launch-price-17.jpeg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kawasaki-kle500-india-launch-soon-to-take-on-himalayan-750/</loc>
-    <lastmod>2026-12-01T03:00:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/kawasaki-kle500-india-launch.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kawasaki-kle500-india-launch-soon-to-take-on-himalayan-750/</loc>
-    <lastmod>2026-12-01T03:00:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/kawasaki-kle500-india-launch.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-top-end-trim-at-rs-63-lakh-what-you-g/</loc>
-    <lastmod>2026-12-01T02:52:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan_750_top_end_trim_6_3_lakh_rupees_featured_071ddee751.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750 Top End Trim At Rs. 6.3 Lakh: What You Get For This Much Money [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/royal-enfield-himalayan-750-top-end-trim-at-rs-63-lakh-what-you-g/</loc>
-    <lastmod>2026-12-01T02:52:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan_750_top_end_trim_6_3_lakh_rupees_featured_071ddee751.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750 Top End Trim At Rs. 6.3 Lakh: What You Get For This Much Money [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/two-wheeler-festive-sales-surge-to-4313-lakh-units-in-2026/</loc>
-    <lastmod>2026-12-01T02:30:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/Honda-Dio-125-X-Shine-125-Limited-Edition-1.jpg</image:loc>
-      <image:title>Two-Wheeler Festive Sales Surge To 43.13 Lakh Units In 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/two-wheeler-festive-sales-surge-to-4313-lakh-units-in-2026/</loc>
-    <lastmod>2026-12-01T02:30:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/Honda-Dio-125-X-Shine-125-Limited-Edition-1.jpg</image:loc>
-      <image:title>Two-Wheeler Festive Sales Surge To 43.13 Lakh Units In 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/10-new-mpvs-lined-up-for-india-maruti-ymc-to-hyundai-ki1i/</loc>
-    <lastmod>2026-12-01T02:30:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/10_upcoming_mpvs_india_48a77f55ca.webp</image:loc>
-      <image:title>10 New MPVs Lined Up For India: Maruti YMC To Hyundai Ki1i</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/10-new-mpvs-lined-up-for-india-maruti-ymc-to-hyundai-ki1i/</loc>
-    <lastmod>2026-12-01T02:30:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/10_upcoming_mpvs_india_48a77f55ca.webp</image:loc>
-      <image:title>10 New MPVs Lined Up For India: Maruti YMC To Hyundai Ki1i</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-vinfast-electric-scooters-launching-soon/</loc>
-    <lastmod>2026-12-01T02:14:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Vin_Fast_Electric_Scooters_for_India_Featured_8e18d25451.webp</image:loc>
-      <image:title>3 New Vinfast Electric Scooters Launching Soon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-new-vinfast-electric-scooters-launching-soon/</loc>
-    <lastmod>2026-12-01T02:14:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Vin_Fast_Electric_Scooters_for_India_Featured_8e18d25451.webp</image:loc>
-      <image:title>3 New Vinfast Electric Scooters Launching Soon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-suvs-launching-in-the-next-1-week/</loc>
-    <lastmod>2026-12-01T02:09:37+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_new_suvs_launching_in_1_week_featured_e86411fced.webp</image:loc>
-      <image:title>3 New SUVs Launching In The Next 1 Week</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-new-suvs-launching-in-the-next-1-week/</loc>
-    <lastmod>2026-12-01T02:09:37+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_new_suvs_launching_in_1_week_featured_e86411fced.webp</image:loc>
-      <image:title>3 New SUVs Launching In The Next 1 Week</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-car-launches-happening-in-december-2026-toyota-to-vw/</loc>
-    <lastmod>2026-12-01T00:53:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/01/Jetour-T2-1.jpg</image:loc>
-      <image:title>5+ New Car Launches Happening In December 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-new-car-launches-happening-in-december-2026-toyota-to-vw/</loc>
-    <lastmod>2026-12-01T00:53:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/01/Jetour-T2-1.jpg</image:loc>
-      <image:title>5+ New Car Launches Happening In December 2026</image:title>
     </image:image>
   </url>
 </urlset>
