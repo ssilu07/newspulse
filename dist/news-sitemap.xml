@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/mg-tomahawk-becomes-indias-first-phev-to-reach-17700-foot-himalay/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:45:58+00:00</news:publication_date>
+      <news:title>MG Tomahawk Becomes India&#x27;s First PHEV To Reach 17700-Foot Himalayan Pass</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_hector_tomahawk_phev_record_drive_3f3b1633a5.webp</image:loc>
+      <image:title>MG Tomahawk Becomes India&#x27;s First PHEV To Reach 17700-Foot Himalayan Pass</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/italjet-launches-three-dragster-scooters-in-india-starting-at-rs-/</loc>
     <news:news>
       <news:publication>
@@ -1125,51 +1140,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/3_upcoming_honda_timelines_8b6f89a9dd.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/motovolt-urbn-x-launched-at-rs-57999-no-licence-needed-25-kph-top/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:05:00+00:00</news:publication_date>
-      <news:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbn_x_launched_in_india_59c015de5e.webp</image:loc>
-      <image:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-variants-explained-which-variant-offers-what/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T16:03:06+00:00</news:publication_date>
-      <news:title>Honda ALPHA Variants Explained: Which Variant Offers What?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_variants_explained_ce8c9ed4eb.webp</image:loc>
-      <image:title>Honda ALPHA Variants Explained: Which Variant Offers What?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/up-to-49-off-on-byd-electric-cars-whats-going-on/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:05:00+00:00</news:publication_date>
-      <news:title>Up To 49% Off On BYD Electric Cars: What&#x27;s Going On?!</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/byd_price_discounts_germany_488a65c861.webp</image:loc>
-      <image:title>Up To 49% Off On BYD Electric Cars: What&#x27;s Going On?!</image:title>
     </image:image>
   </url>
 </urlset>
