@@ -3,39 +3,279 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-05T03:50:56Z</lastmod>
+    <lastmod>2026-12-05T10:58:40Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-05T03:50:56Z</lastmod>
+    <lastmod>2026-12-05T10:58:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-05T03:50:56Z</lastmod>
+    <lastmod>2026-12-05T10:58:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-05T03:50:56Z</lastmod>
+    <lastmod>2026-12-05T10:58:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-05T03:50:56Z</lastmod>
+    <lastmod>2026-12-05T10:58:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-05T03:50:56Z</lastmod>
+    <lastmod>2026-12-05T10:58:40Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/only-8-out-of-100-cars-in-india-will-be-electric-by-2032-icct-bla/</loc>
+    <lastmod>2026-12-05T10:22:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/8_out_of_100_cars_electric_cafe3_norms_blamed_ICCT_featured_670ca1b705.webp</image:loc>
+      <image:title>Only 8 Out Of 100 Cars In India Will Be Electric By 2032: ICCT Blames CAFE3 Norms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/only-8-out-of-100-cars-in-india-will-be-electric-by-2032-icct-bla/</loc>
+    <lastmod>2026-12-05T10:22:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/8_out_of_100_cars_electric_cafe3_norms_blamed_ICCT_featured_670ca1b705.webp</image:loc>
+      <image:title>Only 8 Out Of 100 Cars In India Will Be Electric By 2032: ICCT Blames CAFE3 Norms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-honda-avancier-hybrid-7-seater-india-launch-2027-report/</loc>
+    <lastmod>2026-12-05T09:08:41+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/New-Honda-Avancier-SUV-Debuts-2.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-honda-avancier-hybrid-7-seater-india-launch-2027-report/</loc>
+    <lastmod>2026-12-05T09:08:41+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/New-Honda-Avancier-SUV-Debuts-2.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxes-fresh-teaser-reveals-new-colour-features/</loc>
+    <lastmod>2026-12-05T08:22:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_XEV_9e_Stiluxe_Teaser_Featured_7cfce04a71.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-xev-9e-stiluxes-fresh-teaser-reveals-new-colour-features/</loc>
+    <lastmod>2026-12-05T08:22:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_XEV_9e_Stiluxe_Teaser_Featured_7cfce04a71.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-nears-20-lakh-sales-in-fy27-as-uv-volumes-surge-365/</loc>
+    <lastmod>2026-12-05T07:47:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/New-Maruti-Suzuki-Baleno-2026.jpg</image:loc>
+      <image:title>Maruti Suzuki Nears 20 Lakh Sales In FY27 As UV Volumes Surge 36.5%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-suzuki-nears-20-lakh-sales-in-fy27-as-uv-volumes-surge-365/</loc>
+    <lastmod>2026-12-05T07:47:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/New-Maruti-Suzuki-Baleno-2026.jpg</image:loc>
+      <image:title>Maruti Suzuki Nears 20 Lakh Sales In FY27 As UV Volumes Surge 36.5%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-avancier-7-seat-hybrid-suv-to-launch-in-india-in-2027-toyot/</loc>
+    <lastmod>2026-12-05T07:43:13+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_avancier_india_launch_2027_cdc0d35edb.webp</image:loc>
+      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-avancier-7-seat-hybrid-suv-to-launch-in-india-in-2027-toyot/</loc>
+    <lastmod>2026-12-05T07:43:13+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_avancier_india_launch_2027_cdc0d35edb.webp</image:loc>
+      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/big-change-of-guard-at-honda-49-year-old-it-head-mahito-shikama-t/</loc>
+    <lastmod>2026-12-05T07:41:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_new_global_president_mahito_shikama_featured_f8028b2fd0.webp</image:loc>
+      <image:title>Big Change Of Guard At Honda: 49-Year Old IT Head Mahito Shikama To Become Global President</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/big-change-of-guard-at-honda-49-year-old-it-head-mahito-shikama-t/</loc>
+    <lastmod>2026-12-05T07:41:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_new_global_president_mahito_shikama_featured_f8028b2fd0.webp</image:loc>
+      <image:title>Big Change Of Guard At Honda: 49-Year Old IT Head Mahito Shikama To Become Global President</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-be-7-production-ready-interiors-spied-new-details/</loc>
+    <lastmod>2026-12-05T07:26:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-be-7-production-ready-spied.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-be-7-production-ready-interiors-spied-new-details/</loc>
+    <lastmod>2026-12-05T07:26:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-be-7-production-ready-spied.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/e20-petrol-policy-threatens-food-security-minister-warns/</loc>
+    <lastmod>2026-12-05T07:23:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/e20_petrol_threatens_food_security_keralam_minister_featured_6bbdbbdece.webp</image:loc>
+      <image:title>E20 Petrol Policy Threatens Food Security: Minister Warns</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/e20-petrol-policy-threatens-food-security-minister-warns/</loc>
+    <lastmod>2026-12-05T07:23:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/e20_petrol_threatens_food_security_keralam_minister_featured_6bbdbbdece.webp</image:loc>
+      <image:title>E20 Petrol Policy Threatens Food Security: Minister Warns</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/italjet-dragster-300-459-700-launched-from-rs-599-lakh/</loc>
+    <lastmod>2026-12-05T05:30:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Dragster-700-EICMA-03.jpg.jpeg</image:loc>
+      <image:title>Italjet Dragster 300, 459 &amp; 700 Launched From Rs. 5.99 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/italjet-dragster-300-459-700-launched-from-rs-599-lakh/</loc>
+    <lastmod>2026-12-05T05:30:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Dragster-700-EICMA-03.jpg.jpeg</image:loc>
+      <image:title>Italjet Dragster 300, 459 &amp; 700 Launched From Rs. 5.99 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-wants-to-sell-10-lakh-cars-a-year-by-2030-mg-and-jsw-motors-i/</loc>
+    <lastmod>2026-12-05T05:15:29+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/sajjan_jindal_jsw_motors_sales_target_17818dbea4.webp</image:loc>
+      <image:title>JSW Wants To Sell 10 Lakh Cars A Year By 2030, MG And JSW Motors Included</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-wants-to-sell-10-lakh-cars-a-year-by-2030-mg-and-jsw-motors-i/</loc>
+    <lastmod>2026-12-05T05:15:29+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/sajjan_jindal_jsw_motors_sales_target_17818dbea4.webp</image:loc>
+      <image:title>JSW Wants To Sell 10 Lakh Cars A Year By 2030, MG And JSW Motors Included</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/how-honda-plans-a-big-comeback-in-india/</loc>
+    <lastmod>2026-12-05T04:58:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Honda_s_Big_Plans_India_Five_New_Cars_Featured_8dfdb0dae2.webp</image:loc>
+      <image:title>The Truth Revealed: How Honda Plans a big comeback in India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/how-honda-plans-a-big-comeback-in-india/</loc>
+    <lastmod>2026-12-05T04:58:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Honda_s_Big_Plans_India_Five_New_Cars_Featured_8dfdb0dae2.webp</image:loc>
+      <image:title>The Truth Revealed: How Honda Plans a big comeback in India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-combat-pre-bookings-now-open-deliveries-from-mid-january/</loc>
+    <lastmod>2026-12-05T04:51:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_pre_bookings_open_2691aa8c31.webp</image:loc>
+      <image:title>JSW Combat Pre-Bookings Now Open; Deliveries From Mid-January</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-combat-pre-bookings-now-open-deliveries-from-mid-january/</loc>
+    <lastmod>2026-12-05T04:51:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_pre_bookings_open_2691aa8c31.webp</image:loc>
+      <image:title>JSW Combat Pre-Bookings Now Open; Deliveries From Mid-January</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/italjet-scooters-india-launch-price-rs-599-lakh-onwards/</loc>
@@ -2795,246 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/jsw_motors_dealer_reveals_combat_phev_specs_featured_799a92aa0f.webp</image:loc>
       <image:title>JSW Motors Dealer Leaks Combat PHEV&#x27;s Tech Specs: 360 Bhp, Over 1,200 Kms Range</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-jupiter-125-abs-sxc-launch-price-rs-97k-new-spectral-jade-col/</loc>
-    <lastmod>2026-12-01T09:11:25+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-jupiter-125-abs-sxc-variant-launched-10.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tvs-jupiter-125-abs-sxc-launch-price-rs-97k-new-spectral-jade-col/</loc>
-    <lastmod>2026-12-01T09:11:25+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-jupiter-125-abs-sxc-variant-launched-10.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bajaj-auto-sells-455-lakh-units-in-nov-2026-as-exports-rise-12/</loc>
-    <lastmod>2026-12-01T09:00:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/New-Bajaj-Pulsar-150-Pulsar-125-Launched-3.jpg</image:loc>
-      <image:title>Bajaj Auto Sells 4.55 Lakh Units In Nov 2026 As Exports Rise 12%</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/bajaj-auto-sells-455-lakh-units-in-nov-2026-as-exports-rise-12/</loc>
-    <lastmod>2026-12-01T09:00:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/New-Bajaj-Pulsar-150-Pulsar-125-Launched-3.jpg</image:loc>
-      <image:title>Bajaj Auto Sells 4.55 Lakh Units In Nov 2026 As Exports Rise 12%</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-car-sales-nov-2026-crosses-60k-evs-near-16k/</loc>
-    <lastmod>2026-12-01T08:34:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/tata-nexon-new-variant-launched-1.jpeg</image:loc>
-      <image:title>Tata Car Sales Nov 2026 Crosses 60k</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tata-car-sales-nov-2026-crosses-60k-evs-near-16k/</loc>
-    <lastmod>2026-12-01T08:34:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/tata-nexon-new-variant-launched-1.jpeg</image:loc>
-      <image:title>Tata Car Sales Nov 2026 Crosses 60k</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-posts-record-november-sales-of-27000-units-in-2026-up-75/</loc>
-    <lastmod>2026-12-01T08:30:55+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/12/New-Kia-Seltos-4-1.jpg</image:loc>
-      <image:title>Kia Posts Record November Sales Of 27,000+ Units In 2026, Up 7.5%</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-posts-record-november-sales-of-27000-units-in-2026-up-75/</loc>
-    <lastmod>2026-12-01T08:30:55+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/12/New-Kia-Seltos-4-1.jpg</image:loc>
-      <image:title>Kia Posts Record November Sales Of 27,000+ Units In 2026, Up 7.5%</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-japan-style-hybrid-taxi-for-bengaluru-under-study/</loc>
-    <lastmod>2026-12-01T08:26:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_jpn_hybrid_taxi_bengaluru_india_launch_under_consideration_featured_1632dd7d81.webp</image:loc>
-      <image:title>Toyota: Japan-Style Hybrid Taxi For Bengaluru Under Study</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-japan-style-hybrid-taxi-for-bengaluru-under-study/</loc>
-    <lastmod>2026-12-01T08:26:47+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_jpn_hybrid_taxi_bengaluru_india_launch_under_consideration_featured_1632dd7d81.webp</image:loc>
-      <image:title>Toyota: Japan-Style Hybrid Taxi For Bengaluru Under Study</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-p/</loc>
-    <lastmod>2026-12-01T07:53:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-ashok-leyland-bus-for-indian-army-after-pulwama-attack-3.jpg</image:loc>
-      <image:title>Ashok Leyland Flags Off India&#x27;s First 28 Seater Bullet And Blast Protected Vehicle</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-p/</loc>
-    <lastmod>2026-12-01T07:53:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-ashok-leyland-bus-for-indian-army-after-pulwama-attack-3.jpg</image:loc>
-      <image:title>Ashok Leyland Flags Off India&#x27;s First 28 Seater Bullet And Blast Protected Vehicle</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/byd-sealion-7-dynamic-to-get-5-price-hike-from-january-2027-detai/</loc>
-    <lastmod>2026-12-01T07:52:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/byd-sealion-7-dynamic.jpg</image:loc>
-      <image:title>BYD Sealion 7 Dynamic To Get 5% Price Hike From January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/byd-sealion-7-dynamic-to-get-5-price-hike-from-january-2027-detai/</loc>
-    <lastmod>2026-12-01T07:52:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/byd-sealion-7-dynamic.jpg</image:loc>
-      <image:title>BYD Sealion 7 Dynamic To Get 5% Price Hike From January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/motovolt-urbn-x-launch-price-at-rs-58k-100-km-range-removable-bat/</loc>
-    <lastmod>2026-12-01T07:42:56+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Motovolt-URBN-X-electric-launch-price-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/motovolt-urbn-x-launch-price-at-rs-58k-100-km-range-removable-bat/</loc>
-    <lastmod>2026-12-01T07:42:56+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Motovolt-URBN-X-electric-launch-price-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline/</loc>
-    <lastmod>2026-12-01T07:21:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review-3.jpg</image:loc>
-      <image:title>Maruti Suzuki Sales Nov 2026 - Domestic Grows, Exports Decline</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline/</loc>
-    <lastmod>2026-12-01T07:21:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review-3.jpg</image:loc>
-      <image:title>Maruti Suzuki Sales Nov 2026 - Domestic Grows, Exports Decline</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-ioniq-p-wont-use-syros-platform-will-get-bigger-battery-p/</loc>
-    <lastmod>2026-12-01T07:16:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_ioniq_p_details_platform_battery_79152dbcd5.webp</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-ioniq-p-wont-use-syros-platform-will-get-bigger-battery-p/</loc>
-    <lastmod>2026-12-01T07:16:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_ioniq_p_details_platform_battery_79152dbcd5.webp</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/expensive-electric-cars-dont-make-economic-sense-says-athers-taru/</loc>
-    <lastmod>2026-12-01T06:59:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ather_ceo_tarun_mehta_expensive_evs_donot_make_sense_e9e11ec859.webp</image:loc>
-      <image:title>Expensive Electric Cars Don&#x27;t Make Economic Sense Says Ather&#x27;s Tarun Mehta: What He Really Means</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/expensive-electric-cars-dont-make-economic-sense-says-athers-taru/</loc>
-    <lastmod>2026-12-01T06:59:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ather_ceo_tarun_mehta_expensive_evs_donot_make_sense_e9e11ec859.webp</image:loc>
-      <image:title>Expensive Electric Cars Don&#x27;t Make Economic Sense Says Ather&#x27;s Tarun Mehta: What He Really Means</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/renaults-new-turbo-petrol-engine-for-duster-surfaces-on-user-manu/</loc>
-    <lastmod>2026-12-01T06:44:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_renault_duster_s_140_bhp_turbo_mpfi_petrol_engine_revealed_featured_99b3554c33.webp</image:loc>
-      <image:title>Renault&#x27;s New Turbo Petrol Engine For Duster Surfaces On User Manual: 140 Bhp, G4H13 Turbo MPFI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/renaults-new-turbo-petrol-engine-for-duster-surfaces-on-user-manu/</loc>
-    <lastmod>2026-12-01T06:44:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_renault_duster_s_140_bhp_turbo_mpfi_petrol_engine_revealed_featured_99b3554c33.webp</image:loc>
-      <image:title>Renault&#x27;s New Turbo Petrol Engine For Duster Surfaces On User Manual: 140 Bhp, G4H13 Turbo MPFI</image:title>
     </image:image>
   </url>
 </urlset>
