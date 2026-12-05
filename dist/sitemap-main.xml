@@ -3,39 +3,119 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-05T01:05:24Z</lastmod>
+    <lastmod>2026-12-05T03:50:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-05T01:05:24Z</lastmod>
+    <lastmod>2026-12-05T03:50:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-05T01:05:24Z</lastmod>
+    <lastmod>2026-12-05T03:50:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-05T01:05:24Z</lastmod>
+    <lastmod>2026-12-05T03:50:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-05T01:05:24Z</lastmod>
+    <lastmod>2026-12-05T03:50:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-05T01:05:24Z</lastmod>
+    <lastmod>2026-12-05T03:50:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/italjet-scooters-india-launch-price-rs-599-lakh-onwards/</loc>
+    <lastmod>2026-12-05T03:35:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/italjet-dragster-scooters-launched-in-india.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/italjet-scooters-india-launch-price-rs-599-lakh-onwards/</loc>
+    <lastmod>2026-12-05T03:35:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/italjet-dragster-scooters-launched-in-india.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/vinfast-sales-grow-1162-q3-losses-grow-to-1066-billion-us-dollars/</loc>
+    <lastmod>2026-12-05T03:29:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/vinfast_q3_revenue_growth_and_loss_featured_dd1b598597.webp</image:loc>
+      <image:title>Vinfast Sales Grow 116.2%; Q3 Losses Grow To 1.066 Billion US Dollars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/vinfast-sales-grow-1162-q3-losses-grow-to-1066-billion-us-dollars/</loc>
+    <lastmod>2026-12-05T03:29:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/vinfast_q3_revenue_growth_and_loss_featured_dd1b598597.webp</image:loc>
+      <image:title>Vinfast Sales Grow 116.2%; Q3 Losses Grow To 1.066 Billion US Dollars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kawasaki-kle500-s-launched-at-rs-670-lakh-lower-seat-but-a-big-of/</loc>
+    <lastmod>2026-12-05T02:27:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kawasaki_kle500_s_launched_02b1f3db86.webp</image:loc>
+      <image:title>Kawasaki KLE500 S Launched At Rs 6.70 Lakh: Lower Seat, But A Big Off-Road Compromise</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kawasaki-kle500-s-launched-at-rs-670-lakh-lower-seat-but-a-big-of/</loc>
+    <lastmod>2026-12-05T02:27:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kawasaki_kle500_s_launched_02b1f3db86.webp</image:loc>
+      <image:title>Kawasaki KLE500 S Launched At Rs 6.70 Lakh: Lower Seat, But A Big Off-Road Compromise</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/government-deregistering-bs4-petrol-diesel-cars-without-notice-ow/</loc>
+    <lastmod>2026-12-05T02:25:17+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/government_illegal_deregistering_cars_owner_files_petition_658e047b20.webp</image:loc>
+      <image:title>Government Deregistering BS4 Petrol &amp; Diesel Cars Without Notice: Owner Files Petition</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/government-deregistering-bs4-petrol-diesel-cars-without-notice-ow/</loc>
+    <lastmod>2026-12-05T02:25:17+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/government_illegal_deregistering_cars_owner_files_petition_658e047b20.webp</image:loc>
+      <image:title>Government Deregistering BS4 Petrol &amp; Diesel Cars Without Notice: Owner Files Petition</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/mg-tomahawk-becomes-indias-first-phev-to-reach-17700-foot-himalay/</loc>
@@ -2955,86 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/new_renault_duster_s_140_bhp_turbo_mpfi_petrol_engine_revealed_featured_99b3554c33.webp</image:loc>
       <image:title>Renault&#x27;s New Turbo Petrol Engine For Duster Surfaces On User Manual: 140 Bhp, G4H13 Turbo MPFI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-garners-over-105-lakh-unit-sales-in-november-2026-in-ind/</loc>
-    <lastmod>2026-12-01T06:20:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-XUV-7XO-20.jpg</image:loc>
-      <image:title>Mahindra Garners Over 1.05 Lakh Unit Sales In November 2026 In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-garners-over-105-lakh-unit-sales-in-november-2026-in-ind/</loc>
-    <lastmod>2026-12-01T06:20:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-XUV-7XO-20.jpg</image:loc>
-      <image:title>Mahindra Garners Over 1.05 Lakh Unit Sales In November 2026 In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-jupiter-125-abs-spotted-at-dealership-gets-new-spectral-colou/</loc>
-    <lastmod>2026-12-01T06:04:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/TVS-Jupiter-125-ABS-2.jpeg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tvs-jupiter-125-abs-spotted-at-dealership-gets-new-spectral-colou/</loc>
-    <lastmod>2026-12-01T06:04:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/TVS-Jupiter-125-ABS-2.jpeg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-arriving-tomorrow-all-key-highlights-so-/</loc>
-    <lastmod>2026-12-01T05:30:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/honda-alpha-design-sketch-interior.jpg</image:loc>
-      <image:title>Inside Look: Honda Alpha Electric SUV Arriving Tomorrow - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-alpha-electric-suv-arriving-tomorrow-all-key-highlights-so-/</loc>
-    <lastmod>2026-12-01T05:30:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/honda-alpha-design-sketch-interior.jpg</image:loc>
-      <image:title>Inside Look: Honda Alpha Electric SUV Arriving Tomorrow - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/all-new-3rd-gen-toyota-fortuner-to-be-officially-unveiled-today-a/</loc>
-    <lastmod>2026-12-01T05:23:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/all_new_toyota_fortuner_official_unveil_today_featured_9dc5371fbe.webp</image:loc>
-      <image:title>All-New 3rd Gen Toyota Fortuner To Be Officially Unveiled Today: All You Need To Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/all-new-3rd-gen-toyota-fortuner-to-be-officially-unveiled-today-a/</loc>
-    <lastmod>2026-12-01T05:23:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/all_new_toyota_fortuner_official_unveil_today_featured_9dc5371fbe.webp</image:loc>
-      <image:title>All-New 3rd Gen Toyota Fortuner To Be Officially Unveiled Today: All You Need To Know</image:title>
     </image:image>
   </url>
 </urlset>
