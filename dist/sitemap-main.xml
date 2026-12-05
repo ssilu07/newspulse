@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-05T15:14:41Z</lastmod>
+    <lastmod>2026-12-05T18:18:01Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-05T15:14:41Z</lastmod>
+    <lastmod>2026-12-05T18:18:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-05T15:14:41Z</lastmod>
+    <lastmod>2026-12-05T18:18:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-05T15:14:41Z</lastmod>
+    <lastmod>2026-12-05T18:18:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-05T15:14:41Z</lastmod>
+    <lastmod>2026-12-05T18:18:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-05T15:14:41Z</lastmod>
+    <lastmod>2026-12-05T18:18:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-vs-kawasaki-kle500-price-and-spec-com/</loc>
+    <lastmod>2026-12-05T15:55:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Royal_Enfield_Himalayan_750_vs_Kawasaki_KLE_500_Adventure_Bikes_Compared_Featured_f060df9325.webp</image:loc>
+      <image:title>Royal Enfield Himalayan 750 vs Kawasaki KLE500: Price And Spec Comparison</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/royal-enfield-himalayan-750-vs-kawasaki-kle500-price-and-spec-com/</loc>
+    <lastmod>2026-12-05T15:55:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Royal_Enfield_Himalayan_750_vs_Kawasaki_KLE_500_Adventure_Bikes_Compared_Featured_f060df9325.webp</image:loc>
+      <image:title>Royal Enfield Himalayan 750 vs Kawasaki KLE500: Price And Spec Comparison</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/honda-adv160-arrives-at-dealer-showroom-deliveries-to-start-soon/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/11/honda-alpha-electric-suv-1.jpg</image:loc>
       <image:title>New Honda ALPHA Electric SUV - Everything We Know So Far!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ola-electric-market-share-plummets-to-below-4-slips-to-6th-spot-b/</loc>
-    <lastmod>2026-12-01T12:19:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Ola_Electric_Falls_Greaves_Takes_Sixth_Place_Featured_2fd7b7a7b8.webp</image:loc>
-      <image:title>Ola Electric Market Share Plummets To Below 4 %: Slips To 6th Spot Behind Greaves Electric</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/ola-electric-market-share-plummets-to-below-4-slips-to-6th-spot-b/</loc>
-    <lastmod>2026-12-01T12:19:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Ola_Electric_Falls_Greaves_Takes_Sixth_Place_Featured_2fd7b7a7b8.webp</image:loc>
-      <image:title>Ola Electric Market Share Plummets To Below 4 %: Slips To 6th Spot Behind Greaves Electric</image:title>
     </image:image>
   </url>
 </urlset>
