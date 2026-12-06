@@ -3,39 +3,219 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-06T03:30:47Z</lastmod>
+    <lastmod>2026-12-06T10:38:29Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-06T03:30:47Z</lastmod>
+    <lastmod>2026-12-06T10:38:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-06T03:30:47Z</lastmod>
+    <lastmod>2026-12-06T10:38:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-06T03:30:47Z</lastmod>
+    <lastmod>2026-12-06T10:38:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-06T03:30:47Z</lastmod>
+    <lastmod>2026-12-06T10:38:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-06T03:30:47Z</lastmod>
+    <lastmod>2026-12-06T10:38:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-mg-motor-offers-up-to-rs-240-lakh-in-december-which-cars-get-/</loc>
+    <lastmod>2026-12-06T10:26:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/JSW_MG_December_Discounts_Featured_dbff3892ec.webp</image:loc>
+      <image:title>JSW MG Motor Offers Up To Rs 2.40 Lakh In December: Which Cars Get The Biggest Benefits?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-mg-motor-offers-up-to-rs-240-lakh-in-december-which-cars-get-/</loc>
+    <lastmod>2026-12-06T10:26:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/JSW_MG_December_Discounts_Featured_dbff3892ec.webp</image:loc>
+      <image:title>JSW MG Motor Offers Up To Rs 2.40 Lakh In December: Which Cars Get The Biggest Benefits?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/buying-a-strong-hybrid-car-to-save-money-on-petrol-you-need-to-dr/</loc>
+    <lastmod>2026-12-06T09:52:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Hybrid_SUV_Breakeven_Showdown_Featured_903fe0e526.webp</image:loc>
+      <image:title>Buying A Strong Hybrid Car To Save Money On Petrol? You Need To Drive 83,000 Kms Before Savings Start</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/buying-a-strong-hybrid-car-to-save-money-on-petrol-you-need-to-dr/</loc>
+    <lastmod>2026-12-06T09:52:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Hybrid_SUV_Breakeven_Showdown_Featured_903fe0e526.webp</image:loc>
+      <image:title>Buying A Strong Hybrid Car To Save Money On Petrol? You Need To Drive 83,000 Kms Before Savings Start</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/foxconn-model-a-electric-suv-patented-in-india-market-entry-on-th/</loc>
+    <lastmod>2026-12-06T08:30:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Foxconn-Model-A.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/foxconn-model-a-electric-suv-patented-in-india-market-entry-on-th/</loc>
+    <lastmod>2026-12-06T08:30:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Foxconn-Model-A.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/25-cars-in-india-from-9-carmakers-with-up-to-75-percent-buyback-o/</loc>
+    <lastmod>2026-12-06T07:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/25_Cars_Up_to_75_Buyback_Featured_88b928794e.webp</image:loc>
+      <image:title>25 Cars In India From 9 Carmakers With Up To 75 Percent Buyback Offers: Kia Seltos To MG Windsor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/25-cars-in-india-from-9-carmakers-with-up-to-75-percent-buyback-o/</loc>
+    <lastmod>2026-12-06T07:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/25_Cars_Up_to_75_Buyback_Featured_88b928794e.webp</image:loc>
+      <image:title>25 Cars In India From 9 Carmakers With Up To 75 Percent Buyback Offers: Kia Seltos To MG Windsor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-suzukis-second-electric-car-likely-to-debut-at-auto-expo-2/</loc>
+    <lastmod>2026-12-06T07:00:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/New-Maruti-MPV-Rendering-2.jpg</image:loc>
+      <image:title>Maruti Suzuki&#x27;s Second Electric Car Likely To Debut At Auto Expo 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-suzukis-second-electric-car-likely-to-debut-at-auto-expo-2/</loc>
+    <lastmod>2026-12-06T07:00:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/New-Maruti-MPV-Rendering-2.jpg</image:loc>
+      <image:title>Maruti Suzuki&#x27;s Second Electric Car Likely To Debut At Auto Expo 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/10-big-electric-car-discounts-in-december-2026-upto-rs-4-lakh-off/</loc>
+    <lastmod>2026-12-06T06:46:54+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/10_big_electric_car_discounts_december_2926_featured_6272576c44.webp</image:loc>
+      <image:title>10 Big Electric Car Discounts In December 2026: Upto Rs. 4 Lakh Off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/10-big-electric-car-discounts-in-december-2026-upto-rs-4-lakh-off/</loc>
+    <lastmod>2026-12-06T06:46:54+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/10_big_electric_car_discounts_december_2926_featured_6272576c44.webp</image:loc>
+      <image:title>10 Big Electric Car Discounts In December 2026: Upto Rs. 4 Lakh Off</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/6-new-hyundai-kia-cars-headed-to-india-suvs-hybrids-evs/</loc>
+    <lastmod>2026-12-06T05:30:42+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/new-gen-hyundai-creta-spied-india.jpg</image:loc>
+      <image:title>6 New Hyundai &amp; Kia Cars Headed To India - SUVs, Hybrids &amp; EVs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/6-new-hyundai-kia-cars-headed-to-india-suvs-hybrids-evs/</loc>
+    <lastmod>2026-12-06T05:30:42+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/new-gen-hyundai-creta-spied-india.jpg</image:loc>
+      <image:title>6 New Hyundai &amp; Kia Cars Headed To India - SUVs, Hybrids &amp; EVs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/usa-to-ban-chinese-cars-for-17-years/</loc>
+    <lastmod>2026-12-06T05:19:05+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/usa_bans_chinese_cars_for_17_years_featured_636a4aa4e5.webp</image:loc>
+      <image:title>USA To Ban Chinese Cars For 17 Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/usa-to-ban-chinese-cars-for-17-years/</loc>
+    <lastmod>2026-12-06T05:19:05+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/usa_bans_chinese_cars_for_17_years_featured_636a4aa4e5.webp</image:loc>
+      <image:title>USA To Ban Chinese Cars For 17 Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/we-demand-100-petrol-alongside-e20-kerala-assembly-unanimously-pa/</loc>
+    <lastmod>2026-12-06T03:29:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/keralam_assembly_e20_petrol_resolution_featured_d335b1c27c.webp</image:loc>
+      <image:title>We Demand 100 % Petrol alongside E20: Kerala Assembly Unanimously Passes Resolution</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/we-demand-100-petrol-alongside-e20-kerala-assembly-unanimously-pa/</loc>
+    <lastmod>2026-12-06T03:29:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/keralam_assembly_e20_petrol_resolution_featured_d335b1c27c.webp</image:loc>
+      <image:title>We Demand 100 % Petrol alongside E20: Kerala Assembly Unanimously Passes Resolution</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/maruti-suzuki-nexa-december-discounts-grand-vitara-hybrid-gets-rs/</loc>
@@ -2855,186 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/renault_duster_hybrid_owner_explains_why_he_chose_the_car_f18d4b3cf6.webp</image:loc>
       <image:title>Renault Duster Hybrid Owner Shares Why He Chose It Over Tata Sierra and Others</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/how-tata-plans-to-stay-market-leader-5-new-electric-suvs-lined-up/</loc>
-    <lastmod>2026-12-02T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/upcoming_tata_electric_suvs_ceb42f887d.webp</image:loc>
-      <image:title>The Truth Revealed: How Tata Plans To Stay Market Leader: 5 New Electric SUVs Lined Up</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/how-tata-plans-to-stay-market-leader-5-new-electric-suvs-lined-up/</loc>
-    <lastmod>2026-12-02T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/upcoming_tata_electric_suvs_ceb42f887d.webp</image:loc>
-      <image:title>The Truth Revealed: How Tata Plans To Stay Market Leader: 5 New Electric SUVs Lined Up</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-energy-suvs-from-jsw-motors-launching-in-2027-icaur-v23-to-/</loc>
-    <lastmod>2026-12-02T02:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_jsw_new_energy_suvs_a09d4e530f.webp</image:loc>
-      <image:title>3 New Energy SUVs From JSW Motors Launching In 2027: iCaur V23 To Jaecoo J5</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-new-energy-suvs-from-jsw-motors-launching-in-2027-icaur-v23-to-/</loc>
-    <lastmod>2026-12-02T02:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_jsw_new_energy_suvs_a09d4e530f.webp</image:loc>
-      <image:title>3 New Energy SUVs From JSW Motors Launching In 2027: iCaur V23 To Jaecoo J5</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-new-honda-suvs-for-india-starting-today/</loc>
-    <lastmod>2026-12-02T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_upcoming_suvs_india_featured_87fb629995.webp</image:loc>
-      <image:title>4 New Honda SUVs For India Starting Today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/4-new-honda-suvs-for-india-starting-today/</loc>
-    <lastmod>2026-12-02T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_upcoming_suvs_india_featured_87fb629995.webp</image:loc>
-      <image:title>4 New Honda SUVs For India Starting Today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-royal-enfield-himalayan-750-challengers-coming-soon-norton-/</loc>
-    <lastmod>2026-12-02T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/himalayan_challenger_featured_00d8c74346.webp</image:loc>
-      <image:title>5 New Royal Enfield Himalayan 750 Challengers Coming Soon: Norton Atlas To Kawasaki KLE500</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-new-royal-enfield-himalayan-750-challengers-coming-soon-norton-/</loc>
-    <lastmod>2026-12-02T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/himalayan_challenger_featured_00d8c74346.webp</image:loc>
-      <image:title>5 New Royal Enfield Himalayan 750 Challengers Coming Soon: Norton Atlas To Kawasaki KLE500</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/renault-duster-13l-mpfi-turbo-140-ps-confirmed-in-owners-manual-l/</loc>
-    <lastmod>2026-12-02T01:31:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/renault-duster-new.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/renault-duster-13l-mpfi-turbo-140-ps-confirmed-in-owners-manual-l/</loc>
-    <lastmod>2026-12-02T01:31:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/05/renault-duster-new.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-launches-today-what-to-expect-from-hondas-first-ev-fo/</loc>
-    <lastmod>2026-12-02T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/alpha_ev_featured_424eba5340.webp</image:loc>
-      <image:title>Honda Alpha Launches Today: What To Expect From Honda&#x27;s First EV For India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-alpha-launches-today-what-to-expect-from-hondas-first-ev-fo/</loc>
-    <lastmod>2026-12-02T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/alpha_ev_featured_424eba5340.webp</image:loc>
-      <image:title>Honda Alpha Launches Today: What To Expect From Honda&#x27;s First EV For India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/vinfast-buys-nissans-mexico-factory-to-make-latin-america-entry/</loc>
-    <lastmod>2026-12-01T16:26:48+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/vinfast_buys_nissan_mercedes_mexico_factory_featured_c49f8f3498.webp</image:loc>
-      <image:title>Vinfast Buys Nissan&#x27;s Mexico Factory To Make Latin America Entry</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/vinfast-buys-nissans-mexico-factory-to-make-latin-america-entry/</loc>
-    <lastmod>2026-12-01T16:26:48+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/vinfast_buys_nissan_mercedes_mexico_factory_featured_c49f8f3498.webp</image:loc>
-      <image:title>Vinfast Buys Nissan&#x27;s Mexico Factory To Make Latin America Entry</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/car-retail-sales-of-november-2026-maruti-leads-tata-2/</loc>
-    <lastmod>2026-12-01T16:18:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Maruti_Suzuki_and_Tata_November_2026_Sales_Leaders_Featured_6d609bd2bb.webp</image:loc>
-      <image:title>Car Retail Sales Of November 2026: Maruti Leads, Tata #2</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/car-retail-sales-of-november-2026-maruti-leads-tata-2/</loc>
-    <lastmod>2026-12-01T16:18:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Maruti_Suzuki_and_Tata_November_2026_Sales_Leaders_Featured_6d609bd2bb.webp</image:loc>
-      <image:title>Car Retail Sales Of November 2026: Maruti Leads, Tata #2</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-car-sales-grow-16-in-nov-2026-ahead-of-alpha-ev-debut/</loc>
-    <lastmod>2026-12-01T14:38:52+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/honda-0-alpha-electric-suv-spied-manali-interiors-3.jpeg</image:loc>
-      <image:title>Honda Car Sales Grow 16% In Nov 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-car-sales-grow-16-in-nov-2026-ahead-of-alpha-ev-debut/</loc>
-    <lastmod>2026-12-01T14:38:52+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/honda-0-alpha-electric-suv-spied-manali-interiors-3.jpeg</image:loc>
-      <image:title>Honda Car Sales Grow 16% In Nov 2026</image:title>
     </image:image>
   </url>
 </urlset>
