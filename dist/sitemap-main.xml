@@ -3,39 +3,199 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-07T11:51:04Z</lastmod>
+    <lastmod>2026-12-07T18:31:24Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-07T11:51:04Z</lastmod>
+    <lastmod>2026-12-07T18:31:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-07T11:51:04Z</lastmod>
+    <lastmod>2026-12-07T18:31:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-07T11:51:04Z</lastmod>
+    <lastmod>2026-12-07T18:31:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-07T11:51:04Z</lastmod>
+    <lastmod>2026-12-07T18:31:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-07T11:51:04Z</lastmod>
+    <lastmod>2026-12-07T18:31:24Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/white-board-bike-taxis-are-illegal-karnataka-rto-warns-violators-/</loc>
+    <lastmod>2026-12-07T17:05:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/karmataka_rto_white_board_bike_taxis_illegal_featured_b6a754a572.webp</image:loc>
+      <image:title>White Board Bike Taxis Are Illegal: Karnataka RTO Warns Violators With Hefty Fines, Jail Time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/white-board-bike-taxis-are-illegal-karnataka-rto-warns-violators-/</loc>
+    <lastmod>2026-12-07T17:05:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/karmataka_rto_white_board_bike_taxis_illegal_featured_b6a754a572.webp</image:loc>
+      <image:title>White Board Bike Taxis Are Illegal: Karnataka RTO Warns Violators With Hefty Fines, Jail Time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-be6-sporteq-and-best-selling-xev-9s-launched-with-new-tr/</loc>
+    <lastmod>2026-12-07T16:45:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_E_Vs_New_Battery_Packs_and_Trims_Featured_dc87a41ad5.webp</image:loc>
+      <image:title>Mahindra BE6 Sporteq And Best-Selling XEV 9S Launched With New Trims And Battery Pack Options</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-be6-sporteq-and-best-selling-xev-9s-launched-with-new-tr/</loc>
+    <lastmod>2026-12-07T16:45:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_E_Vs_New_Battery_Packs_and_Trims_Featured_dc87a41ad5.webp</image:loc>
+      <image:title>Mahindra BE6 Sporteq And Best-Selling XEV 9S Launched With New Trims And Battery Pack Options</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-be-6-sporteq-xev-9s-get-new-battery-options-revised-pric/</loc>
+    <lastmod>2026-12-07T15:23:30+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/mahindra-be6-sporteq-features-8.jpg</image:loc>
+      <image:title>Mahindra BE 6 SPORTEQ, XEV 9S Get New Battery Options</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-be-6-sporteq-xev-9s-get-new-battery-options-revised-pric/</loc>
+    <lastmod>2026-12-07T15:23:30+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/mahindra-be6-sporteq-features-8.jpg</image:loc>
+      <image:title>Mahindra BE 6 SPORTEQ, XEV 9S Get New Battery Options</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-december-offers-carnival-gets-rs-17-lakh-benefits-sorento-get/</loc>
+    <lastmod>2026-12-07T15:05:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Kia_Cars_December_Discounts_Rs_1_7_Lakh_Off_Featured_592f1d5d9b.webp</image:loc>
+      <image:title>Kia December Offers: Carnival Gets Rs 1.7 Lakh Benefits, Sorento Gets Rs. 1 Lakh, Carens Clavis Gets Rs 85,000</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-december-offers-carnival-gets-rs-17-lakh-benefits-sorento-get/</loc>
+    <lastmod>2026-12-07T15:05:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Kia_Cars_December_Discounts_Rs_1_7_Lakh_Off_Featured_592f1d5d9b.webp</image:loc>
+      <image:title>Kia December Offers: Carnival Gets Rs 1.7 Lakh Benefits, Sorento Gets Rs. 1 Lakh, Carens Clavis Gets Rs 85,000</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/coming-soon-bmw-style-auto-clutch-for-royal-enfield-himalayan-450/</loc>
+    <lastmod>2026-12-07T12:33:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan_450_e_clutch_by_prospec_featured_60671e89c8.webp</image:loc>
+      <image:title>Coming Soon: BMW-Style Auto Clutch For Royal Enfield Himalayan 450 [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/coming-soon-bmw-style-auto-clutch-for-royal-enfield-himalayan-450/</loc>
+    <lastmod>2026-12-07T12:33:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan_450_e_clutch_by_prospec_featured_60671e89c8.webp</image:loc>
+      <image:title>Coming Soon: BMW-Style Auto Clutch For Royal Enfield Himalayan 450 [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2027-bajaj-pulsar-ns125-ug-tft-reach-dealers-launch-soon/</loc>
+    <lastmod>2026-12-07T12:13:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-bajaj-pulsar-ns125-ug-tft-reach-dealers.jpg</image:loc>
+      <image:title>2027 Bajaj Pulsar NS125 UG TFT Reach Dealers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/2027-bajaj-pulsar-ns125-ug-tft-reach-dealers-launch-soon/</loc>
+    <lastmod>2026-12-07T12:13:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-bajaj-pulsar-ns125-ug-tft-reach-dealers.jpg</image:loc>
+      <image:title>2027 Bajaj Pulsar NS125 UG TFT Reach Dealers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-avancier-tvc-out-7-seat-suv-launching-in-india-next-year/</loc>
+    <lastmod>2026-12-07T12:00:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/avancier_featured_b0517b5eef.webp</image:loc>
+      <image:title>Honda Avancier TVC Out: 7 Seat SUV Launching In India Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-avancier-tvc-out-7-seat-suv-launching-in-india-next-year/</loc>
+    <lastmod>2026-12-07T12:00:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/avancier_featured_b0517b5eef.webp</image:loc>
+      <image:title>Honda Avancier TVC Out: 7 Seat SUV Launching In India Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-is-more-than-a-special-edition-we-explain/</loc>
+    <lastmod>2026-12-07T11:48:31+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_stiluxe_details_f812b40fef.webp</image:loc>
+      <image:title>Mahindra XEV 9e Stiluxe Is More Than A Special Edition: We Explain</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-xev-9e-stiluxe-is-more-than-a-special-edition-we-explain/</loc>
+    <lastmod>2026-12-07T11:48:31+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_stiluxe_details_f812b40fef.webp</image:loc>
+      <image:title>Mahindra XEV 9e Stiluxe Is More Than A Special Edition: We Explain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/car-retail-sales-nov-2026-maruti-tata-mahindra-hyundai-kia-toyota/</loc>
@@ -258,6 +418,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/new-pluto-electric-3w-scooter-testing-starts-in-india/</loc>
+    <lastmod>2026-12-07T06:30:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-pluto-electric-scooter-3w-spied-testing-13.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-pluto-electric-3w-scooter-testing-starts-in-india/</loc>
+    <lastmod>2026-12-07T06:30:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-pluto-electric-scooter-3w-spied-testing-13.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/jsw-combat-variant-wise-features-specs-colours-range-more/</loc>
     <lastmod>2026-12-07T05:30:58+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -275,6 +455,26 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/JSW_Combat_Front_Three_Quarter_1400x800.jpg</image:loc>
       <image:title>JSW Combat Variant Wise Features, Specs, Colours, Range &amp; More</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-dec-2026-discounts-up-to-rs-17-lakh-seltos-carnival-sorento-s/</loc>
+    <lastmod>2026-12-07T05:30:08+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/Kia-Syros-EV-bookings.jpeg</image:loc>
+      <image:title>Kia Dec 2026 Discounts Up To Rs 1.7 Lakh - Seltos, Carnival, Sorento, Sonet, Clavis</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-dec-2026-discounts-up-to-rs-17-lakh-seltos-carnival-sorento-s/</loc>
+    <lastmod>2026-12-07T05:30:08+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/Kia-Syros-EV-bookings.jpeg</image:loc>
+      <image:title>Kia Dec 2026 Discounts Up To Rs 1.7 Lakh - Seltos, Carnival, Sorento, Sonet, Clavis</image:title>
     </image:image>
   </url>
   <url>
@@ -315,6 +515,26 @@
     <image:image>
       <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Honda-Avancier.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-ev-brands-nov-2026-tata-mahindra-mg-maruti-suzuki-vinfast-/</loc>
+    <lastmod>2026-12-07T04:00:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/New-Tata-Punch-EV-1.jpg</image:loc>
+      <image:title>Top 10 EV Brands Nov 2026 - Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-ev-brands-nov-2026-tata-mahindra-mg-maruti-suzuki-vinfast-/</loc>
+    <lastmod>2026-12-07T04:00:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/New-Tata-Punch-EV-1.jpg</image:loc>
+      <image:title>Top 10 EV Brands Nov 2026 - Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai</image:title>
     </image:image>
   </url>
   <url>
@@ -2815,226 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/5_upcoming_tata_mahindra_electric_suvs_59bd142a40.webp</image:loc>
       <image:title>5 New Tata And Mahindra Electric SUVs Launching In 2027: Mahindra BE07 To Tata Safari.EV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-combat-launching-phev-today-all-you-need-to-know/</loc>
-    <lastmod>2026-12-03T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_what_to_expect_49d5a97b66.webp</image:loc>
-      <image:title>JSW Combat Launching PHEV Today: All You Need To Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-combat-launching-phev-today-all-you-need-to-know/</loc>
-    <lastmod>2026-12-03T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_what_to_expect_49d5a97b66.webp</image:loc>
-      <image:title>JSW Combat Launching PHEV Today: All You Need To Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hondas-3-upcoming-suvs-for-india-launch-timelines-revealed/</loc>
-    <lastmod>2026-12-03T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_honda_timelines_8b6f89a9dd.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hondas-3-upcoming-suvs-for-india-launch-timelines-revealed/</loc>
-    <lastmod>2026-12-03T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_honda_timelines_8b6f89a9dd.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/motovolt-urbn-x-launched-at-rs-57999-no-licence-needed-25-kph-top/</loc>
-    <lastmod>2026-12-02T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbn_x_launched_in_india_59c015de5e.webp</image:loc>
-      <image:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/motovolt-urbn-x-launched-at-rs-57999-no-licence-needed-25-kph-top/</loc>
-    <lastmod>2026-12-02T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbn_x_launched_in_india_59c015de5e.webp</image:loc>
-      <image:title>Motovolt URBN X Launched At Rs 57,999: No Licence Needed, 25 Kph Top Speed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-variants-explained-which-variant-offers-what/</loc>
-    <lastmod>2026-12-02T16:03:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_variants_explained_ce8c9ed4eb.webp</image:loc>
-      <image:title>Honda ALPHA Variants Explained: Which Variant Offers What?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-alpha-variants-explained-which-variant-offers-what/</loc>
-    <lastmod>2026-12-02T16:03:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_variants_explained_ce8c9ed4eb.webp</image:loc>
-      <image:title>Honda ALPHA Variants Explained: Which Variant Offers What?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/up-to-49-off-on-byd-electric-cars-whats-going-on/</loc>
-    <lastmod>2026-12-02T15:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/byd_price_discounts_germany_488a65c861.webp</image:loc>
-      <image:title>Up To 49% Off On BYD Electric Cars: What&#x27;s Going On?!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/up-to-49-off-on-byd-electric-cars-whats-going-on/</loc>
-    <lastmod>2026-12-02T15:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/byd_price_discounts_germany_488a65c861.webp</image:loc>
-      <image:title>Up To 49% Off On BYD Electric Cars: What&#x27;s Going On?!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-edition-to-launch-on-december-8th/</loc>
-    <lastmod>2026-12-02T14:19:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_stiluxe_launch_date_0c0cffeb12.webp</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-xev-9e-stiluxe-edition-to-launch-on-december-8th/</loc>
-    <lastmod>2026-12-02T14:19:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_stiluxe_launch_date_0c0cffeb12.webp</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/evs-are-a-big-threat-to-cng-business-heres-why/</loc>
-    <lastmod>2026-12-02T14:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ev_cng_business_threat_2cd5d0765f.webp</image:loc>
-      <image:title>EVs Are A Big Threat To CNG Business- Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/evs-are-a-big-threat-to-cng-business-heres-why/</loc>
-    <lastmod>2026-12-02T14:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ev_cng_business_threat_2cd5d0765f.webp</image:loc>
-      <image:title>EVs Are A Big Threat To CNG Business- Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/november-2026-sets-wholesale-sales-and-production-records-for-mg/</loc>
-    <lastmod>2026-12-02T13:59:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/MG-M9-India-highest-selling-luxury-EV.jpeg</image:loc>
-      <image:title>November 2026 Sets Wholesale Sales and Production Records for MG</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/november-2026-sets-wholesale-sales-and-production-records-for-mg/</loc>
-    <lastmod>2026-12-02T13:59:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/MG-M9-India-highest-selling-luxury-EV.jpeg</image:loc>
-      <image:title>November 2026 Sets Wholesale Sales and Production Records for MG</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/renault-india-november-2026-sales-up-112-percent/</loc>
-    <lastmod>2026-12-02T13:13:48+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Duster-Strong-Hybrid-E-Tech-160.jpeg</image:loc>
-      <image:title>Renault India November 2026 Sales Up 11.2 percent</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/renault-india-november-2026-sales-up-112-percent/</loc>
-    <lastmod>2026-12-02T13:13:48+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Duster-Strong-Hybrid-E-Tech-160.jpeg</image:loc>
-      <image:title>Renault India November 2026 Sales Up 11.2 percent</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-zr-v-price-hiked-by-rs-2-lakh-costs-rs-50-lakh-now/</loc>
-    <lastmod>2026-12-02T13:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_zr_v_price_hike_473dd95c9c.webp</image:loc>
-      <image:title>Honda ZR-V Price Hiked By Rs 2 Lakh, Costs Rs 50 Lakh Now!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-zr-v-price-hiked-by-rs-2-lakh-costs-rs-50-lakh-now/</loc>
-    <lastmod>2026-12-02T13:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_zr_v_price_hike_473dd95c9c.webp</image:loc>
-      <image:title>Honda ZR-V Price Hiked By Rs 2 Lakh, Costs Rs 50 Lakh Now!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bajaj-dominar-400-updated-with-5-inch-tft-display-priced-at-rs-21/</loc>
-    <lastmod>2026-12-02T13:02:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Bajaj-Dominar-400-TFT-1.jpeg</image:loc>
-      <image:title>Bajaj Dominar 400 Updated With 5-Inch TFT Display, Priced At Rs. 2.14 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/bajaj-dominar-400-updated-with-5-inch-tft-display-priced-at-rs-21/</loc>
-    <lastmod>2026-12-02T13:02:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Bajaj-Dominar-400-TFT-1.jpeg</image:loc>
-      <image:title>Bajaj Dominar 400 Updated With 5-Inch TFT Display, Priced At Rs. 2.14 Lakh</image:title>
     </image:image>
   </url>
 </urlset>
