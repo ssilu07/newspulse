@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-is-indias-first-car-that-can-drive-by-its/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:15:00+00:00</news:publication_date>
+      <news:title>Mahindra XEV 9e Stiluxe Is India&#x27;s First Car That Can Drive By Itself: Sixth Sense Tech Explained</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_stiluxe_adas_upgrade_1b3551eb1e.webp</image:loc>
+      <image:title>Mahindra XEV 9e Stiluxe Is India&#x27;s First Car That Can Drive By Itself: Sixth Sense Tech Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kerala-makes-good-quality-reflective-tapes-mandatory/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:05:00+00:00</news:publication_date>
+      <news:title>Inside Look: Kerala Makes Good-Quality Reflective Tapes Mandatory! - What Every Indian Car Owner Must Know</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kerala_makes_reflective_tapes_mandatory_24c7ad63aa.webp</image:loc>
+      <image:title>Inside Look: Kerala Makes Good-Quality Reflective Tapes Mandatory! - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/one-in-ten-new-vehicles-sold-in-india-is-an-ev-we-explain/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:05:00+00:00</news:publication_date>
+      <news:title>One In Ten New Vehicles Sold In India Is An EV- We Explain</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/1_in_10_vehicles_sold_is_an_ev_2c7d6ca6cb.webp</image:loc>
+      <image:title>One In Ten New Vehicles Sold In India Is An EV- We Explain</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/greaves-developing-electric-scooter-without-rare-earth-magnets/</loc>
     <news:news>
       <news:publication>
@@ -840,21 +885,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/10_upcoming_tata_mahindra_suvs_87b90a436d.webp</image:loc>
       <image:title>10 Upcoming Tata and Mahindra SUVs: Mahindra Scorpio Lifestyler To Tata Safari.EV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-land-cruiser-fj-could-get-diesel-in-2028-why-it-matters-fo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:52:00+00:00</news:publication_date>
-      <news:title>Toyota Land Cruiser FJ Could Get Diesel In 2028: Why It Matters For India</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_land_cruiser_fj_diesel_engine_new_report_featured_665a223082.webp</image:loc>
-      <image:title>Toyota Land Cruiser FJ Could Get Diesel In 2028: Why It Matters For India</image:title>
     </image:image>
   </url>
 </urlset>

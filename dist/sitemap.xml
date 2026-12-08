@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-08T13:29:37Z</lastmod>
+    <lastmod>2026-12-08T17:42:04Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-08T13:29:37Z</lastmod>
+    <lastmod>2026-12-08T17:42:04Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-08T13:29:37Z</lastmod>
+    <lastmod>2026-12-08T17:42:04Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-08T13:29:37Z</lastmod>
+    <lastmod>2026-12-08T17:42:04Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-08T13:29:37Z</lastmod>
+    <lastmod>2026-12-08T17:42:04Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-08T13:29:37Z</lastmod>
+    <lastmod>2026-12-08T17:42:04Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-is-indias-first-car-that-can-drive-by-its/</loc>
+    <lastmod>2026-12-08T15:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_stiluxe_adas_upgrade_1b3551eb1e.webp</image:loc>
+      <image:title>Mahindra XEV 9e Stiluxe Is India&#x27;s First Car That Can Drive By Itself: Sixth Sense Tech Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-xev-9e-stiluxe-is-indias-first-car-that-can-drive-by-its/</loc>
+    <lastmod>2026-12-08T15:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9e_stiluxe_adas_upgrade_1b3551eb1e.webp</image:loc>
+      <image:title>Mahindra XEV 9e Stiluxe Is India&#x27;s First Car That Can Drive By Itself: Sixth Sense Tech Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kerala-makes-good-quality-reflective-tapes-mandatory/</loc>
+    <lastmod>2026-12-08T15:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kerala_makes_reflective_tapes_mandatory_24c7ad63aa.webp</image:loc>
+      <image:title>Inside Look: Kerala Makes Good-Quality Reflective Tapes Mandatory! - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kerala-makes-good-quality-reflective-tapes-mandatory/</loc>
+    <lastmod>2026-12-08T15:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kerala_makes_reflective_tapes_mandatory_24c7ad63aa.webp</image:loc>
+      <image:title>Inside Look: Kerala Makes Good-Quality Reflective Tapes Mandatory! - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/one-in-ten-new-vehicles-sold-in-india-is-an-ev-we-explain/</loc>
+    <lastmod>2026-12-08T14:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/1_in_10_vehicles_sold_is_an_ev_2c7d6ca6cb.webp</image:loc>
+      <image:title>One In Ten New Vehicles Sold In India Is An EV- We Explain</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/one-in-ten-new-vehicles-sold-in-india-is-an-ev-we-explain/</loc>
+    <lastmod>2026-12-08T14:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/1_in_10_vehicles_sold_is_an_ev_2c7d6ca6cb.webp</image:loc>
+      <image:title>One In Ten New Vehicles Sold In India Is An EV- We Explain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/greaves-developing-electric-scooter-without-rare-earth-magnets/</loc>
@@ -2975,66 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/jsw_combat_interior_spied_1d1a2f0606.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kawasaki-kle500-s-launch-price-rs-670-lakh-52-ps-lcd-display/</loc>
-    <lastmod>2026-12-03T11:25:42+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2027-Kawasaki-KLE500-S-Launch-price-india-7.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kawasaki-kle500-s-launch-price-rs-670-lakh-52-ps-lcd-display/</loc>
-    <lastmod>2026-12-03T11:25:42+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2027-Kawasaki-KLE500-S-Launch-price-india-7.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2026-toyota-fortuner-legender-limited-edition-launched-at-rs-4335/</loc>
-    <lastmod>2026-12-03T11:05:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Toyota_Legender_1400x800.jpg</image:loc>
-      <image:title>2026 Toyota Fortuner Legender Limited Edition Launched At Rs. 43.35 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2026-toyota-fortuner-legender-limited-edition-launched-at-rs-4335/</loc>
-    <lastmod>2026-12-03T11:05:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Toyota_Legender_1400x800.jpg</image:loc>
-      <image:title>2026 Toyota Fortuner Legender Limited Edition Launched At Rs. 43.35 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-electric-suv-hits-misses/</loc>
-    <lastmod>2026-12-03T11:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_hits_misses_3fd7ecc240.webp</image:loc>
-      <image:title>Honda ALPHA Electric SUV: Hits &amp; Misses</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-alpha-electric-suv-hits-misses/</loc>
-    <lastmod>2026-12-03T11:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_hits_misses_3fd7ecc240.webp</image:loc>
-      <image:title>Honda ALPHA Electric SUV: Hits &amp; Misses</image:title>
     </image:image>
   </url>
 </urlset>
