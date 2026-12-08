@@ -3,6 +3,96 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/jaecco-j5-hybrid-clear-look-at-jsw-motors-1st-strong-hybrid-car/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:45:00+00:00</news:publication_date>
+      <news:title>Jaecco J5 Hybrid: Clear Look At JSW Motors&#x27; 1st Strong Hybrid Car</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jaecco_j5_1st_strong_hybrid_from_jsw_motors_featured_c5b8d05790.webp</image:loc>
+      <image:title>Jaecco J5 Hybrid: Clear Look At JSW Motors&#x27; 1st Strong Hybrid Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-2w-brands-nov-2026-hero-honda-tvs-bajaj-yamaha-suzuki/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:30:11+00:00</news:publication_date>
+      <news:title>Top 10 2W Brands Nov 2026 - Hero, Honda, TVS, Bajaj, Yamaha, Suzuki</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/Honda-Dio-125-X-Shine-125-Limited-Edition.jpg</image:loc>
+      <image:title>Top 10 2W Brands Nov 2026 - Hero, Honda, TVS, Bajaj, Yamaha, Suzuki</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/5-new-royal-enfield-himalayan-750-rivals-launching-soon-norton-at/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:18:00+00:00</news:publication_date>
+      <news:title>5 New Royal Enfield Himalayan 750 Rivals Launching Soon: Norton Atlas To Aprilia Tuareg 457</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_upcoming_royal_enfield_himalayan_750_rivals_featured_05784b98aa.webp</image:loc>
+      <image:title>5 New Royal Enfield Himalayan 750 Rivals Launching Soon: Norton Atlas To Aprilia Tuareg 457</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/6-new-7-seat-suvs-confirmed-for-2027-renault-boreal-to-mahindra-b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:52:00+00:00</news:publication_date>
+      <news:title>6 New 7 Seat SUVs Confirmed For 2027: Renault Boreal To Mahindra BE07</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/6_new_7_seat_suvs_confirmed_for_2027_featured_4818468025.webp</image:loc>
+      <image:title>6 New 7 Seat SUVs Confirmed For 2027: Renault Boreal To Mahindra BE07</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-be-6-sporteq-xev-9s-get-new-battery-options-prices-revis/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:30:14+00:00</news:publication_date>
+      <news:title>Mahindra BE 6 Sporteq &amp; XEV 9S Get New Battery Options, Prices Revised</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/mahindra-be6-sporteq-4.jpg</image:loc>
+      <image:title>Mahindra BE 6 Sporteq &amp; XEV 9S Get New Battery Options, Prices Revised</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-edition-launches-today-what-to-expect/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:15:00+00:00</news:publication_date>
+      <news:title>Mahindra XEV 9E Stiluxe Edition Launches Today: What To Expect</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_XEV_9e_Stiluxe_Launching_Today_Featured_c314759702.webp</image:loc>
+      <image:title>Mahindra XEV 9E Stiluxe Edition Launches Today: What To Expect</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/white-board-bike-taxis-are-illegal-karnataka-rto-warns-violators-/</loc>
     <news:news>
       <news:publication>
@@ -690,66 +780,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/keralam_assembly_e20_petrol_resolution_featured_d335b1c27c.webp</image:loc>
       <image:title>We Demand 100 % Petrol alongside E20: Kerala Assembly Unanimously Passes Resolution</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-suzuki-nexa-december-discounts-grand-vitara-hybrid-gets-rs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:56:07+00:00</news:publication_date>
-      <news:title>Maruti Suzuki Nexa December Discounts: Grand Vitara Hybrid Gets Rs 2.25 Lakh Off, eVitara Rs 2 Lakh</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/big_discounts_maruti_evitara_and_grand_vitara_december_2026_featured_2ff449c8f2.webp</image:loc>
-      <image:title>Maruti Suzuki Nexa December Discounts: Grand Vitara Hybrid Gets Rs 2.25 Lakh Off, eVitara Rs 2 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/6-new-7-seat-electric-cars-confirmed-for-india-mahindra-be07-to-h/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:38:35+00:00</news:publication_date>
-      <news:title>6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/6_Confirmed_7_Seat_Electric_SUV_Featured_6bffa3f736.webp</image:loc>
-      <image:title>6 New 7 Seat Electric Cars Confirmed For India: Mahindra BE07 To Hyundai Neira</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2-new-cars-launching-next-week-one-from-mahindra-and-the-other-fr/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T02:32:36+00:00</news:publication_date>
-      <news:title>2 New Cars Launching Next Week: One From Mahindra And The Other From Volkswagen</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Two_New_Cars_Launching_This_Week_Featured_533f023927.webp</image:loc>
-      <image:title>2 New Cars Launching Next Week: One From Mahindra And The Other From Volkswagen</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-mahindras-for-2027-be-07-to-scorpio-lifestyler/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T01:15:00+00:00</news:publication_date>
-      <news:title>5 New Mahindras For 2027: BE 07 To Scorpio Lifestyler</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_mahindra_launches_2027_67e62de075.webp</image:loc>
-      <image:title>5 New Mahindras For 2027: BE 07 To Scorpio Lifestyler</image:title>
     </image:image>
   </url>
 </urlset>
