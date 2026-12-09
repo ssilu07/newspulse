@@ -3,39 +3,319 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-09T07:11:18Z</lastmod>
+    <lastmod>2026-12-09T15:09:54Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-09T07:11:18Z</lastmod>
+    <lastmod>2026-12-09T15:09:54Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-09T07:11:18Z</lastmod>
+    <lastmod>2026-12-09T15:09:54Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-09T07:11:18Z</lastmod>
+    <lastmod>2026-12-09T15:09:54Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-09T07:11:18Z</lastmod>
+    <lastmod>2026-12-09T15:09:54Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-09T07:11:18Z</lastmod>
+    <lastmod>2026-12-09T15:09:54Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/120-bike-taxis-seized-in-bengaluru-for-violating-govts-ban-on-whi/</loc>
+    <lastmod>2026-12-09T14:30:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/120_bike_taxis_seized_bangalore_936f35ffb8.webp</image:loc>
+      <image:title>120 Bike Taxis Seized In Bengaluru For Violating Govt&#x27;s Ban On White Board Bike Taxis</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/120-bike-taxis-seized-in-bengaluru-for-violating-govts-ban-on-whi/</loc>
+    <lastmod>2026-12-09T14:30:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/120_bike_taxis_seized_bangalore_936f35ffb8.webp</image:loc>
+      <image:title>120 Bike Taxis Seized In Bengaluru For Violating Govt&#x27;s Ban On White Board Bike Taxis</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-breaks-ground-on-new-india-rd-centre-14-test-tracks-678-a/</loc>
+    <lastmod>2026-12-09T14:12:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-kia-india-rnd-center-new-11.jpg</image:loc>
+      <image:title>Hyundai Breaks Ground On New India R&amp;D Centre - 14 Test Tracks, 678 Acre Proving Ground</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-breaks-ground-on-new-india-rd-centre-14-test-tracks-678-a/</loc>
+    <lastmod>2026-12-09T14:12:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-kia-india-rnd-center-new-11.jpg</image:loc>
+      <image:title>Hyundai Breaks Ground On New India R&amp;D Centre - 14 Test Tracks, 678 Acre Proving Ground</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/no-insurance-if-your-car-has-bigger-tyres-kerala-high-court/</loc>
+    <lastmod>2026-12-09T13:50:42+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/high_court_car_bigger_tyres_insurance_claim_0baf2418bc.webp</image:loc>
+      <image:title>No Insurance If Your Car Has Bigger Tyres: Kerala High Court</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/no-insurance-if-your-car-has-bigger-tyres-kerala-high-court/</loc>
+    <lastmod>2026-12-09T13:50:42+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/high_court_car_bigger_tyres_insurance_claim_0baf2418bc.webp</image:loc>
+      <image:title>No Insurance If Your Car Has Bigger Tyres: Kerala High Court</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/indian-car-of-the-year-2027-final-contenders-are-here/</loc>
+    <lastmod>2026-12-09T13:25:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/indian_car_of_the_year_finalists_b0b54a971d.webp</image:loc>
+      <image:title>Indian Car Of The Year 2027: Final Contenders Are Here!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/indian-car-of-the-year-2027-final-contenders-are-here/</loc>
+    <lastmod>2026-12-09T13:25:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/indian_car_of_the_year_finalists_b0b54a971d.webp</image:loc>
+      <image:title>Indian Car Of The Year 2027: Final Contenders Are Here!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renault-cars-to-get-costlier-from-january-2027-up-to-35-price-hik/</loc>
+    <lastmod>2026-12-09T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/renault_india_price_hike_778e5c0a81.webp</image:loc>
+      <image:title>Renault Cars To Get Costlier From January 2027: Up To 3.5% Price Hike Coming!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/renault-cars-to-get-costlier-from-january-2027-up-to-35-price-hik/</loc>
+    <lastmod>2026-12-09T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/renault_india_price_hike_778e5c0a81.webp</image:loc>
+      <image:title>Renault Cars To Get Costlier From January 2027: Up To 3.5% Price Hike Coming!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/ktm-160-duke-reached-showrooms-with-quickshifter-tcs-launch-soon/</loc>
+    <lastmod>2026-12-09T12:16:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/ktm-160-duke-updated-reach-showrooms-cover.jpg</image:loc>
+      <image:title>KTM 160 Duke Reached Showrooms With Quickshifter, TCS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/ktm-160-duke-reached-showrooms-with-quickshifter-tcs-launch-soon/</loc>
+    <lastmod>2026-12-09T12:16:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/ktm-160-duke-updated-reach-showrooms-cover.jpg</image:loc>
+      <image:title>KTM 160 Duke Reached Showrooms With Quickshifter, TCS</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundais-fortuner-rival-suv-ni1i-spied-testing-in-india/</loc>
+    <lastmod>2026-12-09T11:43:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_ni1i_suv_spied_india_03847323e7.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundais-fortuner-rival-suv-ni1i-spied-testing-in-india/</loc>
+    <lastmod>2026-12-09T11:43:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_ni1i_suv_spied_india_03847323e7.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-hyundai-santa-fe-revealed-with-massive-styling-changes/</loc>
+    <lastmod>2026-12-09T11:30:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Santa_Fe_05_XRT_Front_1400x800.jpg</image:loc>
+      <image:title>New Hyundai Santa Fe Revealed With Massive Styling Changes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-hyundai-santa-fe-revealed-with-massive-styling-changes/</loc>
+    <lastmod>2026-12-09T11:30:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Santa_Fe_05_XRT_Front_1400x800.jpg</image:loc>
+      <image:title>New Hyundai Santa Fe Revealed With Massive Styling Changes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2027-hyundai-santa-fe-facelift-debuts-new-exteriors-interiors/</loc>
+    <lastmod>2026-12-09T11:01:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-hyundai-sata-fe-facelift-debuts.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/2027-hyundai-santa-fe-facelift-debuts-new-exteriors-interiors/</loc>
+    <lastmod>2026-12-09T11:01:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-hyundai-sata-fe-facelift-debuts.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sorento-scores-5-stars-safety-rating-in-bharat-ncap-crash-tes/</loc>
+    <lastmod>2026-12-09T10:35:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/kia-sorento-bharat-ncap-test-5-star-safe-13.jpg</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-sorento-scores-5-stars-safety-rating-in-bharat-ncap-crash-tes/</loc>
+    <lastmod>2026-12-09T10:35:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/kia-sorento-bharat-ncap-test-5-star-safe-13.jpg</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-electric-two-wheeler-brands-nov-2026-tvs-bajaj-ather-vida-/</loc>
+    <lastmod>2026-12-09T10:00:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/TVS-iQube-MillionR-Edition-2.jpg</image:loc>
+      <image:title>Top 10 Electric Two-Wheeler Brands Nov 2026 - TVS, Bajaj, Ather, Vida, Ola</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-electric-two-wheeler-brands-nov-2026-tvs-bajaj-ather-vida-/</loc>
+    <lastmod>2026-12-09T10:00:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/TVS-iQube-MillionR-Edition-2.jpg</image:loc>
+      <image:title>Top 10 Electric Two-Wheeler Brands Nov 2026 - TVS, Bajaj, Ather, Vida, Ola</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sorento-scores-5-star-bharat-ncap-safety-rating/</loc>
+    <lastmod>2026-12-09T09:55:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_sorento_bncap_5_star_9caef3dc77.webp</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-sorento-scores-5-star-bharat-ncap-safety-rating/</loc>
+    <lastmod>2026-12-09T09:55:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_sorento_bncap_5_star_9caef3dc77.webp</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-xev-9s-beats-tata-punchev-in-november-sales/</loc>
+    <lastmod>2026-12-09T09:27:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9s_outsells_tata_punch_ev_7a18a6718a.webp</image:loc>
+      <image:title>Mahindra XEV 9S Beats Tata Punch.EV In November Sales!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-xev-9s-beats-tata-punchev-in-november-sales/</loc>
+    <lastmod>2026-12-09T09:27:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_xev_9s_outsells_tata_punch_ev_7a18a6718a.webp</image:loc>
+      <image:title>Mahindra XEV 9S Beats Tata Punch.EV In November Sales!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/transgenders-attack-xuv-7xo-driver-almost-crushes-them/</loc>
+    <lastmod>2026-12-09T08:25:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/transgenders_attack_mahindra_xuv_7xo_6cb20f4d1b.webp</image:loc>
+      <image:title>Transgenders Attack XUV 7XO, Driver Almost Crushes Them</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/transgenders-attack-xuv-7xo-driver-almost-crushes-them/</loc>
+    <lastmod>2026-12-09T08:25:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/transgenders_attack_mahindra_xuv_7xo_6cb20f4d1b.webp</image:loc>
+      <image:title>Transgenders Attack XUV 7XO, Driver Almost Crushes Them</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/electric-2w-sales-nov-2026-tvs-bajaj-ather-hero-vida-ampere-ola-r/</loc>
@@ -2755,286 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/jsw_combat_vs_fortuner_vs_sorento_cda8ef5a42.webp</image:loc>
       <image:title>JSW Combat vs Kia Sorento vs Toyota Fortuner</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-mg-motor-announces-december-offers-of-up-to-rs-240-lakh/</loc>
-    <lastmod>2026-12-04T07:00:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/MG-Windsor-INDULGE-Edition.jpg</image:loc>
-      <image:title>JSW MG Motor Announces December Offers Of Up To Rs. 2.40 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-mg-motor-announces-december-offers-of-up-to-rs-240-lakh/</loc>
-    <lastmod>2026-12-04T07:00:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/MG-Windsor-INDULGE-Edition.jpg</image:loc>
-      <image:title>JSW MG Motor Announces December Offers Of Up To Rs. 2.40 Lakh</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-combat-phev-suv-photo-gallery/</loc>
-    <lastmod>2026-12-04T06:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_photo_gallery_82784afde4.webp</image:loc>
-      <image:title>Inside Look: JSW Combat PHEV SUV: Photo Gallery - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-combat-phev-suv-photo-gallery/</loc>
-    <lastmod>2026-12-04T06:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_photo_gallery_82784afde4.webp</image:loc>
-      <image:title>Inside Look: JSW Combat PHEV SUV: Photo Gallery - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/electric-car-sales-nearly-double-in-november-tata-continues-to-le/</loc>
-    <lastmod>2026-12-04T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_ev_sales_november_rankings_f69cf3a338.webp</image:loc>
-      <image:title>Electric Car Sales Nearly Double In November: Tata Continues To Lead, Mahindra Ranks Second</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/electric-car-sales-nearly-double-in-november-tata-continues-to-le/</loc>
-    <lastmod>2026-12-04T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_ev_sales_november_rankings_f69cf3a338.webp</image:loc>
-      <image:title>Electric Car Sales Nearly Double In November: Tata Continues To Lead, Mahindra Ranks Second</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-combat-launched-in-india-all-you-need-to-know/</loc>
-    <lastmod>2026-12-04T05:26:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/jsw-combat-exterior-front-three-quarters.jpg</image:loc>
-      <image:title>JSW Combat Launched in India - All You Need To Know!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-combat-launched-in-india-all-you-need-to-know/</loc>
-    <lastmod>2026-12-04T05:26:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/jsw-combat-exterior-front-three-quarters.jpg</image:loc>
-      <image:title>JSW Combat Launched in India - All You Need To Know!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-cars-india-ceo-1-in-10-new-cars-sold-to-be-electric-by-2030/</loc>
-    <lastmod>2026-12-04T05:21:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_ev_market_share_prediction_538d083ab4.webp</image:loc>
-      <image:title>Honda Cars India CEO: 1 In 10 New Cars Sold To Be Electric By 2030</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-cars-india-ceo-1-in-10-new-cars-sold-to-be-electric-by-2030/</loc>
-    <lastmod>2026-12-04T05:21:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_ev_market_share_prediction_538d083ab4.webp</image:loc>
-      <image:title>Honda Cars India CEO: 1 In 10 New Cars Sold To Be Electric By 2030</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-combat-vs-rivals-toyota-fortuner-kia-sorento-skoda-kodiaq-mg-/</loc>
-    <lastmod>2026-12-04T04:30:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_vs_rivals_compared_b3f1dfe502.webp</image:loc>
-      <image:title>JSW Combat Vs Rivals: Toyota Fortuner, Kia Sorento, Skoda Kodiaq, MG Majestor &amp; Volkswagen Tayron</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-combat-vs-rivals-toyota-fortuner-kia-sorento-skoda-kodiaq-mg-/</loc>
-    <lastmod>2026-12-04T04:30:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_combat_vs_rivals_compared_b3f1dfe502.webp</image:loc>
-      <image:title>JSW Combat Vs Rivals: Toyota Fortuner, Kia Sorento, Skoda Kodiaq, MG Majestor &amp; Volkswagen Tayron</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-ev-exports-to-begin-by-march-2027-even-japan-will-get/</loc>
-    <lastmod>2026-12-04T04:13:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_exports_0390301e18.webp</image:loc>
-      <image:title>Honda ALPHA EV Exports To Begin By March 2027: Even Japan Will Get The India-Made SUV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-alpha-ev-exports-to-begin-by-march-2027-even-japan-will-get/</loc>
-    <lastmod>2026-12-04T04:13:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_exports_0390301e18.webp</image:loc>
-      <image:title>Honda ALPHA EV Exports To Begin By March 2027: Even Japan Will Get The India-Made SUV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-to-hike-suv-prices-by-up-to-35-from-january-2027/</loc>
-    <lastmod>2026-12-04T04:00:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-Scorpio-One-Edition-1.jpg</image:loc>
-      <image:title>Mahindra To Hike SUV Prices By Up To 3.5% From January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-to-hike-suv-prices-by-up-to-35-from-january-2027/</loc>
-    <lastmod>2026-12-04T04:00:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/Mahindra-Scorpio-One-Edition-1.jpg</image:loc>
-      <image:title>Mahindra To Hike SUV Prices By Up To 3.5% From January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-jan-2027-price-hike-up-to-35-xuv7xo-fastest-to-reach-1-l/</loc>
-    <lastmod>2026-12-04T03:52:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-08.49.41.jpg</image:loc>
-      <image:title>Price Hike Alert: Mahindra Jan 2027 Becomes More Expensive Starting This Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-jan-2027-price-hike-up-to-35-xuv7xo-fastest-to-reach-1-l/</loc>
-    <lastmod>2026-12-04T03:52:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-08.49.41.jpg</image:loc>
-      <image:title>Price Hike Alert: Mahindra Jan 2027 Becomes More Expensive Starting This Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/suzuki-e-access-price-cut-from-rs-188-lakh-to-rs-175-lakh-down-rs/</loc>
-    <lastmod>2026-12-04T03:39:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-suzuki-e-access-price-cut.jpg</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/suzuki-e-access-price-cut-from-rs-188-lakh-to-rs-175-lakh-down-rs/</loc>
-    <lastmod>2026-12-04T03:39:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-suzuki-e-access-price-cut.jpg</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/save-up-to-rs-335-lakh-on-tata-evs-this-december-details/</loc>
-    <lastmod>2026-12-04T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_evs_december_discounts_9a8deb9a83.webp</image:loc>
-      <image:title>Save Up To Rs 3.35 Lakh On Tata EVs This December: Details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/save-up-to-rs-335-lakh-on-tata-evs-this-december-details/</loc>
-    <lastmod>2026-12-04T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_evs_december_discounts_9a8deb9a83.webp</image:loc>
-      <image:title>Save Up To Rs 3.35 Lakh On Tata EVs This December: Details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indian-govt-wants-all-four-wheelers-to-have-adas-nvidia-pushing-f/</loc>
-    <lastmod>2026-12-04T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/govt_all_cars_to_have_adas_dbc08909e8.webp</image:loc>
-      <image:title>Indian Govt Wants All Four Wheelers To Have ADAS: NVidia Pushing For AI-Powered ADAS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/indian-govt-wants-all-four-wheelers-to-have-adas-nvidia-pushing-f/</loc>
-    <lastmod>2026-12-04T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/govt_all_cars_to_have_adas_dbc08909e8.webp</image:loc>
-      <image:title>Indian Govt Wants All Four Wheelers To Have ADAS: NVidia Pushing For AI-Powered ADAS</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/renault-sales-rise-287-in-2026-duster-hybrid-sold-out-for-the-yea/</loc>
-    <lastmod>2026-12-04T02:30:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Renault-Duster-Hybrid-4.jpg</image:loc>
-      <image:title>Renault Sales Rise 28.7% In 2026, Duster Hybrid Sold Out For The Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/renault-sales-rise-287-in-2026-duster-hybrid-sold-out-for-the-yea/</loc>
-    <lastmod>2026-12-04T02:30:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Renault-Duster-Hybrid-4.jpg</image:loc>
-      <image:title>Renault Sales Rise 28.7% In 2026, Duster Hybrid Sold Out For The Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kerala-tests-moving-speed-cameras-heres-how-it-works/</loc>
-    <lastmod>2026-12-04T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kerala_tests_moving_speed_cameras_9845453e2c.webp</image:loc>
-      <image:title>Kerala Tests Moving Speed Cameras: Here&#x27;s How It Works</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kerala-tests-moving-speed-cameras-heres-how-it-works/</loc>
-    <lastmod>2026-12-04T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kerala_tests_moving_speed_cameras_9845453e2c.webp</image:loc>
-      <image:title>Kerala Tests Moving Speed Cameras: Here&#x27;s How It Works</image:title>
     </image:image>
   </url>
 </urlset>
