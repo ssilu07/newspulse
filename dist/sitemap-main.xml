@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-10T21:59:12Z</lastmod>
+    <lastmod>2026-12-11T02:49:25Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-10T21:59:12Z</lastmod>
+    <lastmod>2026-12-11T02:49:25Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-10T21:59:12Z</lastmod>
+    <lastmod>2026-12-11T02:49:25Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-10T21:59:12Z</lastmod>
+    <lastmod>2026-12-11T02:49:25Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-10T21:59:12Z</lastmod>
+    <lastmod>2026-12-11T02:49:25Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-10T21:59:12Z</lastmod>
+    <lastmod>2026-12-11T02:49:25Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-launches-today-what-to-expect/</loc>
+    <lastmod>2026-12-11T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volkswagen_virtus_facelift_what_to_expect_d05a542b60.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/volkswagen-virtus-facelift-launches-today-what-to-expect/</loc>
+    <lastmod>2026-12-11T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volkswagen_virtus_facelift_what_to_expect_d05a542b60.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-thar-roxxs-electric-rival-from-jsw-spotted-testing-ahead/</loc>
+    <lastmod>2026-12-11T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_thar_roxx_rival_icaur_v23_spied_again_83980cf32c.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-thar-roxxs-electric-rival-from-jsw-spotted-testing-ahead/</loc>
+    <lastmod>2026-12-11T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_thar_roxx_rival_icaur_v23_spied_again_83980cf32c.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mg-comet-ev-driven-by-underage-driver-hits-women-on-scooter-car-s/</loc>
+    <lastmod>2026-12-11T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_comet_accident_underage_driving_featured_a1a6dfcd58.webp</image:loc>
+      <image:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mg-comet-ev-driven-by-underage-driver-hits-women-on-scooter-car-s/</loc>
+    <lastmod>2026-12-11T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_comet_accident_underage_driving_featured_a1a6dfcd58.webp</image:loc>
+      <image:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/1-in-3-car-dealers-refusing-to-buyexchange-used-evs-heres-why/</loc>
@@ -2975,66 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/5_mahindra_launches_2027_67e62de075.webp</image:loc>
       <image:title>5 New Mahindras For 2027: BE 07 To Scorpio Lifestyler</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-vs-kawasaki-kle500-price-and-spec-com/</loc>
-    <lastmod>2026-12-05T15:55:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Royal_Enfield_Himalayan_750_vs_Kawasaki_KLE_500_Adventure_Bikes_Compared_Featured_f060df9325.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750 vs Kawasaki KLE500: Price And Spec Comparison</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/royal-enfield-himalayan-750-vs-kawasaki-kle500-price-and-spec-com/</loc>
-    <lastmod>2026-12-05T15:55:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Royal_Enfield_Himalayan_750_vs_Kawasaki_KLE_500_Adventure_Bikes_Compared_Featured_f060df9325.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750 vs Kawasaki KLE500: Price And Spec Comparison</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-adv160-arrives-at-dealer-showroom-deliveries-to-start-soon/</loc>
-    <lastmod>2026-12-05T14:05:55+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-honda-adv160-scooter-dealer-showroom-first-delivery.jpg</image:loc>
-      <image:title>Inside Look: Honda ADV160 Arrives At Dealer Showroom - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-adv160-arrives-at-dealer-showroom-deliveries-to-start-soon/</loc>
-    <lastmod>2026-12-05T14:05:55+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-honda-adv160-scooter-dealer-showroom-first-delivery.jpg</image:loc>
-      <image:title>Inside Look: Honda ADV160 Arrives At Dealer Showroom - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-honda-suvs-confirmed-for-india/</loc>
-    <lastmod>2026-12-05T13:52:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_honda_suvs_confirmed_india_featured_1d9369a78b.webp</image:loc>
-      <image:title>Inside Look: 4 Honda SUVs Confirmed For India - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/4-honda-suvs-confirmed-for-india/</loc>
-    <lastmod>2026-12-05T13:52:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_honda_suvs_confirmed_india_featured_1d9369a78b.webp</image:loc>
-      <image:title>Inside Look: 4 Honda SUVs Confirmed For India - What Every Indian Car Owner Must Know</image:title>
     </image:image>
   </url>
 </urlset>

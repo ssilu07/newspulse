@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-launches-today-what-to-expect/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:15:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volkswagen_virtus_facelift_what_to_expect_d05a542b60.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-thar-roxxs-electric-rival-from-jsw-spotted-testing-ahead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:45:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_thar_roxx_rival_icaur_v23_spied_again_83980cf32c.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mg-comet-ev-driven-by-underage-driver-hits-women-on-scooter-car-s/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:15:00+00:00</news:publication_date>
+      <news:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_comet_accident_underage_driving_featured_a1a6dfcd58.webp</image:loc>
+      <image:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/1-in-3-car-dealers-refusing-to-buyexchange-used-evs-heres-why/</loc>
     <news:news>
       <news:publication>
@@ -960,66 +1005,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/6_upcoming_toyota_suvs_featured_6d73f275d6.webp</image:loc>
       <image:title>6 Upcoming Toyota SUVs: New Fortuner To Corolla Cross</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/himalayan-450-owner-test-rides-himalayan-750-books-one-immediatel/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T02:45:05+00:00</news:publication_date>
-      <news:title>Himalayan 450 Owner Test Rides Himalayan 750: Books One Immediately</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/royal_enfield_himalayan450_owner_rides_himalayan_750_1b243e097b.webp</image:loc>
-      <image:title>Himalayan 450 Owner Test Rides Himalayan 750: Books One Immediately</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/grandfather-and-boy-build-a-cute-electric-quadricycle-at-home-for/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T02:15:00+00:00</news:publication_date>
-      <news:title>Delivery Timeline Crisis: Real Waiting Period On Top Selling SUVs &amp; Dealer Backdoor Truth</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/homemade_ev_quad_last_mile_delivery_4c86f18b14.webp</image:loc>
-      <image:title>Delivery Timeline Crisis: Real Waiting Period On Top Selling SUVs &amp; Dealer Backdoor Truth</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/stupid-hyundai-i20-driver-tries-to-squeeze-through-gap-in-median-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:45:00+00:00</news:publication_date>
-      <news:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_i20_driver_median_gap_crash_a95b814e83.webp</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ather-other-indian-electric-two-wheeler-makers-can-beat-japanese-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:15:00+00:00</news:publication_date>
-      <news:title>Ather &amp; Other Indian Electric Two-Wheeler Makers Can Beat Japanese Automakers Globally!</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ather_can_beat_japanese_2_wheeler_makers_9c1c475782.webp</image:loc>
-      <image:title>Ather &amp; Other Indian Electric Two-Wheeler Makers Can Beat Japanese Automakers Globally!</image:title>
     </image:image>
   </url>
 </urlset>
