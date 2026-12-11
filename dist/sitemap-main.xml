@@ -3,39 +3,219 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-11T11:48:29Z</lastmod>
+    <lastmod>2026-12-11T18:26:57Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-11T11:48:29Z</lastmod>
+    <lastmod>2026-12-11T18:26:57Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-11T11:48:29Z</lastmod>
+    <lastmod>2026-12-11T18:26:57Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-11T11:48:29Z</lastmod>
+    <lastmod>2026-12-11T18:26:57Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-11T11:48:29Z</lastmod>
+    <lastmod>2026-12-11T18:26:57Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-11T11:48:29Z</lastmod>
+    <lastmod>2026-12-11T18:26:57Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mizoram-police-adds-25-ather-450-apex-electric-scooters-to-fleet/</loc>
+    <lastmod>2026-12-11T16:38:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mizoram_police_ather_450_apex_scooters_09fb3741da.webp</image:loc>
+      <image:title>Mizoram Police Adds 25 Ather 450 Apex Electric Scooters To Fleet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mizoram-police-adds-25-ather-450-apex-electric-scooters-to-fleet/</loc>
+    <lastmod>2026-12-11T16:38:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mizoram_police_ather_450_apex_scooters_09fb3741da.webp</image:loc>
+      <image:title>Mizoram Police Adds 25 Ather 450 Apex Electric Scooters To Fleet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/india-can-develop-electric-cars-as-fast-as-china-french-autoparts/</loc>
+    <lastmod>2026-12-11T15:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/valeo_executive_about_india_car_development_speed_china_85d11a47a6.webp</image:loc>
+      <image:title>India Can Develop Electric Cars As Fast As China: French Autoparts Giant</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/india-can-develop-electric-cars-as-fast-as-china-french-autoparts/</loc>
+    <lastmod>2026-12-11T15:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/valeo_executive_about_india_car_development_speed_china_85d11a47a6.webp</image:loc>
+      <image:title>India Can Develop Electric Cars As Fast As China: French Autoparts Giant</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/10-contestants-are-still-standing-touching-a-car-after-6-days-for/</loc>
+    <lastmod>2026-12-11T14:42:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/10_people_touching_and_standing_citroen_basalt_x_for_6_days_0928203c4f.webp</image:loc>
+      <image:title>10 Contestants Are Still Standing Touching A Car After 6 Days For Free Citroen Basalt X In Bihar Mall</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/10-contestants-are-still-standing-touching-a-car-after-6-days-for/</loc>
+    <lastmod>2026-12-11T14:42:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/10_people_touching_and_standing_citroen_basalt_x_for_6_days_0928203c4f.webp</image:loc>
+      <image:title>10 Contestants Are Still Standing Touching A Car After 6 Days For Free Citroen Basalt X In Bihar Mall</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-ronin-apache-rtx-launched-with-new-colours-features/</loc>
+    <lastmod>2026-12-11T14:28:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/TVS_Apache_RTX_Dolomite_Beige_1400x800.jpg</image:loc>
+      <image:title>TVS Ronin &amp; Apache RTX Launched With New Colours &amp; Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tvs-ronin-apache-rtx-launched-with-new-colours-features/</loc>
+    <lastmod>2026-12-11T14:28:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/TVS_Apache_RTX_Dolomite_Beige_1400x800.jpg</image:loc>
+      <image:title>TVS Ronin &amp; Apache RTX Launched With New Colours &amp; Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tromox-mc10-electric-dirt-bike-launched-at-rs-25-lakh/</loc>
+    <lastmod>2026-12-11T14:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/TROMOX_MC_10_electric_dirt_bike_423f35e49b.webp</image:loc>
+      <image:title>Tromox MC10 Electric Dirt Bike Launched At Rs 2.5 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tromox-mc10-electric-dirt-bike-launched-at-rs-25-lakh/</loc>
+    <lastmod>2026-12-11T14:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/TROMOX_MC_10_electric_dirt_bike_423f35e49b.webp</image:loc>
+      <image:title>Tromox MC10 Electric Dirt Bike Launched At Rs 2.5 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-enters-moto2-racing-for-2027-buys-50-stake-in-reds-racing-tea/</loc>
+    <lastmod>2026-12-11T13:53:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tvs_enters_moto_2_racing_4d5f7a8400.webp</image:loc>
+      <image:title>TVS Enters Moto2 Racing For 2027: Buys 50% Stake In REDS Racing Team</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tvs-enters-moto2-racing-for-2027-buys-50-stake-in-reds-racing-tea/</loc>
+    <lastmod>2026-12-11T13:53:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tvs_enters_moto_2_racing_4d5f7a8400.webp</image:loc>
+      <image:title>TVS Enters Moto2 Racing For 2027: Buys 50% Stake In REDS Racing Team</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tromox-mc10-electric-dirt-bike-launch-price-rs-25-lakh-90-kmph-to/</loc>
+    <lastmod>2026-12-11T13:34:02+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Tromox-MC10-Electric-Dirt-Bike-2.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tromox-mc10-electric-dirt-bike-launch-price-rs-25-lakh-90-kmph-to/</loc>
+    <lastmod>2026-12-11T13:34:02+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/Tromox-MC10-Electric-Dirt-Bike-2.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/two-wheeler-rides-are-the-biggest-cause-of-smartphone-damage-in-i/</loc>
+    <lastmod>2026-12-11T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2_wheelers_cause_phone_damage_6031b67e3a.webp</image:loc>
+      <image:title>Two Wheeler Rides Are The Biggest Cause Of Smartphone Damage In India: Report</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/two-wheeler-rides-are-the-biggest-cause-of-smartphone-damage-in-i/</loc>
+    <lastmod>2026-12-11T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2_wheelers_cause_phone_damage_6031b67e3a.webp</image:loc>
+      <image:title>Two Wheeler Rides Are The Biggest Cause Of Smartphone Damage In India: Report</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2027-bajaj-pulsar-ns125-with-tft-display-reaches-dealership-ahead/</loc>
+    <lastmod>2026-12-11T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/bajaj_pulsar_ns125_tft_screen_video_d3a2aa5fa6.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/2027-bajaj-pulsar-ns125-with-tft-display-reaches-dealership-ahead/</loc>
+    <lastmod>2026-12-11T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/bajaj_pulsar_ns125_tft_screen_video_d3a2aa5fa6.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/10-reasons-the-hyundai-bayon-stands-out-among-mid-size-suvs/</loc>
@@ -2855,186 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-pluto-electric-scooter-3w-spied-testing-13.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-combat-variant-wise-features-specs-colours-range-more/</loc>
-    <lastmod>2026-12-07T05:30:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/JSW_Combat_Front_Three_Quarter_1400x800.jpg</image:loc>
-      <image:title>JSW Combat Variant Wise Features, Specs, Colours, Range &amp; More</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-combat-variant-wise-features-specs-colours-range-more/</loc>
-    <lastmod>2026-12-07T05:30:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/JSW_Combat_Front_Three_Quarter_1400x800.jpg</image:loc>
-      <image:title>JSW Combat Variant Wise Features, Specs, Colours, Range &amp; More</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-dec-2026-discounts-up-to-rs-17-lakh-seltos-carnival-sorento-s/</loc>
-    <lastmod>2026-12-07T05:30:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/Kia-Syros-EV-bookings.jpeg</image:loc>
-      <image:title>Kia Dec 2026 Discounts Up To Rs 1.7 Lakh - Seltos, Carnival, Sorento, Sonet, Clavis</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-dec-2026-discounts-up-to-rs-17-lakh-seltos-carnival-sorento-s/</loc>
-    <lastmod>2026-12-07T05:30:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/Kia-Syros-EV-bookings.jpeg</image:loc>
-      <image:title>Kia Dec 2026 Discounts Up To Rs 1.7 Lakh - Seltos, Carnival, Sorento, Sonet, Clavis</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-overtakes-fortuner-to-become-politicians-favourite-/</loc>
-    <lastmod>2026-12-07T05:07:03+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_innova_crysta_india_s_favourite_politician_car_featured_a530508cd8.webp</image:loc>
-      <image:title>Toyota Innova Overtakes Fortuner To Become Politician&#x27;s Favourite: 1 Out Of 4 Indian MPs Own One!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-overtakes-fortuner-to-become-politicians-favourite-/</loc>
-    <lastmod>2026-12-07T05:07:03+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_innova_crysta_india_s_favourite_politician_car_featured_a530508cd8.webp</image:loc>
-      <image:title>Toyota Innova Overtakes Fortuner To Become Politician&#x27;s Favourite: 1 Out Of 4 Indian MPs Own One!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-avancier-india-launch-expected-in-2027-could-rival-fortuner/</loc>
-    <lastmod>2026-12-07T04:11:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Honda-Avancier.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-avancier-india-launch-expected-in-2027-could-rival-fortuner/</loc>
-    <lastmod>2026-12-07T04:11:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Honda-Avancier.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-10-ev-brands-nov-2026-tata-mahindra-mg-maruti-suzuki-vinfast-/</loc>
-    <lastmod>2026-12-07T04:00:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/New-Tata-Punch-EV-1.jpg</image:loc>
-      <image:title>Top 10 EV Brands Nov 2026 - Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/top-10-ev-brands-nov-2026-tata-mahindra-mg-maruti-suzuki-vinfast-/</loc>
-    <lastmod>2026-12-07T04:00:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/New-Tata-Punch-EV-1.jpg</image:loc>
-      <image:title>Top 10 EV Brands Nov 2026 - Tata, Mahindra, MG, Maruti Suzuki, VinFast, Hyundai</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/electric-suvs-fastest-growing-car-segment-in-india-proof/</loc>
-    <lastmod>2026-12-07T02:45:23+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/electric_suvs_india_s_fastest_growing_car_segment_featured_f44b0a9bba.webp</image:loc>
-      <image:title>Electric SUVs Fastest Growing Car Segment In India: Proof</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/electric-suvs-fastest-growing-car-segment-in-india-proof/</loc>
-    <lastmod>2026-12-07T02:45:23+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/electric_suvs_india_s_fastest_growing_car_segment_featured_f44b0a9bba.webp</image:loc>
-      <image:title>Electric SUVs Fastest Growing Car Segment In India: Proof</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-nears-10-lakh-unit-sales-in-fy27-in-india/</loc>
-    <lastmod>2026-12-07T02:30:21+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/Royal-Enfield-Classic-350-Signature-White-Edition-2.jpg</image:loc>
-      <image:title>Royal Enfield Nears 10 Lakh Unit Sales In FY27 In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/royal-enfield-nears-10-lakh-unit-sales-in-fy27-in-india/</loc>
-    <lastmod>2026-12-07T02:30:21+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/Royal-Enfield-Classic-350-Signature-White-Edition-2.jpg</image:loc>
-      <image:title>Royal Enfield Nears 10 Lakh Unit Sales In FY27 In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/carmakers-are-offering-up-to-70-assured-buyback-value-is-there-a-/</loc>
-    <lastmod>2026-12-07T02:16:42+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/70_percent_buyback_on_cars_what_is_the_catch_featured_d1212b44bf.webp</image:loc>
-      <image:title>Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/carmakers-are-offering-up-to-70-assured-buyback-value-is-there-a-/</loc>
-    <lastmod>2026-12-07T02:16:42+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/70_percent_buyback_on_cars_what_is_the_catch_featured_d1212b44bf.webp</image:loc>
-      <image:title>Carmakers Are Offering Up To 70% Assured Buyback Value: Is There A Catch?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-new-volkswagen-and-skoda-cars-launching-in-the-next-12-months/</loc>
-    <lastmod>2026-12-07T02:10:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_New_Volkswagen_and_Skoda_Cars_Launching_Soon_Featured_b941bfc88a.webp</image:loc>
-      <image:title>4 New Volkswagen And Skoda Cars Launching In The Next 12 Months</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/4-new-volkswagen-and-skoda-cars-launching-in-the-next-12-months/</loc>
-    <lastmod>2026-12-07T02:10:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_New_Volkswagen_and_Skoda_Cars_Launching_Soon_Featured_b941bfc88a.webp</image:loc>
-      <image:title>4 New Volkswagen And Skoda Cars Launching In The Next 12 Months</image:title>
     </image:image>
   </url>
 </urlset>
