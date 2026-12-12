@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/4-upcoming-jsw-motors-new-energy-cars-confirmed-for-india-chery-q/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:02:12+00:00</news:publication_date>
+      <news:title>4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/4_upcoming_jsw_cars_india_516f5d1b62.webp</image:loc>
+      <image:title>4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/vw-virtus-facelift-gets-only-camera-based-adas-we-explain/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T08:23:57+00:00</news:publication_date>
+      <news:title>New AI Speed Cameras Activated: Rs 2,000+ Challan For These 3 Hidden Violations</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Volkswagen_Virtus_Facelift_ADAS_Radar_Plus_Camera_System_Featured_aed4f0554f.webp</image:loc>
+      <image:title>New AI Speed Cameras Activated: Rs 2,000+ Challan For These 3 Hidden Violations</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-motors-to-launch-chery-q-based-electric-hatchback-in-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:47:18+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_motors_chery_q_launch_2027_1c87784596.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/2027-bajaj-pulsar-ns160-ug-tft-variant-at-showroom-launch-soon/</loc>
     <news:news>
       <news:publication>
@@ -960,111 +1005,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-toyota-innova-hycross-flex-hybrid-base-gx-walkaround-5.jpg</image:loc>
       <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundais-3-dramatic-facelifts-capture-worldwide-attention-will-th/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:19:00+00:00</news:publication_date>
-      <news:title>Hyundai&#x27;s 3 Dramatic Facelifts Capture Worldwide Attention: Will This Look Come To India?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_look_hyundai_elantra_tucson_santa_fe_d666451d54.webp</image:loc>
-      <image:title>Hyundai&#x27;s 3 Dramatic Facelifts Capture Worldwide Attention: Will This Look Come To India?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/court-orders-tata-to-replace-punch-evs-battery-for-free-after-suv/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:14:21+00:00</news:publication_date>
-      <news:title>Court Orders Tata To Replace Punch EV&#x27;s Battery For free After SUV Doesn&#x27;t Deliver 315 Kms Claimed Range: Why The Judgment Is Wrong</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/court_tata_motors_punch_ev_battery_replacement_79cdc53824.webp</image:loc>
-      <image:title>Court Orders Tata To Replace Punch EV&#x27;s Battery For free After SUV Doesn&#x27;t Deliver 315 Kms Claimed Range: Why The Judgment Is Wrong</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-motors-wants-to-sell-1-lakh-cars-a-month-heres-how-theyll-do/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:05:00+00:00</news:publication_date>
-      <news:title>Tata Motors Wants To Sell 1 Lakh Cars A Month: Here&#x27;s How They&#x27;ll Do It</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_motors_plan_to_sell_1_lakh_cars_a_month_a5201f4d21.webp</image:loc>
-      <image:title>Tata Motors Wants To Sell 1 Lakh Cars A Month: Here&#x27;s How They&#x27;ll Do It</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-vision-s-spied-without-spare-wheel-on-tail-gate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:27:15+00:00</news:publication_date>
-      <news:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-vision-s-spied-without-rear-spare-wheel.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/china-to-electric-car-makers-ev-batteries-should-not-catch-fire-a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:05:00+00:00</news:publication_date>
-      <news:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/china_ev_battery_fire_1_hour_hap_ffb94b810b.webp</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/125cc-motorcycle-sales-oct-2026-shine-sp-pulsar-raider-glamour-xt/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:02:55+00:00</news:publication_date>
-      <news:title>125cc Motorcycle Sales Oct 2026 - Shine, SP, Pulsar, Raider, Glamour, Xtreme, Splendor, Hornet, Freedom</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/02/2026-honda-shine-x-edition-launch-price-1.jpeg</image:loc>
-      <image:title>125cc Motorcycle Sales Oct 2026 - Shine, SP, Pulsar, Raider, Glamour, Xtreme, Splendor, Hornet, Freedom</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-nears-5-lakh-suv-sales-in-fy27-in-india/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:17+00:00</news:publication_date>
-      <news:title>Mahindra Nears 5 Lakh SUV Sales In FY27 In India</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/MAHINDRA-THAR-OG-2.jpg</image:loc>
-      <image:title>Mahindra Nears 5 Lakh SUV Sales In FY27 In India</image:title>
     </image:image>
   </url>
 </urlset>
