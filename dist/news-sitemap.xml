@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/motovolt-urbn-x-e-bike-new-tvc-released/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:39:34+00:00</news:publication_date>
+      <news:title>Motovolt URBN X E-Bike: New TVC Released</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbnx_electric_bike_tvc_featured_e85f4962d2.webp</image:loc>
+      <image:title>Motovolt URBN X E-Bike: New TVC Released</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/men-in-land-rover-defender-attack-maruti-brezza-driver-for-not-gi/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:40:35+00:00</news:publication_date>
+      <news:title>Men In Land Rover Defender Attack Maruti Brezza Driver For Not Giving Space To Overtake, Arrested! [Video]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/noida_road_rage_land_rover_defender_maruti_brezza_featured_aed7fed350.webp</image:loc>
+      <image:title>Men In Land Rover Defender Attack Maruti Brezza Driver For Not Giving Space To Overtake, Arrested! [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/renault-nissan-sales-breakup-nov-2026-duster-double-tekton-new-lo/</loc>
     <news:news>
       <news:publication>
@@ -855,126 +885,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/mg_comet_accident_underage_driving_featured_a1a6dfcd58.webp</image:loc>
       <image:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/1-in-3-car-dealers-refusing-to-buyexchange-used-evs-heres-why/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:05:00+00:00</news:publication_date>
-      <news:title>1 In 3 Car Dealers Refusing To Buy/Exchange Used EVs: Here&#x27;s Why</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/dealers_refusing_to_buy_or_exchange_used_evs_ed959e4eb8.webp</image:loc>
-      <image:title>1 In 3 Car Dealers Refusing To Buy/Exchange Used EVs: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-facelift-deliveries-begin-indias-1st-flex-f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:19:29+00:00</news:publication_date>
-      <news:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_innova_hycross_deliveries_begin_in_india_ecafc5894a.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-first-indian-manufacturer-to-race-under-its-own-name-in-moto2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:47:54+00:00</news:publication_date>
-      <news:title>TVS First Indian Manufacturer To Race Under Its Own Name In Moto2</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-moto2-racing-first-indian.jpg</image:loc>
-      <image:title>TVS First Indian Manufacturer To Race Under Its Own Name In Moto2</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/former-vw-ceo-dont-buy-chinese-electric-cars-they-could-be-worthl/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:30:00+00:00</news:publication_date>
-      <news:title>Former VW CEO: Don&#x27;t Buy Chinese Electric Cars, They Could Be Worthless In 5 Years</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/former_volkswagen_ceo_about_chinese_evs_26e5ed68f2.webp</image:loc>
-      <image:title>Former VW CEO: Don&#x27;t Buy Chinese Electric Cars, They Could Be Worthless In 5 Years</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/scrapping-your-car-govt-will-give-you-only-rs-10000/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:34:04+00:00</news:publication_date>
-      <news:title>Scrapping Your Car? Govt Will Give You Only Rs. 10,000</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/government_incentive_for_scrapping_delhi_5bec0fbcbc.webp</image:loc>
-      <image:title>Scrapping Your Car? Govt Will Give You Only Rs. 10,000</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/vinfast-india-ceo-tapan-ghosh-gets-global-sales-role-to-head-mult/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:05:00+00:00</news:publication_date>
-      <news:title>VinFast India CEO Tapan Ghosh Gets Global Sales Role, To Head Multiple International Markets</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/vinfast_ceo_tapan_ghosh_gets_new_role_0505be3ca9.webp</image:loc>
-      <image:title>VinFast India CEO Tapan Ghosh Gets Global Sales Role, To Head Multiple International Markets</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mercedes-amg-c-53-electric-revealed-with-680-hp/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:48:57+00:00</news:publication_date>
-      <news:title>Mercedes-AMG C 53 Electric Revealed With 680 HP</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mercedes-AMG-C-53-Electric-Front.jpg</image:loc>
-      <image:title>Mercedes-AMG C 53 Electric Revealed With 680 HP</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-dealer-quotes-45-lakh-to-fix-kona-ev-local-garage-fixes-i/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:05:00+00:00</news:publication_date>
-      <news:title>Hyundai Dealer Quotes 4.5 Lakh To Fix Kona EV: Local Garage Fixes It For Rs. 20,000</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/dealer_quote_local_garage_repairs_hyundai_kona_ev_52869cb3db.webp</image:loc>
-      <image:title>Hyundai Dealer Quotes 4.5 Lakh To Fix Kona EV: Local Garage Fixes It For Rs. 20,000</image:title>
     </image:image>
   </url>
 </urlset>
