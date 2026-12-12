@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-11T22:55:08Z</lastmod>
+    <lastmod>2026-12-12T02:42:19Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-11T22:55:08Z</lastmod>
+    <lastmod>2026-12-12T02:42:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-11T22:55:08Z</lastmod>
+    <lastmod>2026-12-12T02:42:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-11T22:55:08Z</lastmod>
+    <lastmod>2026-12-12T02:42:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-11T22:55:08Z</lastmod>
+    <lastmod>2026-12-12T02:42:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-11T22:55:08Z</lastmod>
+    <lastmod>2026-12-12T02:42:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/insurer-rejects-claim-over-16-day-delay-court-orders-rs-5313-lakh/</loc>
+    <lastmod>2026-12-12T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/insurer_rejects_claim_suv_owner_gets_54_lakh_e7b7fd15ee.webp</image:loc>
+      <image:title>Insurer Rejects Claim Over 16-Day Delay, Court Orders Rs 53.13 Lakh Payment To SUV Owner</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/insurer-rejects-claim-over-16-day-delay-court-orders-rs-5313-lakh/</loc>
+    <lastmod>2026-12-12T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/insurer_rejects_claim_suv_owner_gets_54_lakh_e7b7fd15ee.webp</image:loc>
+      <image:title>Insurer Rejects Claim Over 16-Day Delay, Court Orders Rs 53.13 Lakh Payment To SUV Owner</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/toyota-innova-hycross-hybrid-base-g-variant-on-video-price-rs-199/</loc>
+    <lastmod>2026-12-12T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/toyota_innova_hycross_facelift_base_variant_on_video_2f57ff934d.webp</image:loc>
+      <image:title>Toyota Innova Hycross Hybrid: Base G Variant On Video (Price Rs 19.99 Lakh)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/toyota-innova-hycross-hybrid-base-g-variant-on-video-price-rs-199/</loc>
+    <lastmod>2026-12-12T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/toyota_innova_hycross_facelift_base_variant_on_video_2f57ff934d.webp</image:loc>
+      <image:title>Toyota Innova Hycross Hybrid: Base G Variant On Video (Price Rs 19.99 Lakh)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/khan-sirs-toyota-fortuner-crashes-into-truck-what-really-happened/</loc>
+    <lastmod>2026-12-12T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/khan_sir_featured_cf51d4c138.webp</image:loc>
+      <image:title>Khan Sir&#x27;s Toyota Fortuner Crashes Into Truck: What Really Happened</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/khan-sirs-toyota-fortuner-crashes-into-truck-what-really-happened/</loc>
+    <lastmod>2026-12-12T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/khan_sir_featured_cf51d4c138.webp</image:loc>
+      <image:title>Khan Sir&#x27;s Toyota Fortuner Crashes Into Truck: What Really Happened</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/mizoram-police-adds-25-ather-450-apex-electric-scooters-to-fleet/</loc>
@@ -298,6 +358,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/bmw-india-price-hike-bmw-and-mini-prices-to-rise-by-3-in-2027/</loc>
+    <lastmod>2026-12-11T09:27:31+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/BMW-M2-xDrive-Turbo-Edition.jpeg</image:loc>
+      <image:title>BMW India Price Hike: BMW And MINI Prices To Rise By 3% In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/bmw-india-price-hike-bmw-and-mini-prices-to-rise-by-3-in-2027/</loc>
+    <lastmod>2026-12-11T09:27:31+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/BMW-M2-xDrive-Turbo-Edition.jpeg</image:loc>
+      <image:title>BMW India Price Hike: BMW And MINI Prices To Rise By 3% In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/ford-says-europes-ev-rules-are-outpacing-actual-demand-shuts-germ/</loc>
     <lastmod>2026-12-11T09:05:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -335,6 +415,26 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Mahindra-BE-07-2.jpg</image:loc>
       <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kerala-hc-illegal-vehicle-modifications-can-lead-to-insurance-cla/</loc>
+    <lastmod>2026-12-11T08:22:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Modified-VW-Polo-Vento.jpg</image:loc>
+      <image:title>Kerala HC: Illegal Vehicle Modifications Can Lead To Insurance Claim Rejection</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kerala-hc-illegal-vehicle-modifications-can-lead-to-insurance-cla/</loc>
+    <lastmod>2026-12-11T08:22:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Modified-VW-Polo-Vento.jpg</image:loc>
+      <image:title>Kerala HC: Illegal Vehicle Modifications Can Lead To Insurance Claim Rejection</image:title>
     </image:image>
   </url>
   <url>
@@ -438,6 +538,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/jsw-mg-motor-india-price-hike-up-to-5-from-january-2027/</loc>
+    <lastmod>2026-12-11T06:19:14+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2026-MG-Hector-Facelift.jpg</image:loc>
+      <image:title>JSW MG Motor India Price Hike Up To 5% From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-mg-motor-india-price-hike-up-to-5-from-january-2027/</loc>
+    <lastmod>2026-12-11T06:19:14+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2026-MG-Hector-Facelift.jpg</image:loc>
+      <image:title>JSW MG Motor India Price Hike Up To 5% From January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/usa-to-ban-chinese-cars-for-17-years/</loc>
     <lastmod>2026-12-11T06:05:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -495,6 +615,26 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/New-Hyundai-SUV-9.jpg</image:loc>
       <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/evs-hybrids-outsell-diesel-cars-in-india-in-november-2026/</loc>
+    <lastmod>2026-12-11T04:50:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/MG-Windsor-EV-Indulge-Edition.jpg</image:loc>
+      <image:title>EVs &amp; Hybrids Outsell Diesel Cars In India In November 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/evs-hybrids-outsell-diesel-cars-in-india-in-november-2026/</loc>
+    <lastmod>2026-12-11T04:50:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/MG-Windsor-EV-Indulge-Edition.jpg</image:loc>
+      <image:title>EVs &amp; Hybrids Outsell Diesel Cars In India In November 2026</image:title>
     </image:image>
   </url>
   <url>
@@ -818,6 +958,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/mercedes-amg-c-53-electric-revealed-with-680-hp/</loc>
+    <lastmod>2026-12-10T12:48:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mercedes-AMG-C-53-Electric-Front.jpg</image:loc>
+      <image:title>Mercedes-AMG C 53 Electric Revealed With 680 HP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mercedes-amg-c-53-electric-revealed-with-680-hp/</loc>
+    <lastmod>2026-12-10T12:48:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mercedes-AMG-C-53-Electric-Front.jpg</image:loc>
+      <image:title>Mercedes-AMG C 53 Electric Revealed With 680 HP</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/hyundai-dealer-quotes-45-lakh-to-fix-kona-ev-local-garage-fixes-i/</loc>
     <lastmod>2026-12-10T12:05:00+00:00</lastmod>
     <changefreq>daily</changefreq>
@@ -1095,6 +1255,26 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/mahindra-trucks-sales-new-2.jpg</image:loc>
       <image:title>CV Retail Sales Nov 2026 - Tata, Mahindra, Ashok Leyland, VECV, Maruti, Daimler, Force</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sorento-secures-5-star-bncap-safety-rating/</loc>
+    <lastmod>2026-12-10T06:24:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Kia-Sorento-Crash-Test.jpg</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-sorento-secures-5-star-bncap-safety-rating/</loc>
+    <lastmod>2026-12-10T06:24:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Kia-Sorento-Crash-Test.jpg</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
     </image:image>
   </url>
   <url>
@@ -2855,186 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/tata-sierra-ev-review-images.jpg</image:loc>
       <image:title>Tata EV Discounts Dec 2026 Up To Rs 3.35 Lakh - Harrier, Punch, Nexon, Sierra, Curvv</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-xev-9e-stiluxe-launch-tomorrow-style-meets-luxury-new-in/</loc>
-    <lastmod>2026-12-07T10:10:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-edition-teased-before-launch-3.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-xev-9e-stiluxe-launch-tomorrow-style-meets-luxury-new-in/</loc>
-    <lastmod>2026-12-07T10:10:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-edition-teased-before-launch-3.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-jupiter-125-gets-abs-new-colour-more-features-at-rs-96900/</loc>
-    <lastmod>2026-12-07T09:07:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/TVS_Jupiter_125_Spectral_Jade_Front.jpg</image:loc>
-      <image:title>TVS Jupiter 125 Gets ABS, New Colour &amp; More Features At Rs. 96,900</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tvs-jupiter-125-gets-abs-new-colour-more-features-at-rs-96900/</loc>
-    <lastmod>2026-12-07T09:07:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/TVS_Jupiter_125_Spectral_Jade_Front.jpg</image:loc>
-      <image:title>TVS Jupiter 125 Gets ABS, New Colour &amp; More Features At Rs. 96,900</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-alpha-ev-owners-get-access-to-7000-jio-bp-charging-points-i/</loc>
-    <lastmod>2026-12-07T09:05:39+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Honda_Alpha_08_1400x800.jpg</image:loc>
-      <image:title>Honda Alpha EV Owners Get Access To 7,000+ Jio-bp Charging Points In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-alpha-ev-owners-get-access-to-7000-jio-bp-charging-points-i/</loc>
-    <lastmod>2026-12-07T09:05:39+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Honda_Alpha_08_1400x800.jpg</image:loc>
-      <image:title>Honda Alpha EV Owners Get Access To 7,000+ Jio-bp Charging Points In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/battery-swapping-is-better-than-ultra-fast-dc-charging-heres-why/</loc>
-    <lastmod>2026-12-07T08:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/battery_swapping_better_than_dc_charging_station_aa60277267.webp</image:loc>
-      <image:title>Battery Swapping Is Better Than Ultra Fast DC Charging: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/battery-swapping-is-better-than-ultra-fast-dc-charging-heres-why/</loc>
-    <lastmod>2026-12-07T08:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/battery_swapping_better_than_dc_charging_station_aa60277267.webp</image:loc>
-      <image:title>Battery Swapping Is Better Than Ultra Fast DC Charging: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-launching-this-week-5-big-changes-comi/</loc>
-    <lastmod>2026-12-07T07:58:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/volkswagen_virtus_facelift_5_big_changes_7b1ae30909.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/volkswagen-virtus-facelift-launching-this-week-5-big-changes-comi/</loc>
-    <lastmod>2026-12-07T07:58:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/volkswagen_virtus_facelift_5_big_changes_7b1ae30909.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/1-in-3-nexon-and-punch-buyers-choose-cng-vivek-srivatsa-cco-of-tp/</loc>
-    <lastmod>2026-12-07T07:55:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/1_in_3_Nexon_and_Punch_SU_Vs_are_CNG_Vivek_Srivatsa_TPEM_CCO_To_Jayaprashanth_Mohanram_Editor_Car_Toq_Featured_99ac614174.webp</image:loc>
-      <image:title>1 In 3 Nexon And Punch Buyers Choose CNG: Vivek Srivatsa, CCO Of TPEM Explains How Tata Is Winning The CNG Game</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/1-in-3-nexon-and-punch-buyers-choose-cng-vivek-srivatsa-cco-of-tp/</loc>
-    <lastmod>2026-12-07T07:55:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/1_in_3_Nexon_and_Punch_SU_Vs_are_CNG_Vivek_Srivatsa_TPEM_CCO_To_Jayaprashanth_Mohanram_Editor_Car_Toq_Featured_99ac614174.webp</image:loc>
-      <image:title>1 In 3 Nexon And Punch Buyers Choose CNG: Vivek Srivatsa, CCO Of TPEM Explains How Tata Is Winning The CNG Game</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2027-kia-ev5-facelift-spied-inspired-by-seltos-china-spec-interio/</loc>
-    <lastmod>2026-12-07T07:10:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-kia-ev5-facelift-spied-before-launch-china-cover.jpg</image:loc>
-      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2027-kia-ev5-facelift-spied-inspired-by-seltos-china-spec-interio/</loc>
-    <lastmod>2026-12-07T07:10:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-kia-ev5-facelift-spied-before-launch-china-cover.jpg</image:loc>
-      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/brother-gifts-3-sisters-hyundai-venue-compact-suvs-video/</loc>
-    <lastmod>2026-12-07T07:08:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/brother_gifts_sisters_3_new_hyundai_venue_suvs_featured_467c3e8d12.webp</image:loc>
-      <image:title>Brother Gifts 3 Sisters Hyundai Venue Compact SUVs [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/brother-gifts-3-sisters-hyundai-venue-compact-suvs-video/</loc>
-    <lastmod>2026-12-07T07:08:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/brother_gifts_sisters_3_new_hyundai_venue_suvs_featured_467c3e8d12.webp</image:loc>
-      <image:title>Brother Gifts 3 Sisters Hyundai Venue Compact SUVs [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-pluto-electric-3w-scooter-testing-starts-in-india/</loc>
-    <lastmod>2026-12-07T06:30:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-pluto-electric-scooter-3w-spied-testing-13.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-pluto-electric-3w-scooter-testing-starts-in-india/</loc>
-    <lastmod>2026-12-07T06:30:11+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-pluto-electric-scooter-3w-spied-testing-13.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
