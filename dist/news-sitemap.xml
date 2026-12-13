@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/hyundai-bayon-discounts-hit-nearly-rs-2-lakh-dealer-offers-to-pay/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T18:06:06+00:00</news:publication_date>
+      <news:title>Hyundai Bayon Discounts Hit Nearly Rs 2 Lakh: Dealer Offers To Pay Entire Road Tax</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/bayon_discounts_rs_2_lakh_surjeet_hyundai_bhopal_free_rto_road_tax_featured_ae59793512.webp</image:loc>
+      <image:title>Hyundai Bayon Discounts Hit Nearly Rs 2 Lakh: Dealer Offers To Pay Entire Road Tax</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-motors-unveils-apache-rtx-based-tr-300r-300cc-dirt-bike-at-mo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:36:32+00:00</news:publication_date>
+      <news:title>TVS Motors Unveils Apache RTX-Based TR 300R 300cc Dirt Bike At MotoSoul</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Apache_RTX_300_Based_TVS_TR_300_R_Dirt_Bike_Unveiled_Motosoul_6_0_Featured_a62f2b0009.webp</image:loc>
+      <image:title>TVS Motors Unveils Apache RTX-Based TR 300R 300cc Dirt Bike At MotoSoul</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/7-new-mpvs-launching-in-2027-maruti-ymc-to-hyundai-neira/</loc>
     <news:news>
       <news:publication>
@@ -33,6 +63,21 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newsseconds.com/news/volkswagen-eyes-twofold-growth-with-new-small-suv-for-india/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:30:43+00:00</news:publication_date>
+      <news:title>Volkswagen Eyes Twofold Growth With New Small SUV For India</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Volkswagen-Tengo.jpg</image:loc>
+      <image:title>Volkswagen Eyes Twofold Growth With New Small SUV For India</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/rs-144-cr-bmw-x7-luxury-suv-keeps-breaking-down-court-orders-deal/</loc>
     <news:news>
       <news:publication>
@@ -45,6 +90,21 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/court_bmw_dealer_infinity_cars_x7_owner_rs_10_lakh_compensation_poor_service_featured_0ae8fcb52c.webp</image:loc>
       <image:title>Rs 1.44 Cr BMW X7 Luxury SUV Keeps Breaking Down: Court Orders Dealer To Pay Owner Rs 10 Lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/10-upcoming-compact-suvs-in-india-in-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:24+00:00</news:publication_date>
+      <news:title>10 Upcoming Compact SUVs In India In 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/Renault-Bridger-Concept-4.jpg</image:loc>
+      <image:title>10 Upcoming Compact SUVs In India In 2027</image:title>
     </image:image>
   </url>
   <url>
@@ -645,21 +705,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/khan_sir_featured_cf51d4c138.webp</image:loc>
       <image:title>Khan Sir&#x27;s Toyota Fortuner Crashes Into Truck: What Really Happened</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mizoram-police-adds-25-ather-450-apex-electric-scooters-to-fleet/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:38:01+00:00</news:publication_date>
-      <news:title>Mizoram Police Adds 25 Ather 450 Apex Electric Scooters To Fleet</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mizoram_police_ather_450_apex_scooters_09fb3741da.webp</image:loc>
-      <image:title>Mizoram Police Adds 25 Ather 450 Apex Electric Scooters To Fleet</image:title>
     </image:image>
   </url>
 </urlset>
