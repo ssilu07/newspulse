@@ -3,6 +3,96 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/volvo-ceos-leaked-email-calls-car-makers-situation-critical-share/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:05:00+00:00</news:publication_date>
+      <news:title>Volvo CEO&#x27;s Leaked Email Calls Car Maker&#x27;s Situation &#x27;Critical&#x27;; Shares Plunge 14 %</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volvo_ceo_hakan_samuelsson_situation_is_critical_leaked_email_featured_6def515b29.webp</image:loc>
+      <image:title>Volvo CEO&#x27;s Leaked Email Calls Car Maker&#x27;s Situation &#x27;Critical&#x27;; Shares Plunge 14 %</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-volkswagen-virtus-top-5-changes-you-should-know/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:00:32+00:00</news:publication_date>
+      <news:title>New Volkswagen Virtus: Top 5 Changes You Should Know</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/New-VW-Virtus-7.jpg</image:loc>
+      <image:title>New Volkswagen Virtus: Top 5 Changes You Should Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/west-bengal-to-replace-wb-number-plates-with-pb-g-will-existing-v/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:37:16+00:00</news:publication_date>
+      <news:title>West Bengal To Replace WB Number Plates With PB-G: Will Existing Vehicle Owners Have To Change Their Plates?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Vintage_kolkata_Taxi_with_PB_G_Number_Plate_featured_156b14b524.webp</image:loc>
+      <image:title>West Bengal To Replace WB Number Plates With PB-G: Will Existing Vehicle Owners Have To Change Their Plates?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/electric-effect-kia-syros-sales-show-nearly-400-improvement-thank/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:18:29+00:00</news:publication_date>
+      <news:title>Electric Effect: Kia Syros Sales Show Nearly 400% Improvement Thanks To Syros EV</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_syros_ev_sales_surge_featured_98db1707b1.webp</image:loc>
+      <image:title>Electric Effect: Kia Syros Sales Show Nearly 400% Improvement Thanks To Syros EV</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/sajjan-jindal-explains-how-jsw-motors-was-born-my-cousin-and-me-b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:44:44+00:00</news:publication_date>
+      <news:title>Sajjan Jindal Explains How JSW Motors Was Born: My Cousin And Me Built A Car As Teenagers [Video]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jsw_chairman_sajjan_jindal_car_building_kid_featured_b1b9c5814f.webp</image:loc>
+      <image:title>Sajjan Jindal Explains How JSW Motors Was Born: My Cousin And Me Built A Car As Teenagers [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sales-analysis-nov-2026-seltos-sonet-syros-sorento-carens/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:30:58+00:00</news:publication_date>
+      <news:title>Kia Sales Analysis Nov 2026 - Seltos, Sonet, Syros, Sorento, Carens</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/New-Kia-Seltos-10.jpg</image:loc>
+      <image:title>Kia Sales Analysis Nov 2026 - Seltos, Sonet, Syros, Sorento, Carens</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/big-alloy-wheels-make-suvs-look-better-but-they-come-with-big-hid/</loc>
     <news:news>
       <news:publication>
@@ -750,51 +840,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/virtus_facelift_unveiled_6ae577fb5c.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-volkswagen-virtus-facelift-revealed-bookings-open-at-rs-11k-g/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:27:16+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-vw-virtus-india-launch-price-specs-features-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-mg-motor-india-price-hike-up-to-5-from-january-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:19:14+00:00</news:publication_date>
-      <news:title>JSW MG Motor India Price Hike Up To 5% From January 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2026-MG-Hector-Facelift.jpg</image:loc>
-      <image:title>JSW MG Motor India Price Hike Up To 5% From January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/usa-to-ban-chinese-cars-for-17-years/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T06:05:00+00:00</news:publication_date>
-      <news:title>USA To Ban Chinese Cars For 17 Years</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/usa_to_ban_chinese_cars_0532a42f37.webp</image:loc>
-      <image:title>USA To Ban Chinese Cars For 17 Years</image:title>
     </image:image>
   </url>
 </urlset>
