@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/10-new-maruti-and-toyota-suvs-for-india-next-generation-toyota-fo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:15:00+00:00</news:publication_date>
+      <news:title>10 New Maruti And Toyota SUVs For India: Next-Generation Toyota Fortuner To New Maruti Fronx</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/10_upcoming_maruti_toyota_suvs_9167f7052f.webp</image:loc>
+      <image:title>10 New Maruti And Toyota SUVs For India: Next-Generation Toyota Fortuner To New Maruti Fronx</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/motovolt-urbn-x-e-bike-new-tvc-released/</loc>
     <news:news>
       <news:publication>
@@ -870,21 +885,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/jsw_thar_roxx_rival_icaur_v23_spied_again_83980cf32c.webp</image:loc>
       <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mg-comet-ev-driven-by-underage-driver-hits-women-on-scooter-car-s/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T01:15:00+00:00</news:publication_date>
-      <news:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mg_comet_accident_underage_driving_featured_a1a6dfcd58.webp</image:loc>
-      <image:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</image:title>
     </image:image>
   </url>
 </urlset>

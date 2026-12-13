@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-12T21:36:46Z</lastmod>
+    <lastmod>2026-12-13T01:25:22Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-12T21:36:46Z</lastmod>
+    <lastmod>2026-12-13T01:25:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-12T21:36:46Z</lastmod>
+    <lastmod>2026-12-13T01:25:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-12T21:36:46Z</lastmod>
+    <lastmod>2026-12-13T01:25:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-12T21:36:46Z</lastmod>
+    <lastmod>2026-12-13T01:25:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-12T21:36:46Z</lastmod>
+    <lastmod>2026-12-13T01:25:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/10-new-maruti-and-toyota-suvs-for-india-next-generation-toyota-fo/</loc>
+    <lastmod>2026-12-13T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/10_upcoming_maruti_toyota_suvs_9167f7052f.webp</image:loc>
+      <image:title>10 New Maruti And Toyota SUVs For India: Next-Generation Toyota Fortuner To New Maruti Fronx</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/10-new-maruti-and-toyota-suvs-for-india-next-generation-toyota-fo/</loc>
+    <lastmod>2026-12-13T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/10_upcoming_maruti_toyota_suvs_9167f7052f.webp</image:loc>
+      <image:title>10 New Maruti And Toyota SUVs For India: Next-Generation Toyota Fortuner To New Maruti Fronx</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/motovolt-urbn-x-e-bike-new-tvc-released/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Mahindra_Thar_OG_Base_Trim_Da_Vinci_Suspension_Featured_97ab580af4.webp</image:loc>
       <image:title>India&#x27;s Cheapest Car That Offers DaVinci Suspension Costs Just 10 Lakh: What Mahindra Thar OG Base Trim Offers [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2027-triumph-bonneville-t100-india-launch-price-rs-969-l-cheaper-/</loc>
-    <lastmod>2026-12-08T03:52:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-triumph-bonneville-t100-india-launch.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2027-triumph-bonneville-t100-india-launch-price-rs-969-l-cheaper-/</loc>
-    <lastmod>2026-12-08T03:52:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-triumph-bonneville-t100-india-launch.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
