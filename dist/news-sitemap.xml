@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/bmw-to-launch-alpina-luxury-brand-in-january-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:42:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/bmw_alpina_india_launch_confirmed_66dd472f9c.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/stellantis-stopping-production-at-multiple-factories-reason-poor-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:25:00+00:00</news:publication_date>
+      <news:title>Stellantis Stopping Production At Multiple Factories: Reason? Poor Sales</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/stellantis_stops_production_at_9_factories_7fb76f5e7c.webp</image:loc>
+      <image:title>Stellantis Stopping Production At Multiple Factories: Reason? Poor Sales</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/this-indian-state-wants-to-make-used-cars-costlier-through-green-/</loc>
     <news:news>
       <news:publication>
@@ -990,36 +1020,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Five_7_Seat_E_Vs_Launching_Soon_Featured_4bc82e61b0.webp</image:loc>
       <image:title>5 New 7 Seat Electric Cars Launching In 2027: Tata Safari EV To Maruti YMC</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-bayon-discounts-hit-nearly-rs-2-lakh-dealer-offers-to-pay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:06:06+00:00</news:publication_date>
-      <news:title>Hyundai Bayon Discounts Hit Nearly Rs 2 Lakh: Dealer Offers To Pay Entire Road Tax</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/bayon_discounts_rs_2_lakh_surjeet_hyundai_bhopal_free_rto_road_tax_featured_ae59793512.webp</image:loc>
-      <image:title>Hyundai Bayon Discounts Hit Nearly Rs 2 Lakh: Dealer Offers To Pay Entire Road Tax</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-motors-unveils-apache-rtx-based-tr-300r-300cc-dirt-bike-at-mo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:36:32+00:00</news:publication_date>
-      <news:title>TVS Motors Unveils Apache RTX-Based TR 300R 300cc Dirt Bike At MotoSoul</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Apache_RTX_300_Based_TVS_TR_300_R_Dirt_Bike_Unveiled_Motosoul_6_0_Featured_a62f2b0009.webp</image:loc>
-      <image:title>TVS Motors Unveils Apache RTX-Based TR 300R 300cc Dirt Bike At MotoSoul</image:title>
     </image:image>
   </url>
 </urlset>
