@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-15T14:13:28Z</lastmod>
+    <lastmod>2026-12-15T16:16:30Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-15T14:13:28Z</lastmod>
+    <lastmod>2026-12-15T16:16:30Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-15T14:13:28Z</lastmod>
+    <lastmod>2026-12-15T16:16:30Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-15T14:13:28Z</lastmod>
+    <lastmod>2026-12-15T16:16:30Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-15T14:13:28Z</lastmod>
+    <lastmod>2026-12-15T16:16:30Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-15T14:13:28Z</lastmod>
+    <lastmod>2026-12-15T16:16:30Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/this-indian-state-wants-to-make-used-cars-costlier-through-green-/</loc>
+    <lastmod>2026-12-15T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/assam_green_tax_used_cars_4fb2330425.webp</image:loc>
+      <image:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/this-indian-state-wants-to-make-used-cars-costlier-through-green-/</loc>
+    <lastmod>2026-12-15T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/assam_green_tax_used_cars_4fb2330425.webp</image:loc>
+      <image:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-pushed-out-of-top-10-selling-cars-in-november/</loc>
+    <lastmod>2026-12-15T15:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_not_in_top_10_best_selling_cars_d212ee520e.webp</image:loc>
+      <image:title>Hyundai Pushed Out of Top 10 Selling Cars In November</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-pushed-out-of-top-10-selling-cars-in-november/</loc>
+    <lastmod>2026-12-15T15:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_not_in_top_10_best_selling_cars_d212ee520e.webp</image:loc>
+      <image:title>Hyundai Pushed Out of Top 10 Selling Cars In November</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-two-wheelers-nov-2026-splendor-activa-shine-jupiter-pulsar/</loc>
+    <lastmod>2026-12-15T15:40:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/hero-splendor-flex-fuel-discount-offer-3.jpeg</image:loc>
+      <image:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-two-wheelers-nov-2026-splendor-activa-shine-jupiter-pulsar/</loc>
+    <lastmod>2026-12-15T15:40:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/hero-splendor-flex-fuel-discount-offer-3.jpeg</image:loc>
+      <image:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/government-messed-up-e20-petrol-rollout-ethanol-makers-associatio/</loc>
@@ -2975,66 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/mg_comet_accident_underage_driving_featured_a1a6dfcd58.webp</image:loc>
       <image:title>MG Comet EV Driven By Underage Driver Hits Women on Scooter: Car Seized</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/1-in-3-car-dealers-refusing-to-buyexchange-used-evs-heres-why/</loc>
-    <lastmod>2026-12-10T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/dealers_refusing_to_buy_or_exchange_used_evs_ed959e4eb8.webp</image:loc>
-      <image:title>1 In 3 Car Dealers Refusing To Buy/Exchange Used EVs: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/1-in-3-car-dealers-refusing-to-buyexchange-used-evs-heres-why/</loc>
-    <lastmod>2026-12-10T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/dealers_refusing_to_buy_or_exchange_used_evs_ed959e4eb8.webp</image:loc>
-      <image:title>1 In 3 Car Dealers Refusing To Buy/Exchange Used EVs: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-facelift-deliveries-begin-indias-1st-flex-f/</loc>
-    <lastmod>2026-12-10T15:19:29+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_innova_hycross_deliveries_begin_in_india_ecafc5894a.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-facelift-deliveries-begin-indias-1st-flex-f/</loc>
-    <lastmod>2026-12-10T15:19:29+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_innova_hycross_deliveries_begin_in_india_ecafc5894a.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-first-indian-manufacturer-to-race-under-its-own-name-in-moto2/</loc>
-    <lastmod>2026-12-10T14:47:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-moto2-racing-first-indian.jpg</image:loc>
-      <image:title>TVS First Indian Manufacturer To Race Under Its Own Name In Moto2</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tvs-first-indian-manufacturer-to-race-under-its-own-name-in-moto2/</loc>
-    <lastmod>2026-12-10T14:47:54+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tvs-moto2-racing-first-indian.jpg</image:loc>
-      <image:title>TVS First Indian Manufacturer To Race Under Its Own Name In Moto2</image:title>
     </image:image>
   </url>
 </urlset>

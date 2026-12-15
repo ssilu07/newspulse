@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/this-indian-state-wants-to-make-used-cars-costlier-through-green-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:05:00+00:00</news:publication_date>
+      <news:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/assam_green_tax_used_cars_4fb2330425.webp</image:loc>
+      <image:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-pushed-out-of-top-10-selling-cars-in-november/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:45:00+00:00</news:publication_date>
+      <news:title>Hyundai Pushed Out of Top 10 Selling Cars In November</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_not_in_top_10_best_selling_cars_d212ee520e.webp</image:loc>
+      <image:title>Hyundai Pushed Out of Top 10 Selling Cars In November</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-two-wheelers-nov-2026-splendor-activa-shine-jupiter-pulsar/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:40:06+00:00</news:publication_date>
+      <news:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/hero-splendor-flex-fuel-discount-offer-3.jpeg</image:loc>
+      <image:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/government-messed-up-e20-petrol-rollout-ethanol-makers-associatio/</loc>
     <news:news>
       <news:publication>
