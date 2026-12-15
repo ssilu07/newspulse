@@ -3,39 +3,299 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-15T00:37:37Z</lastmod>
+    <lastmod>2026-12-15T06:55:28Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-15T00:37:37Z</lastmod>
+    <lastmod>2026-12-15T06:55:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-15T00:37:37Z</lastmod>
+    <lastmod>2026-12-15T06:55:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-15T00:37:37Z</lastmod>
+    <lastmod>2026-12-15T06:55:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-15T00:37:37Z</lastmod>
+    <lastmod>2026-12-15T06:55:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-15T00:37:37Z</lastmod>
+    <lastmod>2026-12-15T06:55:28Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mercedes-benz-s-680-guard-launched-at-rs-129-crores-time-for-amba/</loc>
+    <lastmod>2026-12-15T06:33:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mercedes_s680_guard_launched_in_india_de3e517fca.webp</image:loc>
+      <image:title>Mercedes-Benz S 680 GUARD Launched At Rs 12.9 Crores: Time For Ambani To Upgrade!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mercedes-benz-s-680-guard-launched-at-rs-129-crores-time-for-amba/</loc>
+    <lastmod>2026-12-15T06:33:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mercedes_s680_guard_launched_in_india_de3e517fca.webp</image:loc>
+      <image:title>Mercedes-Benz S 680 GUARD Launched At Rs 12.9 Crores: Time For Ambani To Upgrade!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-sales-analysis-nov-2026-scorpio-xuv-3xo-thar-bolero-xev-/</loc>
+    <lastmod>2026-12-15T05:59:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/11/Mahindra-XEV-9S-4-1.jpg</image:loc>
+      <image:title>Mahindra Sales Analysis Nov 2026 - Scorpio, XUV 3XO, Thar, Bolero, XEV 9S</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-sales-analysis-nov-2026-scorpio-xuv-3xo-thar-bolero-xev-/</loc>
+    <lastmod>2026-12-15T05:59:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/11/Mahindra-XEV-9S-4-1.jpg</image:loc>
+      <image:title>Mahindra Sales Analysis Nov 2026 - Scorpio, XUV 3XO, Thar, Bolero, XEV 9S</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-sales-breakup-nov-2026-dzire-swift-wagonr-ertiga-brezza-fr/</loc>
+    <lastmod>2026-12-15T05:39:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/maruti-victoris-hybrid-mileage-test-report-7.jpg</image:loc>
+      <image:title>Maruti Sales Breakup Nov 2026 - Dzire, Swift, WagonR, Ertiga, Brezza, Fronx, Baleno, Victoris</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-sales-breakup-nov-2026-dzire-swift-wagonr-ertiga-brezza-fr/</loc>
+    <lastmod>2026-12-15T05:39:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/maruti-victoris-hybrid-mileage-test-report-7.jpg</image:loc>
+      <image:title>Maruti Sales Breakup Nov 2026 - Dzire, Swift, WagonR, Ertiga, Brezza, Fronx, Baleno, Victoris</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-and-mahindra-suv-launches-confirmed-for-january-2027/</loc>
+    <lastmod>2026-12-15T05:02:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_mahindra_suvs_launching_january_02228d6685.webp</image:loc>
+      <image:title>Tata and Mahindra SUV Launches Confirmed For January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-and-mahindra-suv-launches-confirmed-for-january-2027/</loc>
+    <lastmod>2026-12-15T05:02:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_mahindra_suvs_launching_january_02228d6685.webp</image:loc>
+      <image:title>Tata and Mahindra SUV Launches Confirmed For January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/5-upcoming-twin-cylinder-adventure-motorcycles-to-challenge-royal/</loc>
+    <lastmod>2026-12-15T04:52:17+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_new_royal_enfield_himalayan_750_challengers_launching_soon_featured_0923b6b7c7.webp</image:loc>
+      <image:title>5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/5-upcoming-twin-cylinder-adventure-motorcycles-to-challenge-royal/</loc>
+    <lastmod>2026-12-15T04:52:17+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_new_royal_enfield_himalayan_750_challengers_launching_soon_featured_0923b6b7c7.webp</image:loc>
+      <image:title>5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-best-selling-sedans-in-nov-2026-dzire-aura-aeris-amaze-sla/</loc>
+    <lastmod>2026-12-15T04:00:40+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/Tata-Aeris.jpg</image:loc>
+      <image:title>Top 10 Best Selling Sedans In Nov 2026 - Dzire, Aura, Aeris, Amaze, Slavia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-best-selling-sedans-in-nov-2026-dzire-aura-aeris-amaze-sla/</loc>
+    <lastmod>2026-12-15T04:00:40+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/Tata-Aeris.jpg</image:loc>
+      <image:title>Top 10 Best Selling Sedans In Nov 2026 - Dzire, Aura, Aeris, Amaze, Slavia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/italjet-dragster-performance-scooters-launch-in-india/</loc>
+    <lastmod>2026-12-15T03:47:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/italjet_dragster_featured_661301fbae.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/italjet-dragster-performance-scooters-launch-in-india/</loc>
+    <lastmod>2026-12-15T03:47:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/italjet_dragster_featured_661301fbae.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-2027-price-hike-up-to-rs-30000-announced-details/</loc>
+    <lastmod>2026-12-15T03:25:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/hyundai-creta-sales-no-1.jpg</image:loc>
+      <image:title>Price Hike Alert: Hyundai 2027 Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-2027-price-hike-up-to-rs-30000-announced-details/</loc>
+    <lastmod>2026-12-15T03:25:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/hyundai-creta-sales-no-1.jpg</image:loc>
+      <image:title>Price Hike Alert: Hyundai 2027 Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/dual-abs-twin-helmets-mandatory-with-all-2w-from-april-2028-govt-/</loc>
+    <lastmod>2026-12-15T03:14:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/india-two-wheeler-sales-exports-splendor-top-1.jpg</image:loc>
+      <image:title>Dual ABS, Twin Helmets Mandatory With All 2W From April 2028</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/dual-abs-twin-helmets-mandatory-with-all-2w-from-april-2028-govt-/</loc>
+    <lastmod>2026-12-15T03:14:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/india-two-wheeler-sales-exports-splendor-top-1.jpg</image:loc>
+      <image:title>Dual ABS, Twin Helmets Mandatory With All 2W From April 2028</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/delhi-police-fine-1527-motorists-for-tinted-windows-in-just-7-day/</loc>
+    <lastmod>2026-12-15T02:43:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Anti_Sunfilm_Drive_1500_Cars_Busted_Delhi_Police_Featured_ecc8c42e67.webp</image:loc>
+      <image:title>RTO Alert: Cops Deploying Light Meters To Bust Tinted Glass &amp; Sunfilm - Huge Fines Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/delhi-police-fine-1527-motorists-for-tinted-windows-in-just-7-day/</loc>
+    <lastmod>2026-12-15T02:43:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Anti_Sunfilm_Drive_1500_Cars_Busted_Delhi_Police_Featured_ecc8c42e67.webp</image:loc>
+      <image:title>RTO Alert: Cops Deploying Light Meters To Bust Tinted Glass &amp; Sunfilm - Huge Fines Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/cng-first-ev-later-says-volkswagen-india-sub-4-meter-suv-is-the-b/</loc>
+    <lastmod>2026-12-15T02:17:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volkswagen_india_cng_first_ev_later_featured_52e9ce3dd0.webp</image:loc>
+      <image:title>CNG First, EV Later, Says Volkswagen India: Sub-4 Meter SUV Is The Big Bet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/cng-first-ev-later-says-volkswagen-india-sub-4-meter-suv-is-the-b/</loc>
+    <lastmod>2026-12-15T02:17:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/volkswagen_india_cng_first_ev_later_featured_52e9ce3dd0.webp</image:loc>
+      <image:title>CNG First, EV Later, Says Volkswagen India: Sub-4 Meter SUV Is The Big Bet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/indian-restaurants-take-over-american-highways-video/</loc>
+    <lastmod>2026-12-15T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/indian_restaurants_take_over_american_highways_ca302113be.webp</image:loc>
+      <image:title>Indian Restaurants Take Over American Highways [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/indian-restaurants-take-over-american-highways-video/</loc>
+    <lastmod>2026-12-15T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/indian_restaurants_take_over_american_highways_ca302113be.webp</image:loc>
+      <image:title>Indian Restaurants Take Over American Highways [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-base-variant-analysis-more-than-enough-for-most/</loc>
+    <lastmod>2026-12-15T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_base_variant_featured_339931810b.webp</image:loc>
+      <image:title>Honda ALPHA Base Variant Analysis: More Than Enough For Most?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-alpha-base-variant-analysis-more-than-enough-for-most/</loc>
+    <lastmod>2026-12-15T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_alpha_base_variant_featured_339931810b.webp</image:loc>
+      <image:title>Honda ALPHA Base Variant Analysis: More Than Enough For Most?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/how-businessmen-buy-luxury-cars-and-what-you-can-learn-from-them/</loc>
@@ -2775,266 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/mahindra-trucks-sales-new-2.jpg</image:loc>
       <image:title>CV Retail Sales Nov 2026 - Tata, Mahindra, Ashok Leyland, VECV, Maruti, Daimler, Force</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-sorento-secures-5-star-bncap-safety-rating/</loc>
-    <lastmod>2026-12-10T06:24:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Kia-Sorento-Crash-Test.jpg</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-sorento-secures-5-star-bncap-safety-rating/</loc>
-    <lastmod>2026-12-10T06:24:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Kia-Sorento-Crash-Test.jpg</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indian-motorcycle-of-the-year-2027-final-contenders-are-here/</loc>
-    <lastmod>2026-12-10T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_motorcycle_of_the_year_d4b3d19a5f.webp</image:loc>
-      <image:title>Indian Motorcycle Of The Year 2027: Final Contenders Are Here!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/indian-motorcycle-of-the-year-2027-final-contenders-are-here/</loc>
-    <lastmod>2026-12-10T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_motorcycle_of_the_year_d4b3d19a5f.webp</image:loc>
-      <image:title>Indian Motorcycle Of The Year 2027: Final Contenders Are Here!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-10-car-brands-in-retail-sales-nov-2026-maruti-tata-mahindra-h/</loc>
-    <lastmod>2026-12-10T05:30:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/New-Maruti-Suzuki-Baleno-2026-Design.jpg</image:loc>
-      <image:title>Top 10 Car Brands In Retail Sales Nov 2026 - Maruti, Tata, Mahindra, Hyundai, Kia</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/top-10-car-brands-in-retail-sales-nov-2026-maruti-tata-mahindra-h/</loc>
-    <lastmod>2026-12-10T05:30:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/New-Maruti-Suzuki-Baleno-2026-Design.jpg</image:loc>
-      <image:title>Top 10 Car Brands In Retail Sales Nov 2026 - Maruti, Tata, Mahindra, Hyundai, Kia</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-arena-dec-2026-discounts-up-to-rs-190-l-swift-dzire-brezza/</loc>
-    <lastmod>2026-12-10T05:06:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2024/11/new-maruti-dzire-sales-first.jpg</image:loc>
-      <image:title>Maruti Arena Dec 2026 Discounts Up to Rs. 1.90 L - Swift, Dzire, Brezza, Victoris</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/maruti-arena-dec-2026-discounts-up-to-rs-190-l-swift-dzire-brezza/</loc>
-    <lastmod>2026-12-10T05:06:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2024/11/new-maruti-dzire-sales-first.jpg</image:loc>
-      <image:title>Maruti Arena Dec 2026 Discounts Up to Rs. 1.90 L - Swift, Dzire, Brezza, Victoris</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kareena-kapoors-latest-ride-is-a-1-of-18-rs-5-crore-range-rover-s/</loc>
-    <lastmod>2026-12-10T05:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kareena_kapoor_buys_range_rover_sv_c78ceca6c8.webp</image:loc>
-      <image:title>Kareena Kapoor&#x27;s Latest Ride Is A 1 Of 18 Rs 5-Crore Range Rover SV Sawai Jaisalmer Edition</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kareena-kapoors-latest-ride-is-a-1-of-18-rs-5-crore-range-rover-s/</loc>
-    <lastmod>2026-12-10T05:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kareena_kapoor_buys_range_rover_sv_c78ceca6c8.webp</image:loc>
-      <image:title>Kareena Kapoor&#x27;s Latest Ride Is A 1 Of 18 Rs 5-Crore Range Rover SV Sawai Jaisalmer Edition</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/lamborghini-esperienza-giro-32-lamborghinis-explore-goan-roads/</loc>
-    <lastmod>2026-12-10T04:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/lamborghini_giro_india_goa_258bc5a2fb.webp</image:loc>
-      <image:title>Lamborghini Esperienza Giro: 32 Lamborghinis Explore Goan Roads</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/lamborghini-esperienza-giro-32-lamborghinis-explore-goan-roads/</loc>
-    <lastmod>2026-12-10T04:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/lamborghini_giro_india_goa_258bc5a2fb.webp</image:loc>
-      <image:title>Lamborghini Esperienza Giro: 32 Lamborghinis Explore Goan Roads</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindras-new-sixthsense-drive-can-anticipate-speed-breakers-shar/</loc>
-    <lastmod>2026-12-10T04:00:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mahindra_SixthSense_Drive_Speed_Breaker.jpg</image:loc>
-      <image:title>Mahindra&#x27;s New SixthSense Drive Can Anticipate Speed Breakers &amp; Sharp Curves</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindras-new-sixthsense-drive-can-anticipate-speed-breakers-shar/</loc>
-    <lastmod>2026-12-10T04:00:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mahindra_SixthSense_Drive_Speed_Breaker.jpg</image:loc>
-      <image:title>Mahindra&#x27;s New SixthSense Drive Can Anticipate Speed Breakers &amp; Sharp Curves</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2027-hyundai-i20-spied-with-diff-design-in-europe/</loc>
-    <lastmod>2026-12-10T03:40:04+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-i20-spied-in-europe-with-different-design-5.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2027-hyundai-i20-spied-with-diff-design-in-europe/</loc>
-    <lastmod>2026-12-10T03:40:04+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-i20-spied-in-europe-with-different-design-5.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-targets-1-lakh-car-production-per-month-punch-28k/</loc>
-    <lastmod>2026-12-10T03:27:45+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/01/2026-tata-punch-facelift.jpg</image:loc>
-      <image:title>Tata Targets 1 Lakh Car Production Per Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tata-targets-1-lakh-car-production-per-month-punch-28k/</loc>
-    <lastmod>2026-12-10T03:27:45+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/01/2026-tata-punch-facelift.jpg</image:loc>
-      <image:title>Tata Targets 1 Lakh Car Production Per Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-qc3-electric-scooter-full-specifications-revealed/</loc>
-    <lastmod>2026-12-10T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_qc3_specifications_revealed_5145b9619c.webp</image:loc>
-      <image:title>Honda QC3 Electric Scooter: Full Specifications Revealed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-qc3-electric-scooter-full-specifications-revealed/</loc>
-    <lastmod>2026-12-10T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_qc3_specifications_revealed_5145b9619c.webp</image:loc>
-      <image:title>Honda QC3 Electric Scooter: Full Specifications Revealed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/facelifted-toyota-innova-hycross-hybrid-gx-vx-zx-variant-comparis/</loc>
-    <lastmod>2026-12-10T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hycross_hybrid_gx_vx_zx_comparison_b10e4b2c47.webp</image:loc>
-      <image:title>Facelifted Toyota Innova Hycross Hybrid GX, VX &amp; ZX: Variant Comparison On Video</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/facelifted-toyota-innova-hycross-hybrid-gx-vx-zx-variant-comparis/</loc>
-    <lastmod>2026-12-10T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hycross_hybrid_gx_vx_zx_comparison_b10e4b2c47.webp</image:loc>
-      <image:title>Facelifted Toyota Innova Hycross Hybrid GX, VX &amp; ZX: Variant Comparison On Video</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-to-launch-tomorrow-all-key-highlights/</loc>
-    <lastmod>2026-12-10T02:30:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/VW_Virtus_Production_02.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/volkswagen-virtus-facelift-to-launch-tomorrow-all-key-highlights/</loc>
-    <lastmod>2026-12-10T02:30:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/VW_Virtus_Production_02.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/inside-indias-plans-to-make-chinese-rare-earth-magnets-irrelevant/</loc>
-    <lastmod>2026-12-10T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_plan_to_make_chinese_rare_earth_magnets_irrelevant_c7bc26d3e3.webp</image:loc>
-      <image:title>Inside India&#x27;s Plans To Make Chinese Rare Earth Magnets Irrelevant</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/inside-indias-plans-to-make-chinese-rare-earth-magnets-irrelevant/</loc>
-    <lastmod>2026-12-10T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_plan_to_make_chinese_rare_earth_magnets_irrelevant_c7bc26d3e3.webp</image:loc>
-      <image:title>Inside India&#x27;s Plans To Make Chinese Rare Earth Magnets Irrelevant</image:title>
     </image:image>
   </url>
 </urlset>
