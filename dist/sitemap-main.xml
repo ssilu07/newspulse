@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-16T08:43:40Z</lastmod>
+    <lastmod>2026-12-16T09:58:29Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-16T08:43:40Z</lastmod>
+    <lastmod>2026-12-16T09:58:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-16T08:43:40Z</lastmod>
+    <lastmod>2026-12-16T09:58:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-16T08:43:40Z</lastmod>
+    <lastmod>2026-12-16T09:58:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-16T08:43:40Z</lastmod>
+    <lastmod>2026-12-16T09:58:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-16T08:43:40Z</lastmod>
+    <lastmod>2026-12-16T09:58:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-triumph-tiger-900-range-launched-in-india-at-rs-1475-lakh/</loc>
+    <lastmod>2026-12-16T09:33:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_triumph_tiger_900_range_launched_89a32f878e.webp</image:loc>
+      <image:title>New Triumph Tiger 900 Range Launched In India At Rs 14.75 lakh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-triumph-tiger-900-range-launched-in-india-at-rs-1475-lakh/</loc>
+    <lastmod>2026-12-16T09:33:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_triumph_tiger_900_range_launched_89a32f878e.webp</image:loc>
+      <image:title>New Triumph Tiger 900 Range Launched In India At Rs 14.75 lakh</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/mg-comet-ev-to-get-a-bigger-24-kwh-battery-next-year/</loc>
@@ -75,6 +95,26 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/ultraviolette_x47_indian_army_expedition_1_564e7c59a0.webp</image:loc>
       <image:title>Indian Army Sets New Himalayan Record With The Ultraviolette X-47, Rides 50,000 Km!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-most-sold-suvs-nov-2026-brezza-nexon-victoris-seltos-venue/</loc>
+    <lastmod>2026-12-16T07:00:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/New-Kia-Seltos-10.jpg</image:loc>
+      <image:title>Top 10 Most Sold SUVs Nov 2026 - Brezza, Nexon, Victoris, Seltos, Venue</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-most-sold-suvs-nov-2026-brezza-nexon-victoris-seltos-venue/</loc>
+    <lastmod>2026-12-16T07:00:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/New-Kia-Seltos-10.jpg</image:loc>
+      <image:title>Top 10 Most Sold SUVs Nov 2026 - Brezza, Nexon, Victoris, Seltos, Venue</image:title>
     </image:image>
   </url>
   <url>
@@ -2995,46 +3035,6 @@
     <image:image>
       <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Modified-VW-Polo-Vento.jpg</image:loc>
       <image:title>Kerala HC: Illegal Vehicle Modifications Can Lead To Insurance Claim Rejection</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/audi-wants-to-cut-another-12500-jobs-in-germany/</loc>
-    <lastmod>2026-12-11T08:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/audi_job_cuts_germany_30ff6e8601.webp</image:loc>
-      <image:title>Audi Wants To Cut Another 12,500 Jobs In Germany!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/audi-wants-to-cut-another-12500-jobs-in-germany/</loc>
-    <lastmod>2026-12-11T08:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/audi_job_cuts_germany_30ff6e8601.webp</image:loc>
-      <image:title>Audi Wants To Cut Another 12,500 Jobs In Germany!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-revealed-bookings-open-gets-adas-new-8/</loc>
-    <lastmod>2026-12-11T08:04:27+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Volkswagen-Virtus-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/volkswagen-virtus-facelift-revealed-bookings-open-gets-adas-new-8/</loc>
-    <lastmod>2026-12-11T08:04:27+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Volkswagen-Virtus-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>

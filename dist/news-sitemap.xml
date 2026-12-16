@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/new-triumph-tiger-900-range-launched-in-india-at-rs-1475-lakh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:33:01+00:00</news:publication_date>
+      <news:title>New Triumph Tiger 900 Range Launched In India At Rs 14.75 lakh</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_triumph_tiger_900_range_launched_89a32f878e.webp</image:loc>
+      <image:title>New Triumph Tiger 900 Range Launched In India At Rs 14.75 lakh</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/mg-comet-ev-to-get-a-bigger-24-kwh-battery-next-year/</loc>
     <news:news>
       <news:publication>
@@ -30,6 +45,21 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/ultraviolette_x47_indian_army_expedition_1_564e7c59a0.webp</image:loc>
       <image:title>Indian Army Sets New Himalayan Record With The Ultraviolette X-47, Rides 50,000 Km!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-most-sold-suvs-nov-2026-brezza-nexon-victoris-seltos-venue/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:43+00:00</news:publication_date>
+      <news:title>Top 10 Most Sold SUVs Nov 2026 - Brezza, Nexon, Victoris, Seltos, Venue</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/New-Kia-Seltos-10.jpg</image:loc>
+      <image:title>Top 10 Most Sold SUVs Nov 2026 - Brezza, Nexon, Victoris, Seltos, Venue</image:title>
     </image:image>
   </url>
   <url>
@@ -945,36 +975,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mercedes_S_680_Guard_Front_Three_Quarter_1400x800.jpg</image:loc>
       <image:title>New Mercedes-Benz S680 Guard Launched In India At Rs. 12.90 Crore</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/how-volkswagen-plans-to-double-its-sales-in-india/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:32:59+00:00</news:publication_date>
-      <news:title>The Truth Revealed: How Volkswagen Plans To Double Its Sales In India</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/volkswagen_plan_to_double_india_sales_d78af6eed8.webp</image:loc>
-      <image:title>The Truth Revealed: How Volkswagen Plans To Double Its Sales In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bmw-alpina-ultra-luxury-brand-india-debut-on-january-14/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:45:15+00:00</news:publication_date>
-      <news:title>BMW Alpina Ultra-Luxury Brand India Debut On January 14</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/bmw-alpina-brand-india-launch-confirmed-2.jpg</image:loc>
-      <image:title>BMW Alpina Ultra-Luxury Brand India Debut On January 14</image:title>
     </image:image>
   </url>
 </urlset>
