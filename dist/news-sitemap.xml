@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/eu-just-unbanned-petrol-and-diesel-cars/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:45:00+00:00</news:publication_date>
+      <news:title>EU Just Unbanned Petrol And Diesel Cars</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/europe_unbans_petrol_diesel_cars_6005b22812.webp</image:loc>
+      <image:title>EU Just Unbanned Petrol And Diesel Cars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2-new-tata-electric-suvs-in-the-next-2-months-details/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:15:00+00:00</news:publication_date>
+      <news:title>2 New Tata Electric SUVs In The Next 2 Months: Details</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2_upcoming_tata_electric_suvs_in_2_montgs_bc63a8e3ef.webp</image:loc>
+      <image:title>2 New Tata Electric SUVs In The Next 2 Months: Details</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/bmw-to-launch-alpina-luxury-brand-in-january-2027/</loc>
     <news:news>
       <news:publication>
@@ -990,36 +1020,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/5_upcoming_renault_cars_of_2027_featured_2e3f80ab54.webp</image:loc>
       <image:title>5 New Renault Cars Launching In 2027: 7 Seat Boreal To Sub-4 Meter Bridger</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/8-new-sub-4-meter-suvs-confirmed-for-2027-hyundai-ioniq-p-to-mahi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T01:52:00+00:00</news:publication_date>
-      <news:title>8 New Sub 4 Meter SUVs Confirmed For 2027: Hyundai Ioniq P To Mahindra Vision S</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/8_new_sub_4_meter_upcoming_suvs_india_2027_featured_977fd600f1.webp</image:loc>
-      <image:title>8 New Sub 4 Meter SUVs Confirmed For 2027: Hyundai Ioniq P To Mahindra Vision S</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-7-seat-electric-cars-launching-in-2027-tata-safari-ev-to-ma/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T01:18:00+00:00</news:publication_date>
-      <news:title>5 New 7 Seat Electric Cars Launching In 2027: Tata Safari EV To Maruti YMC</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Five_7_Seat_E_Vs_Launching_Soon_Featured_4bc82e61b0.webp</image:loc>
-      <image:title>5 New 7 Seat Electric Cars Launching In 2027: Tata Safari EV To Maruti YMC</image:title>
     </image:image>
   </url>
 </urlset>
