@@ -3,39 +3,179 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-16T04:30:55Z</lastmod>
+    <lastmod>2026-12-16T06:49:32Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-16T04:30:55Z</lastmod>
+    <lastmod>2026-12-16T06:49:32Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-16T04:30:55Z</lastmod>
+    <lastmod>2026-12-16T06:49:32Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-16T04:30:55Z</lastmod>
+    <lastmod>2026-12-16T06:49:32Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-16T04:30:55Z</lastmod>
+    <lastmod>2026-12-16T06:49:32Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-16T04:30:55Z</lastmod>
+    <lastmod>2026-12-16T06:49:32Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-city-with-rs-186-lakh-off-vs-new-volkswagen-virtus-which-au/</loc>
+    <lastmod>2026-12-16T06:12:23+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_honda_city_vs_volkswagen_virtus_facelift_comparison_4cdc5ac3c2.webp</image:loc>
+      <image:title>Honda City With Rs 1.86 Lakh Off Vs New Volkswagen Virtus: Which Automatic Makes More Sense?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-city-with-rs-186-lakh-off-vs-new-volkswagen-virtus-which-au/</loc>
+    <lastmod>2026-12-16T06:12:23+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/new_honda_city_vs_volkswagen_virtus_facelift_comparison_4cdc5ac3c2.webp</image:loc>
+      <image:title>Honda City With Rs 1.86 Lakh Off Vs New Volkswagen Virtus: Which Automatic Makes More Sense?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-sales-breakup-nov-2026-scorpio-xuv-3xo-bolero-7xo-thar-r/</loc>
+    <lastmod>2026-12-16T06:11:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/mahindra-xuv-7xo-sales-new-month.jpg</image:loc>
+      <image:title>Mahindra Sales Breakup Nov 2026 - Scorpio, XUV 3XO, Bolero, 7XO, Thar ROXX, OG, XEV 9S</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-sales-breakup-nov-2026-scorpio-xuv-3xo-bolero-7xo-thar-r/</loc>
+    <lastmod>2026-12-16T06:11:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/mahindra-xuv-7xo-sales-new-month.jpg</image:loc>
+      <image:title>Mahindra Sales Breakup Nov 2026 - Scorpio, XUV 3XO, Bolero, 7XO, Thar ROXX, OG, XEV 9S</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-sales-analysis-nov-2026-nexon-punch-sierra-tiago-aeris-harri/</loc>
+    <lastmod>2026-12-16T05:53:21+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/tata-punch-hbx.jpg</image:loc>
+      <image:title>Tata Sales Analysis Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-sales-analysis-nov-2026-nexon-punch-sierra-tiago-aeris-harri/</loc>
+    <lastmod>2026-12-16T05:53:21+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/tata-punch-hbx.jpg</image:loc>
+      <image:title>Tata Sales Analysis Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/updated-triumph-tiger-900-debuts-new-tech-adas-more-power/</loc>
+    <lastmod>2026-12-16T05:38:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/updated-triumph-tiger-900-debuts.jpg</image:loc>
+      <image:title>Updated Triumph Tiger 900 Debuts - New Tech, ADAS, More Power</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/updated-triumph-tiger-900-debuts-new-tech-adas-more-power/</loc>
+    <lastmod>2026-12-16T05:38:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/updated-triumph-tiger-900-debuts.jpg</image:loc>
+      <image:title>Updated Triumph Tiger 900 Debuts - New Tech, ADAS, More Power</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-2027-price-hike-up-to-rs-30000-announced-details/</loc>
+    <lastmod>2026-12-16T05:27:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-maruti-baleno-review-tracking-2.jpg</image:loc>
+      <image:title>Price Hike Alert: Maruti 2027 Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-2027-price-hike-up-to-rs-30000-announced-details/</loc>
+    <lastmod>2026-12-16T05:27:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-maruti-baleno-review-tracking-2.jpg</image:loc>
+      <image:title>Price Hike Alert: Maruti 2027 Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/rohit-sharma-is-the-only-person-in-entire-maharashtra-who-legally/</loc>
+    <lastmod>2026-12-16T05:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/rohit_sharma_tinted_windows_ab53aa3ec6.webp</image:loc>
+      <image:title>Rohit Sharma Is The Only Person In Entire Maharashtra Who Legally Has Window Tints</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/rohit-sharma-is-the-only-person-in-entire-maharashtra-who-legally/</loc>
+    <lastmod>2026-12-16T05:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/rohit_sharma_tinted_windows_ab53aa3ec6.webp</image:loc>
+      <image:title>Rohit Sharma Is The Only Person In Entire Maharashtra Who Legally Has Window Tints</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-wins-indian-motorcycle-of-the-year-20/</loc>
+    <lastmod>2026-12-16T04:59:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/himalayan_750_indian_motorcycle_of_the_year_2027_7cc9b6440d.webp</image:loc>
+      <image:title>Royal Enfield Himalayan 750 Wins Indian Motorcycle Of The Year 2027 (IMOTY) Award</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/royal-enfield-himalayan-750-wins-indian-motorcycle-of-the-year-20/</loc>
+    <lastmod>2026-12-16T04:59:38+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/himalayan_750_indian_motorcycle_of_the_year_2027_7cc9b6440d.webp</image:loc>
+      <image:title>Royal Enfield Himalayan 750 Wins Indian Motorcycle Of The Year 2027 (IMOTY) Award</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/kia-seltos-wins-indian-car-of-the-year-2027-icoty-award/</loc>
@@ -2894,146 +3034,6 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/virtus_facelift_unveiled_6ae577fb5c.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-volkswagen-virtus-facelift-revealed-bookings-open-at-rs-11k-g/</loc>
-    <lastmod>2026-12-11T07:27:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-vw-virtus-india-launch-price-specs-features-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-volkswagen-virtus-facelift-revealed-bookings-open-at-rs-11k-g/</loc>
-    <lastmod>2026-12-11T07:27:16+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-vw-virtus-india-launch-price-specs-features-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-mg-motor-india-price-hike-up-to-5-from-january-2027/</loc>
-    <lastmod>2026-12-11T06:19:14+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2026-MG-Hector-Facelift.jpg</image:loc>
-      <image:title>JSW MG Motor India Price Hike Up To 5% From January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-mg-motor-india-price-hike-up-to-5-from-january-2027/</loc>
-    <lastmod>2026-12-11T06:19:14+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2026-MG-Hector-Facelift.jpg</image:loc>
-      <image:title>JSW MG Motor India Price Hike Up To 5% From January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/usa-to-ban-chinese-cars-for-17-years/</loc>
-    <lastmod>2026-12-11T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/usa_to_ban_chinese_cars_0532a42f37.webp</image:loc>
-      <image:title>USA To Ban Chinese Cars For 17 Years</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/usa-to-ban-chinese-cars-for-17-years/</loc>
-    <lastmod>2026-12-11T06:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/usa_to_ban_chinese_cars_0532a42f37.webp</image:loc>
-      <image:title>USA To Ban Chinese Cars For 17 Years</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-etios-runs-10-lakh-kilometres-dealership-felicitates-owner/</loc>
-    <lastmod>2026-12-11T05:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_etios_10_lakh_km_mileage_featured_e0af55810d.webp</image:loc>
-      <image:title>Toyota Etios Runs 10 Lakh Kilometres: Dealership Felicitates Owner</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-etios-runs-10-lakh-kilometres-dealership-felicitates-owner/</loc>
-    <lastmod>2026-12-11T05:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_etios_10_lakh_km_mileage_featured_e0af55810d.webp</image:loc>
-      <image:title>Toyota Etios Runs 10 Lakh Kilometres: Dealership Felicitates Owner</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-starts-testing-upcoming-three-row-suv-in-india/</loc>
-    <lastmod>2026-12-11T04:56:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/New-Hyundai-SUV-9.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-starts-testing-upcoming-three-row-suv-in-india/</loc>
-    <lastmod>2026-12-11T04:56:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/New-Hyundai-SUV-9.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/evs-hybrids-outsell-diesel-cars-in-india-in-november-2026/</loc>
-    <lastmod>2026-12-11T04:50:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/MG-Windsor-EV-Indulge-Edition.jpg</image:loc>
-      <image:title>EVs &amp; Hybrids Outsell Diesel Cars In India In November 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/evs-hybrids-outsell-diesel-cars-in-india-in-november-2026/</loc>
-    <lastmod>2026-12-11T04:50:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/MG-Windsor-EV-Indulge-Edition.jpg</image:loc>
-      <image:title>EVs &amp; Hybrids Outsell Diesel Cars In India In November 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/norton-atlas-and-atlas-gt-spied-in-india-ahead-of-tvs-motosoul-la/</loc>
-    <lastmod>2026-12-11T04:37:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/norton_atlas_atlas_gt_spied_b24fb68c3b.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/norton-atlas-and-atlas-gt-spied-in-india-ahead-of-tvs-motosoul-la/</loc>
-    <lastmod>2026-12-11T04:37:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/norton_atlas_atlas_gt_spied_b24fb68c3b.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
