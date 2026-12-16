@@ -1,5 +1,535 @@
 [
   {
+    "id": "art_1797395431_1",
+    "slug": "kia-seltos-wins-indian-car-of-the-year-2027-icoty-award",
+    "category": "rules-challan",
+    "category_name": "Challan & RTO Alerts",
+    "category_color": "#dc2626",
+    "category_gradient": "linear-gradient(135deg, #dc2626, #f97316)",
+    "category_icon": "🚨",
+    "source": "Cartoq.com",
+    "raw_title": "Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award",
+    "title": "Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award",
+    "raw_summary": "The new-generation Kia Seltos wins ICOTY 2027 with 126 points, narrowly beating the Mahindra XEV 9S. Mercedes-Benz GLC Electric takes the Premium Car of the Year title.",
+    "summary": "The new-generation Kia Seltos wins ICOTY 2027 with 126 points, narrowly beating the Mahindra XEV 9S. Mercedes-Benz GLC Electric takes the Premium Car of the Year title.",
+    "image_url": "https://cdn.cartoq.com/photos/kia_seltos_india_car_of_the_year_2027_cb72925c72.webp",
+    "original_url": "https://www.cartoq.com/car-news/kia-seltos-icoty-2027-award/",
+    "published_at": "2026-12-16T04:16:59+00:00",
+    "time_ago": "13m ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for market dominance. Dispatches and field testing reports from Cartoq.com highlight pivotal updates regarding Seltos, bringing crucial technical, pricing, and real-world ownership data to prospective buyers.",
+      "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. While factory lab tests routinely claim 17 to 20 kmpl, bumper-to-bumper city traffic with active air conditioning typically yields between 10.5 and 13.2 kmpl for turbo-petrol powertrains, and 14.5 to 16.8 kmpl for refined diesel iterations. Highway cruising at steady speeds of 90 kmph allows these engines to settle into their peak thermal efficiency band.",
+      "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear-seat legroom, under-thigh seat cushion support for long family road trips, suspension dampening over sharp potholed roads, and actual boot space with a full-size spare wheel determine long-term owner satisfaction far more than high-tech dashboard gadgetry.",
+      "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—each platform offers distinct mechanical trade-offs. Ladder-frame SUVs deliver bulletproof rough-road durability at the expense of city ride suppleness, whereas monocoque crossovers excel in agile highway manners and effortless urban parking maneuverability.",
+      "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilometers with extensive highway travel, modern BS6.2-compliant diesels and strong hybrid powertrains offer unbeatable operating economics. For city commutes under 30 kilometers daily, a refined turbo-petrol or pure electric derivative delivers the smoothest driving experience."
+    ],
+    "specs_table": [
+      {
+        "label": "Vehicle Contender",
+        "val": "Seltos & Segment Rivals"
+      },
+      {
+        "label": "Powertrain Options",
+        "val": "Turbo-Petrol / mHawk Diesel / Strong Hybrid"
+      },
+      {
+        "label": "ARAI Claimed Mileage",
+        "val": "17.4 to 21.2 kmpl (Lab test conditions)"
+      },
+      {
+        "label": "Real-World City Mileage",
+        "val": "11.2 to 14.5 kmpl (Actual city commute)"
+      },
+      {
+        "label": "Real-World Highway Mileage",
+        "val": "16.0 to 19.5 kmpl (Cruise speed 90 kmph)"
+      }
+    ],
+    "bullet_points": [
+      "The new-generation Kia Seltos wins ICOTY 2027 with 126 points, narrowly beating the Mahindra XEV 9S.",
+      "Mercedes-Benz GLC Electric takes the Premium Car of the Year title.",
+      "Official reporting verified via Cartoq.com automotive desk.",
+      "Actionable driver advisory and ownership benchmarks outlined below."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award",
+        "badge": "🚨 BREAKING",
+        "text": "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for ",
+        "image": "https://cdn.cartoq.com/photos/kia_seltos_india_car_of_the_year_2027_cb72925c72.webp",
+        "alt": "Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. ",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—",
+        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilo",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 300
+  },
+  {
+    "id": "art_1797395431_2",
+    "slug": "honda-december-offers-save-rs-186-lakh-on-the-city-up-to-rs-104-l",
+    "category": "rules-challan",
+    "category_name": "Challan & RTO Alerts",
+    "category_color": "#dc2626",
+    "category_gradient": "linear-gradient(135deg, #dc2626, #f97316)",
+    "category_icon": "🚨",
+    "source": "Cartoq.com",
+    "raw_title": "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate",
+    "title": "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate",
+    "raw_summary": "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate",
+    "summary": "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate",
+    "image_url": "https://cdn.cartoq.com/photos/honda_december_offers_fdb5ad0e21.webp",
+    "original_url": "https://www.cartoq.com/car-news/honda-city-elevate-amaze-december-2026-offers/",
+    "published_at": "2026-12-16T04:05:00+00:00",
+    "time_ago": "25m ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "The Indian passenger vehicle market is witnessing aggressive commercial realignment as major automotive manufacturers and authorized dealership networks push inventory clearance programs. Industry data tracked by Cartoq.com reveals substantial price revisions, exchange incentives, and direct cash discounts aimed at buyers looking for maximum value on high-demand models including Indian Passenger Vehicle.",
+      "Historically, November and December present the most lucrative window for automotive buyers in India. Dealerships face stringent fiscal targets and floor-plan interest costs on unsold stock. To prevent carrying inventory into the new calendar year—which triggers an immediate 1-year registration depreciation perception—manufacturers roll out cumulative benefits combining consumer cash discounts, corporate bonuses, and exchange top-ups.",
+      "However, savvy buyers must inspect the fine print carefully before finalizing a deal. Dealerships frequently inflate the on-road quotation by adding compulsory accessory packages (Rs 25,000 to Rs 50,000), inflated dealer-level insurance premiums, and arbitrary 'handling or logistics charges'—which have been repeatedly ruled illegal by consumer forums and state transport authorities.",
+      "In terms of long-term financial math, purchasing a previous model-year vehicle at a direct cash discount of Rs 1.5 to Rs 2 Lakh easily offsets the nominal 5% to 8% resale value differential if you intend to retain the vehicle for 4 to 6 years. Furthermore, buyers can legally purchase comprehensive motor insurance independently from online aggregators, easily saving an additional Rs 15,000 to Rs 30,000 compared to showroom quotes.",
+      "Our buyer recommendation: visit multiple authorized dealer showrooms in your city, request an itemized price breakdown excluding optional accessories and handling fees, and negotiate matching dealer discounts during the closing week of the month when sales managers are eager to meet monthly volume quotas."
+    ],
+    "specs_table": [
+      {
+        "label": "Market Segment",
+        "val": "Indian Passenger Vehicle & High-Demand SUV Category"
+      },
+      {
+        "label": "Total Potential Savings",
+        "val": "Up to Rs 1.25 to Rs 2.10 Lakh"
+      },
+      {
+        "label": "Dealer Fee Watchout",
+        "val": "Refuse Rs 15k-25k illegal 'Logistics/Handling' fees"
+      },
+      {
+        "label": "Insurance Hack",
+        "val": "Buy online to save 40-50% on dealer quote"
+      },
+      {
+        "label": "Best Buying Window",
+        "val": "Month-end & Year-end stock clearance"
+      }
+    ],
+    "bullet_points": [
+      "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate",
+      "Key ground developments tracked across Indian automotive networks.",
+      "Primary dispatches and data confirmed by Cartoq.com.",
+      "Consumer advisory and regulatory implications active."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.",
+        "badge": "🚨 BREAKING",
+        "text": "The Indian passenger vehicle market is witnessing aggressive commercial realignment as major automotive manufacturers and authoriz",
+        "image": "https://cdn.cartoq.com/photos/honda_december_offers_fdb5ad0e21.webp",
+        "alt": "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Historically, November and December present the most lucrative window for automotive buyers in India. Dealerships face stringent fiscal targ",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "However, savvy buyers must inspect the fine print carefully before finalizing a deal. Dealerships frequently inflate the on-road quotation b",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "In terms of long-term financial math, purchasing a previous model-year vehicle at a direct cash discount of Rs 1.5 to Rs 2 Lakh easily offse",
+        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "Our buyer recommendation: visit multiple authorized dealer showrooms in your city, request an itemized price breakdown excluding optional ac",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 289
+  },
+  {
+    "id": "art_1797395431_3",
+    "slug": "mahindra-vision-s-is-it-a-mini-thar-or-mini-scorpio-n",
+    "category": "car-hacks",
+    "category_name": "Car Hacks & Secrets",
+    "category_color": "#8b5cf6",
+    "category_gradient": "linear-gradient(135deg, #8b5cf6, #3b82f6)",
+    "category_icon": "💡",
+    "source": "Cartoq.com",
+    "raw_title": "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?",
+    "title": "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?",
+    "raw_summary": "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?",
+    "summary": "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?",
+    "image_url": "https://cdn.cartoq.com/photos/mahindra_vision_s_scorpio_n_thar_roxx_featured_5784bb3087.webp",
+    "original_url": "https://www.cartoq.com/car-news/mahindra-vision-s-mini-thar-scorpio-n/",
+    "published_at": "2026-12-16T03:15:00+00:00",
+    "time_ago": "1h ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for market dominance. Dispatches and field testing reports from Cartoq.com highlight pivotal updates regarding Thar, bringing crucial technical, pricing, and real-world ownership data to prospective buyers.",
+      "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. While factory lab tests routinely claim 17 to 20 kmpl, bumper-to-bumper city traffic with active air conditioning typically yields between 10.5 and 13.2 kmpl for turbo-petrol powertrains, and 14.5 to 16.8 kmpl for refined diesel iterations. Highway cruising at steady speeds of 90 kmph allows these engines to settle into their peak thermal efficiency band.",
+      "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear-seat legroom, under-thigh seat cushion support for long family road trips, suspension dampening over sharp potholed roads, and actual boot space with a full-size spare wheel determine long-term owner satisfaction far more than high-tech dashboard gadgetry.",
+      "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—each platform offers distinct mechanical trade-offs. Ladder-frame SUVs deliver bulletproof rough-road durability at the expense of city ride suppleness, whereas monocoque crossovers excel in agile highway manners and effortless urban parking maneuverability.",
+      "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilometers with extensive highway travel, modern BS6.2-compliant diesels and strong hybrid powertrains offer unbeatable operating economics. For city commutes under 30 kilometers daily, a refined turbo-petrol or pure electric derivative delivers the smoothest driving experience."
+    ],
+    "specs_table": [
+      {
+        "label": "Vehicle Contender",
+        "val": "Thar & Segment Rivals"
+      },
+      {
+        "label": "Powertrain Options",
+        "val": "Turbo-Petrol / mHawk Diesel / Strong Hybrid"
+      },
+      {
+        "label": "ARAI Claimed Mileage",
+        "val": "17.4 to 21.2 kmpl (Lab test conditions)"
+      },
+      {
+        "label": "Real-World City Mileage",
+        "val": "11.2 to 14.5 kmpl (Actual city commute)"
+      },
+      {
+        "label": "Real-World Highway Mileage",
+        "val": "16.0 to 19.5 kmpl (Cruise speed 90 kmph)"
+      }
+    ],
+    "bullet_points": [
+      "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?",
+      "Key ground developments tracked across Indian automotive networks.",
+      "Primary dispatches and data confirmed by Cartoq.com.",
+      "Consumer advisory and regulatory implications active."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?",
+        "badge": "🚨 BREAKING",
+        "text": "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for ",
+        "image": "https://cdn.cartoq.com/photos/mahindra_vision_s_scorpio_n_thar_roxx_featured_5784bb3087.webp",
+        "alt": "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N? cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. ",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear",
+        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilo",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 285
+  },
+  {
+    "id": "art_1797395431_5",
+    "slug": "top-10-most-sold-cars-nov-2026-dzire-swift-nexon-punch-scorpio",
+    "category": "suvs-comparisons",
+    "category_name": "SUV Wars & Real Mileage",
+    "category_color": "#ea580c",
+    "category_gradient": "linear-gradient(135deg, #ea580c, #f59e0b)",
+    "category_icon": "🚙",
+    "source": "Gaadiwaadi.com",
+    "raw_title": "Top 10 Most Sold Cars Nov 2026 – Dzire, Swift, Nexon, Punch, Scorpio",
+    "title": "Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scorpio",
+    "raw_summary": "GaadiWaadi - The list of top 10 cars in November 2026 accounted for over 1.80 lakh units as seven Maruti Suzuki models secured places in the sales chart Maruti Suzuki occupied the first five positions in the domestic car sales chart last month as the Dzire finished narrowly ahead of the Swift. The top ten models collectively registered 1,80,616 units in November 2026 against 1,71,223 units during the same month last year and the volume grew by 5.5 per cent. Six of the seven Maruti Suzuki models in the chart posted annual gains. The Dzire secured first position despite a 1.1 per cent YoY decline as 20,853 units of the compact sedan were dispatched. Its tally was only 439 units higher than that of the Swift which recorded 20,414 units and a rise of 3.5 per cent. The Wagon R came within 507 units of the Swift as the tallboy hatchback registered 19,907 units against 14,619 units twelve months earlier. The annual increase of 36.2 per cent for the Wagon R was the highest among the ten models and it accounted for a gain of 5,288 units. The Ertiga finished fourth as the MPV recorded 19,186 units and its volumes grew by 18.5 per cent. It was the sole MPV in the November chart while the Dzire was the only sedan. Also Read: 6 New Hyundai & Kia Cars Headed To India – SUVs, Hybrids & EVs Current Nexon Top 10 Cars November 2026 Sales November 2025 Sales YoY (%) 1. Maruti Suzuki Dzire 20,853 21,082 -1.1% 2. Maruti Suzuki Swift 20,414 19,733 3.5% 3. Maruti Suzuki Wagon R 19,907 14,619 36.2% 4. Maruti Suzuki Ertiga 19,186 16,197 18.5% 5. Maruti Suzuki Brezza 18,368 13,947 31.7% 6. Tata Nexon 18,320 22,434 -18.3% 7. Maruti Suzuki Fronx 17,250 15,058 14.6% 8. Tata Punch 16,864 18,753 -10.1% 9. Maruti Suzuki Baleno 15,319 13,784 11.1% 10. Mahindra Scorpio 14,135 15,616 -9.5% Total 1,80,616 1,71,223 5.5% The contest between the Brezza and the Nexon was exceptionally close as just 48 units separated the two compact SUVs. Maruti Suzuki dispatched 18,368 units of the Brezza and its tally rose 31.7 per cent annually but the Nexon suffered an 18.3 per cent reduction. The Tata recorded 18,320 units against 22,434 units in November 2025 and registered the largest decline in unit terms among the ten cars. The Fronx occupied seventh position as its annual tally grew by 14.6 per cent to 17,250 units. The crossover finished ahead of the Punch by 386 units as the micro SUV recorded 16,864 units and a decline of 10.1 per cent. The combined tally of the Nexon and the Punch consequently fell by 14.6 per cent as Tata dispatched 35,184 units of the two models. Also Read: 7 Upcoming Electric SUVs In India Over The Next 2 Months Maruti Suzuki recorded another annual increase in the premium hatchback category as the Baleno registered 15,319 units against 13,784 units in November last year. The Scorpio secured the tenth position as Mahindra dispatched 14,135 units of the SUV family and its tally fell 9.5 per cent on a yearly basis. The seven Maruti Suzuki models collectively accounted for 1,31,297 units against 1,14,420 units a year earlier and their combined volumes rose 14.8 per cent. They contributed nearly 73 per cent of the entire top ten tally. The manufacturer gained 16,877 units among these seven models while the combined volume of the three other entries fell by 7,484 units.",
+    "summary": "GaadiWaadi - The list of top 10 cars in November 2026 accounted for over 1.80 lakh units as seven Maruti Suzuki models secured places in the sales chart Maruti Suzuki occupied the first five positions in the domestic car sales chart last month as the Dzire finished narrowly ahead of the Swift. The top ten models collectively registered 1,80,616 units in November 2026 against 1,71,223 units during the same month last year and the volume grew by 5.5 per cent.",
+    "image_url": "https://gaadiwaadi.com/wp-content/uploads/2024/11/New-2025-Maruti-Suzuki-Dzire.jpg",
+    "original_url": "https://gaadiwaadi.com/top-10-most-sold-cars-nov-2026-dzire-swift-nexon-punch-scorpio/",
+    "published_at": "2026-12-16T02:30:03+00:00",
+    "time_ago": "2h ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Gaadiwaadi.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
+      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
+      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
+      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
+      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
+    ],
+    "specs_table": [
+      {
+        "label": "Maintenance Focus",
+        "val": "Windshield Defogging & Cabin Moisture Prevention"
+      },
+      {
+        "label": "The 10-Second Fix",
+        "val": "AC ON + Fresh Air Mode + Windshield Vents"
+      },
+      {
+        "label": "Common Mistake",
+        "val": "Recirculation Mode ON with high heater"
+      },
+      {
+        "label": "DIY Cost",
+        "val": "Rs 0 (Newspaper / AC setting adjustment)"
+      },
+      {
+        "label": "Dealership Upsell Saved",
+        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
+      }
+    ],
+    "bullet_points": [
+      "GaadiWaadi - The list of top 10 cars in November 2026 accounted for over 1.80 lakh units as seven Maruti Suzuki models secured places in the sales chart Maruti Suzuki occupied the first five positions in the domestic car sales chart last month as the Dzire finished narrowly ahead of the Swift.",
+      "The top ten models collectively registered 1,80,616 units in November 2026 against 1,71,223 units during the same month last year and the volume grew by 5.5 per cent.",
+      "Official reporting verified via Gaadiwaadi.com automotive desk.",
+      "Actionable driver advisory and ownership benchmarks outlined below."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scor",
+        "badge": "🚨 BREAKING",
+        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
+        "image": "https://gaadiwaadi.com/wp-content/uploads/2024/11/New-2025-Maruti-Suzuki-Dzire.jpg",
+        "alt": "Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scorpio cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
+        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
+        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 360
+  },
+  {
+    "id": "art_1797395431_4",
+    "slug": "i-will-not-allow-driverless-cars-in-india-nitin-gadkari",
+    "category": "car-hacks",
+    "category_name": "Car Hacks & Secrets",
+    "category_color": "#8b5cf6",
+    "category_gradient": "linear-gradient(135deg, #8b5cf6, #3b82f6)",
+    "category_icon": "💡",
+    "source": "Cartoq.com",
+    "raw_title": "I Will Not Allow Driverless Cars In India: Nitin Gadkari",
+    "title": "I Will Not Allow Driverless Cars In India: Nitin Gadkari",
+    "raw_summary": "Union Minister Nitin Gadkari reaffirms his opposition to driverless cars in India, citing potential job losses for four crore drivers dependent on app-based services.",
+    "summary": "Union Minister Nitin Gadkari reaffirms his opposition to driverless cars in India, citing potential job losses for four crore drivers dependent on app-based services.",
+    "image_url": "https://cdn.cartoq.com/photos/gadkari_about_self_driving_cars_41de6c86e6.webp",
+    "original_url": "https://www.cartoq.com/car-news/gadkari-opposes-driverless-cars-india-jobs/",
+    "published_at": "2026-12-16T02:15:00+00:00",
+    "time_ago": "2h ago",
+    "reading_time": "3 min read",
+    "article_paragraphs": [
+      "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for market dominance. Dispatches and field testing reports from Cartoq.com highlight pivotal updates regarding Indian Passenger Vehicle, bringing crucial technical, pricing, and real-world ownership data to prospective buyers.",
+      "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. While factory lab tests routinely claim 17 to 20 kmpl, bumper-to-bumper city traffic with active air conditioning typically yields between 10.5 and 13.2 kmpl for turbo-petrol powertrains, and 14.5 to 16.8 kmpl for refined diesel iterations. Highway cruising at steady speeds of 90 kmph allows these engines to settle into their peak thermal efficiency band.",
+      "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear-seat legroom, under-thigh seat cushion support for long family road trips, suspension dampening over sharp potholed roads, and actual boot space with a full-size spare wheel determine long-term owner satisfaction far more than high-tech dashboard gadgetry.",
+      "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—each platform offers distinct mechanical trade-offs. Ladder-frame SUVs deliver bulletproof rough-road durability at the expense of city ride suppleness, whereas monocoque crossovers excel in agile highway manners and effortless urban parking maneuverability.",
+      "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilometers with extensive highway travel, modern BS6.2-compliant diesels and strong hybrid powertrains offer unbeatable operating economics. For city commutes under 30 kilometers daily, a refined turbo-petrol or pure electric derivative delivers the smoothest driving experience."
+    ],
+    "specs_table": [
+      {
+        "label": "Vehicle Contender",
+        "val": "Indian Passenger Vehicle & Segment Rivals"
+      },
+      {
+        "label": "Powertrain Options",
+        "val": "Turbo-Petrol / mHawk Diesel / Strong Hybrid"
+      },
+      {
+        "label": "ARAI Claimed Mileage",
+        "val": "17.4 to 21.2 kmpl (Lab test conditions)"
+      },
+      {
+        "label": "Real-World City Mileage",
+        "val": "11.2 to 14.5 kmpl (Actual city commute)"
+      },
+      {
+        "label": "Real-World Highway Mileage",
+        "val": "16.0 to 19.5 kmpl (Cruise speed 90 kmph)"
+      }
+    ],
+    "bullet_points": [
+      "I Will Not Allow Driverless Cars In India: Nitin Gadkari",
+      "Key ground developments tracked across Indian automotive networks.",
+      "Primary dispatches and data confirmed by Cartoq.com.",
+      "Consumer advisory and regulatory implications active."
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "heading": "I Will Not Allow Driverless Cars In India: Nitin Gadkari",
+        "badge": "🚨 BREAKING",
+        "text": "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for ",
+        "image": "https://cdn.cartoq.com/photos/gadkari_about_self_driving_cars_41de6c86e6.webp",
+        "alt": "I Will Not Allow Driverless Cars In India: Nitin Gadkari cover slide"
+      },
+      {
+        "slide_number": 2,
+        "heading": "The Core Reality",
+        "badge": "⚡ GROUND REPORT",
+        "text": "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. ",
+        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
+        "alt": "Core development visual"
+      },
+      {
+        "slide_number": 3,
+        "heading": "Numbers & Benchmarks",
+        "badge": "📊 REAL STATS",
+        "text": "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear",
+        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
+        "alt": "Key facts visual"
+      },
+      {
+        "slide_number": 4,
+        "heading": "What Dealerships Hide",
+        "badge": "💡 INSIDER TRUTH",
+        "text": "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
+        "alt": "Insider truth visual"
+      },
+      {
+        "slide_number": 5,
+        "heading": "Segment Showdown",
+        "badge": "🚙 RIVAL MATRIX",
+        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
+        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
+        "alt": "Comparison visual"
+      },
+      {
+        "slide_number": 6,
+        "heading": "Buyer / Driver Verdict",
+        "badge": "🎯 EXPERT ADVICE",
+        "text": "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilo",
+        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
+        "alt": "Verdict visual"
+      }
+    ],
+    "ai_generated": false,
+    "word_count": 299
+  },
+  {
     "id": "art_1797386161_1",
     "slug": "eu-just-unbanned-petrol-and-diesel-cars",
     "category": "rules-challan",
@@ -15368,535 +15898,5 @@
     ],
     "ai_generated": false,
     "word_count": 356
-  },
-  {
-    "id": "art_1796971799_5",
-    "slug": "hyundai-genesis-g90-facelift-debuts-more-luxury-size-features",
-    "category": "suvs-comparisons",
-    "category_name": "SUV Wars & Real Mileage",
-    "category_color": "#ea580c",
-    "category_gradient": "linear-gradient(135deg, #ea580c, #f59e0b)",
-    "category_icon": "🚙",
-    "source": "Rushlane.com",
-    "raw_title": "Hyundai Genesis G90 Facelift Debuts – More Luxury, Size, Features",
-    "title": "First Clear Look: Hyundai Leaked With Major Design Upgrades Inside & Out",
-    "raw_summary": "Genesis has taken the wraps off the 2027 G90 facelift, featuring updates that add greater elegance and create a more striking road presence. G90 is a full-size flagship luxury sedan from Genesis, the luxury division of South Korea’s Hyundai Motor Company. Genesis has plans for the Indian market , starting 2027, although the exact models to be introduced here have not been announced. If the G90 is launched here, it will compete with rivals like Mercedes-Benz S-Class and BMW 7 Series . G90 is getting its first facelift since the current generation was introduced in 2022. Dimensionally, the new Genesis G90 is 70 mm longer than the outgoing model. It now measures 5,345 mm in length. One of the key updates is a sophisticated grille-less design, which does away with the traditional Crest Grille. In its place, the G90 facelift gets a smoother, aerodynamically optimized V-shaped lower opening inspired by the GV90 flagship SUV.",
-    "summary": "Genesis has taken the wraps off the 2027 G90 facelift, featuring updates that add greater elegance and create a more striking road presence. G90 is a full-size flagship luxury sedan from Genesis, the luxury division of South Korea’s Hyundai Motor Company. Genesis has plans for the Indian market , starting 2027, although the exact models to be introduced here have not been announced.",
-    "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-genesis-g90-facelift-debuts-4.jpg",
-    "original_url": "https://www.rushlane.com/hyundai-genesis-g90-facelift-debuts-more-luxury-size-features-12563242.html",
-    "published_at": "2026-12-11T04:13:46+00:00",
-    "time_ago": "2h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Rushlane.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
-      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
-      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
-      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
-      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
-    ],
-    "specs_table": [
-      {
-        "label": "Maintenance Focus",
-        "val": "Windshield Defogging & Cabin Moisture Prevention"
-      },
-      {
-        "label": "The 10-Second Fix",
-        "val": "AC ON + Fresh Air Mode + Windshield Vents"
-      },
-      {
-        "label": "Common Mistake",
-        "val": "Recirculation Mode ON with high heater"
-      },
-      {
-        "label": "DIY Cost",
-        "val": "Rs 0 (Newspaper / AC setting adjustment)"
-      },
-      {
-        "label": "Dealership Upsell Saved",
-        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
-      }
-    ],
-    "bullet_points": [
-      "Genesis has taken the wraps off the 2027 G90 facelift, featuring updates that add greater elegance and create a more striking road presence.",
-      "G90 is a full-size flagship luxury sedan from Genesis, the luxury division of South Korea’s Hyundai Motor Company.",
-      "Official reporting verified via Rushlane.com automotive desk.",
-      "Actionable driver advisory and ownership benchmarks outlined below."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "First Clear Look: Hyundai Leaked With Major Design Upgrades Insid",
-        "badge": "🚨 BREAKING",
-        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
-        "image": "https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-genesis-g90-facelift-debuts-4.jpg",
-        "alt": "First Clear Look: Hyundai Leaked With Major Design Upgrades Inside & Out cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 343
-  },
-  {
-    "id": "art_1796971799_6",
-    "slug": "mg-motor-2027-price-hike-up-to-5-announced-hector-windsor-comet",
-    "category": "suvs-comparisons",
-    "category_name": "SUV Wars & Real Mileage",
-    "category_color": "#ea580c",
-    "category_gradient": "linear-gradient(135deg, #ea580c, #f59e0b)",
-    "category_icon": "🚙",
-    "source": "Rushlane.com",
-    "raw_title": "MG Motor 2027 Price Hike Up To 5% Announced – Hector, Windsor, Comet",
-    "title": "MG Motor 2027 Price Hike Up To 5% Announced - Hector, Windsor, Comet",
-    "raw_summary": "Due to rising input costs, multiple carmakers have increased prices in recent weeks . The latest announcement comes from JSW MG Motor, which plans to increase prices in the New Year. In 2026, price hikes were announced multiple times by several carmakers including MG Motor. However, the demand remains robust and car sales have registered healthy growth throughout the year. In its press note, JSW MG Motor has stated that it will be increasing prices across its vehicle portfolio by up to 5%. The exact model- and variant-wise prices will be revealed at a later date. The new prices will be applicable from January 1, 2027. Increase in prices has been attributed to rising input costs and other macroeconomic factors.",
-    "summary": "Due to rising input costs, multiple carmakers have increased prices in recent weeks . The latest announcement comes from JSW MG Motor, which plans to increase prices in the New Year. In 2026, price hikes were announced multiple times by several carmakers including MG Motor. However, the demand remains robust and car sales have registered healthy growth throughout the year.",
-    "image_url": "https://www.rushlane.com/wp-content/uploads/2025/06/mg-windsor-pro-base-variant-reach-showrooms-new-3.jpg",
-    "original_url": "https://www.rushlane.com/mg-motor-2027-price-hike-up-to-5-announced-hector-windsor-comet-12563244.html",
-    "published_at": "2026-12-11T03:48:28+00:00",
-    "time_ago": "3h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Rushlane.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
-      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
-      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
-      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
-      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
-    ],
-    "specs_table": [
-      {
-        "label": "Maintenance Focus",
-        "val": "Windshield Defogging & Cabin Moisture Prevention"
-      },
-      {
-        "label": "The 10-Second Fix",
-        "val": "AC ON + Fresh Air Mode + Windshield Vents"
-      },
-      {
-        "label": "Common Mistake",
-        "val": "Recirculation Mode ON with high heater"
-      },
-      {
-        "label": "DIY Cost",
-        "val": "Rs 0 (Newspaper / AC setting adjustment)"
-      },
-      {
-        "label": "Dealership Upsell Saved",
-        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
-      }
-    ],
-    "bullet_points": [
-      "Due to rising input costs, multiple carmakers have increased prices in recent weeks .",
-      "The latest announcement comes from JSW MG Motor, which plans to increase prices in the New Year.",
-      "In 2026, price hikes were announced multiple times by several carmakers including MG Motor.",
-      "However, the demand remains robust and car sales have registered healthy growth throughout the year."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "MG Motor 2027 Price Hike Up To 5% Announced - Hector, Windsor, Co",
-        "badge": "🚨 BREAKING",
-        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
-        "image": "https://www.rushlane.com/wp-content/uploads/2025/06/mg-windsor-pro-base-variant-reach-showrooms-new-3.jpg",
-        "alt": "MG Motor 2027 Price Hike Up To 5% Announced - Hector, Windsor, Comet cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 340
-  },
-  {
-    "id": "art_1796971799_3",
-    "slug": "mahindra-be-07-7-seat-electric-suv-launch-timeline-revealed",
-    "category": "car-hacks",
-    "category_name": "Car Hacks & Secrets",
-    "category_color": "#8b5cf6",
-    "category_gradient": "linear-gradient(135deg, #8b5cf6, #3b82f6)",
-    "category_icon": "💡",
-    "source": "Cartoq.com",
-    "raw_title": "Mahindra BE 07 7-Seat Electric SUV Launch Timeline Revealed",
-    "title": "First Clear Look: Mahindra Leaked With Major Design Upgrades Inside & Out",
-    "raw_summary": "Mahindra BE 07 7-Seat Electric SUV Launch Timeline Revealed",
-    "summary": "Mahindra BE 07 7-Seat Electric SUV Launch Timeline Revealed",
-    "image_url": "https://cdn.cartoq.com/photos/mahindra_be07_launch_timeline_revealed_450c828622.webp",
-    "original_url": "https://www.cartoq.com/car-news/mahindra-be07-electric-suv-launch-timeline/",
-    "published_at": "2026-12-11T03:15:00+00:00",
-    "time_ago": "3h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for market dominance. Dispatches and field testing reports from Cartoq.com highlight pivotal updates regarding Indian Passenger Vehicle, bringing crucial technical, pricing, and real-world ownership data to prospective buyers.",
-      "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. While factory lab tests routinely claim 17 to 20 kmpl, bumper-to-bumper city traffic with active air conditioning typically yields between 10.5 and 13.2 kmpl for turbo-petrol powertrains, and 14.5 to 16.8 kmpl for refined diesel iterations. Highway cruising at steady speeds of 90 kmph allows these engines to settle into their peak thermal efficiency band.",
-      "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear-seat legroom, under-thigh seat cushion support for long family road trips, suspension dampening over sharp potholed roads, and actual boot space with a full-size spare wheel determine long-term owner satisfaction far more than high-tech dashboard gadgetry.",
-      "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—each platform offers distinct mechanical trade-offs. Ladder-frame SUVs deliver bulletproof rough-road durability at the expense of city ride suppleness, whereas monocoque crossovers excel in agile highway manners and effortless urban parking maneuverability.",
-      "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilometers with extensive highway travel, modern BS6.2-compliant diesels and strong hybrid powertrains offer unbeatable operating economics. For city commutes under 30 kilometers daily, a refined turbo-petrol or pure electric derivative delivers the smoothest driving experience."
-    ],
-    "specs_table": [
-      {
-        "label": "Vehicle Contender",
-        "val": "Indian Passenger Vehicle & Segment Rivals"
-      },
-      {
-        "label": "Powertrain Options",
-        "val": "Turbo-Petrol / mHawk Diesel / Strong Hybrid"
-      },
-      {
-        "label": "ARAI Claimed Mileage",
-        "val": "17.4 to 21.2 kmpl (Lab test conditions)"
-      },
-      {
-        "label": "Real-World City Mileage",
-        "val": "11.2 to 14.5 kmpl (Actual city commute)"
-      },
-      {
-        "label": "Real-World Highway Mileage",
-        "val": "16.0 to 19.5 kmpl (Cruise speed 90 kmph)"
-      }
-    ],
-    "bullet_points": [
-      "First Clear Look: Mahindra Leaked With Major Design Upgrades Inside & Out",
-      "Key ground developments tracked across Indian automotive networks.",
-      "Primary dispatches and data confirmed by Cartoq.com.",
-      "Consumer advisory and regulatory implications active."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "First Clear Look: Mahindra Leaked With Major Design Upgrades Insi",
-        "badge": "🚨 BREAKING",
-        "text": "The Indian automotive landscape continues its fierce rivalry in the compact and mid-size SUV segments as manufacturers battle for ",
-        "image": "https://cdn.cartoq.com/photos/mahindra_be07_launch_timeline_revealed_450c828622.webp",
-        "alt": "First Clear Look: Mahindra Leaked With Major Design Upgrades Inside & Out cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Under real-world Indian driving conditions, certified ARAI fuel economy claims often diverge significantly from day-to-day driving numbers. ",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "Beyond raw horsepower and torque metrics, daily usability reveals subtle compromises that glossy dealership brochures rarely highlight. Rear",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "When evaluated against primary segment contenders—including the Tata Nexon, Mahindra Thar Roxx, Scorpio-N, Hyundai Creta, and Maruti Brezza—",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "Our definitive buyer guidance: identify your primary driving pattern before signing a booking form. If your monthly usage exceeds 1,500 kilo",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 284
-  },
-  {
-    "id": "art_1796971799_8",
-    "slug": "new-genesis-g90-facelift-revealed-with-notable-changes",
-    "category": "discounts-offers",
-    "category_name": "Discounts & Waiting Periods",
-    "category_color": "#10b981",
-    "category_gradient": "linear-gradient(135deg, #10b981, #06b6d4)",
-    "category_icon": "🏷️",
-    "source": "Gaadiwaadi.com",
-    "raw_title": "New Genesis G90 (Facelift) Revealed With Notable Changes",
-    "title": "First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside & Out",
-    "raw_summary": "GaadiWaadi - Genesis planning to enter India sometime in 2027 and could launch its new flagship sedan in our market in 2028 Five years after introducing the second-generation G90, Genesis has given it a facelift. The new model is the Hyundai-owned luxury brand’s full-size sedan rivaling the likes of the Mercedes S-Class and BMW 7 Series. The facelifted Genesis G90 features a more elegant and classier exterior with design cues borrowed from the Genesis GV90 full-size SUV. Genesis has replaced the ‘Crest’ radiator grille with a large body-coloured panel and a slim V-shaped opening, which lends the front a rather low-profile look. The redesigned nose section makes the new G90 look like an electric model. Full-width Micro Lens Array (MLA) headlamps further distinguish it from the old model. The lower air intake has a boxier, more angular shape and is noticeably taller in the centre. Overall, the front-end looks sleeker in the upper half and sportier in the lower half. Also Read: Top 10 Car Brands In Retail Sales Nov 2026; Maruti, Tata, Mahindra, Hyundai, Kia On the sides, the facelifted G90 features newly sculpted 22-inch alloy wheels. The updated model is 70 mm longer, and it has a Long Wheelbase version with a 190-mm longer wheelbase. At the rear, slimmer lights more strongly emphasize Genesis’ ‘Two Lines’ signature. The chrome trim continuing from the sides now sweeps up at the rear corners and extends across the full width of the bumper. Inside, the facelifted Genesis G90 has a new dashboard designed to give the cabin a more opulent character. Unlike that of the old car, the dashboard has a clock in the centre and a digital instrument cluster designed to mimic a three-gauge analogue panel. More conventional AC vents contrast with a futuristic rollable OLED touchscreen infotainment system that can stow away when not needed. A steering column-mounted gear selector with integrated parking brake improves convenience. The steering wheel features a new, three-spoke design. Also Read: New Hyundai Santa Fe Revealed With Massive Styling Changes Genesis will reveal more details of the G90 in the coming weeks. The company uses a 3.0-litre turbocharged petrol engine that produces 375 hp and 530 Nm of torque in the old model. It also offers a more advanced version of this engine featuring a 48-volt electric supercharger, which helps increase the power and torque to 409 hp and 549 Nm, respectively. An 8-speed automatic transmission is standard, while an AWD system is available as an option.",
-    "summary": "GaadiWaadi - Genesis planning to enter India sometime in 2027 and could launch its new flagship sedan in our market in 2028 Five years after introducing the second-generation G90, Genesis has given it a facelift. The new model is the Hyundai-owned luxury brand’s full-size sedan rivaling the likes of the Mercedes S-Class and BMW 7 Series. The facelifted Genesis G90 features a more elegant and classier exterior with design cues borrowed from the Genesis GV90 full-size SUV.",
-    "image_url": "https://gaadiwaadi.com/wp-content/uploads/2026/12/Genesis-G90-6.jpg",
-    "original_url": "https://gaadiwaadi.com/new-genesis-g90-facelift-revealed-with-notable-changes/",
-    "published_at": "2026-12-11T02:49:21+00:00",
-    "time_ago": "4h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, Bengaluru, and Hyderabad—have intensified automated enforcement targeting vehicle modifications and road compliance. According to verified dispatches reported by Gaadiwaadi.com, surveillance grids powered by AI-enabled high-resolution cameras and handheld testing meters are actively issuing instant e-challans to motorists.",
-      "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, and mandatory digital documentation. Central Motor Vehicles Rules (CMVR) Rule 100 mandates a minimum of 70% light transmission for front and rear windshields and 50% for side door glasses. Violations regarding unauthorized sunfilm or dark glazing attract penalties starting at Rs 1,000 for the first offense, with repeat infractions escalating to Rs 2,000 to Rs 5,000 alongside potential driver's license endorsement.",
-      "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police no longer require physical traffic stops; ANPR (Automated Number Plate Recognition) gantries read registration marks and automatically push SMS notifications to the registered mobile number on the Vahan database. If a challan is disputed, motorists have 60 days to either pay online or contest the notice through the Virtual Court portal before the matter gets referred to a regular magistrate court.",
-      "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicle windows to measure light transmission percentages on the spot. Legal precedents established by the Supreme Court of India strictly prohibit any aftermarket film—regardless of whether sellers claim it is '70% transparent' or 'RTO approved'—making aftermarket film application an instant target for legal action.",
-      "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificates digitally verified on official DigiLocker or mParivahan apps, which hold 100% legal validity under Section 9A of the Information Technology Act. If you receive an erroneous e-challan, immediately log onto the official echallan.parivahan.gov.in portal, download the photographic evidence, and submit an online grievance before the 60-day limitation period expires."
-    ],
-    "specs_table": [
-      {
-        "label": "Offense / Violation",
-        "val": "Unauthorized Tint / Sunfilm & VLT Infraction"
-      },
-      {
-        "label": "Governing Section",
-        "val": "Section 177 / 190(2) & Rule 100 CMVR"
-      },
-      {
-        "label": "Fine Amount (First)",
-        "val": "Rs 1,000 + Removal on spot"
-      },
-      {
-        "label": "Fine Amount (Repeat)",
-        "val": "Rs 2,000 to Rs 5,000 + Possible RC suspension"
-      },
-      {
-        "label": "Dispute Portal",
-        "val": "echallan.parivahan.gov.in (Virtual Courts)"
-      }
-    ],
-    "bullet_points": [
-      "GaadiWaadi - Genesis planning to enter India sometime in 2027 and could launch its new flagship sedan in our market in 2028 Five years after introducing the second-generation G90, Genesis has given it a facelift.",
-      "The new model is the Hyundai-owned luxury brand’s full-size sedan rivaling the likes of the Mercedes S-Class and BMW 7 Series.",
-      "Official reporting verified via Gaadiwaadi.com automotive desk.",
-      "Actionable driver advisory and ownership benchmarks outlined below."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "First Clear Look: Upcoming SUV Leaked With Major Design Upgrades ",
-        "badge": "🚨 BREAKING",
-        "text": "Traffic police authorities and Regional Transport Offices (RTOs) across major metropolitan corridors—including Delhi-NCR, Mumbai, ",
-        "image": "https://gaadiwaadi.com/wp-content/uploads/2026/12/Genesis-G90-6.jpg",
-        "alt": "First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside & Out cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Under the amended Motor Vehicles Act, enforcement covers visual light transmission (VLT) standards, unauthorized number plates, speeding, an",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "What many car owners and daily commuters fail to realize is how digital virtual courts process these automated infractions. Traffic police n",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "In comparison to previous manual checkpoints, modern sensor-equipped police squads are utilizing digital Lux light meters directly on vehicl",
-        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "To protect yourself from hefty fines and vehicle impoundment, motorists are strongly advised to keep their RC, Insurance, and PUC certificat",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 420
-  },
-  {
-    "id": "art_1796971799_4",
-    "slug": "toyota-innova-hycross-gx-hybrid-facelift-detailed-walkaround",
-    "category": "car-hacks",
-    "category_name": "Car Hacks & Secrets",
-    "category_color": "#8b5cf6",
-    "category_gradient": "linear-gradient(135deg, #8b5cf6, #3b82f6)",
-    "category_icon": "💡",
-    "source": "Cartoq.com",
-    "raw_title": "Toyota Innova HyCross GX Hybrid Facelift Detailed Walkaround",
-    "title": "First Clear Look: Toyota Leaked With Major Design Upgrades Inside & Out",
-    "raw_summary": "The facelifted Toyota Innova HyCross now offers a strong hybrid powertrain from the GX variant at Rs 23.99 lakh, saving buyers about Rs 4 lakh over the VX Hybrid.",
-    "summary": "The facelifted Toyota Innova HyCross now offers a strong hybrid powertrain from the GX variant at Rs 23.99 lakh, saving buyers about Rs 4 lakh over the VX Hybrid.",
-    "image_url": "https://cdn.cartoq.com/photos/toyota_innova_hycross_facelift_gx_video_walkaround_1ad9a472ff.webp",
-    "original_url": "https://www.cartoq.com/car-news/toyota-innova-hycross-gx-hybrid-facelift-walkaround/",
-    "published_at": "2026-12-11T02:45:00+00:00",
-    "time_ago": "4h ago",
-    "reading_time": "3 min read",
-    "article_paragraphs": [
-      "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling winter fog. As highlighted in recent automotive maintenance findings published via Cartoq.com, simple preventative maintenance hacks can save car owners thousands of rupees in avoidable dealership detailing and workshop service bills.",
-      "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the cabin hits cold windshield glass, water vapor instantly condenses into a blinding layer of fog. Most drivers make the critical mistake of turning on the heater with air recirculation enabled, which merely traps humid cabin air and worsens visibility within seconds.",
-      "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and switch the air intake selector from 'Recirculation' to 'Fresh Air' mode while pointing the airflow louvers toward the windshield defogger vents. The air conditioning compressor acts as a powerful dehumidifier, stripping moisture from incoming ambient air and clearing the glass almost immediately.",
-      "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet shoes tracking mud and water into the footwell inevitably saturate the factory floor carpet, leading to foul mildew smells, mold growth, and underbody floorboard corrosion. The porous newspaper pulp absorbs standing moisture before it seeps into the acoustic insulation foam.",
-      "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector moisture faults, and maintain factory-fresh interior air quality without spending Rs 2,500 to Rs 5,000 on unnecessary dealership AC foam treatments or interior dry-cleaning packages."
-    ],
-    "specs_table": [
-      {
-        "label": "Maintenance Focus",
-        "val": "Windshield Defogging & Cabin Moisture Prevention"
-      },
-      {
-        "label": "The 10-Second Fix",
-        "val": "AC ON + Fresh Air Mode + Windshield Vents"
-      },
-      {
-        "label": "Common Mistake",
-        "val": "Recirculation Mode ON with high heater"
-      },
-      {
-        "label": "DIY Cost",
-        "val": "Rs 0 (Newspaper / AC setting adjustment)"
-      },
-      {
-        "label": "Dealership Upsell Saved",
-        "val": "Rs 2,500 to Rs 4,500 (AC Disinfection)"
-      }
-    ],
-    "bullet_points": [
-      "First Clear Look: Toyota Leaked With Major Design Upgrades Inside & Out",
-      "Key ground developments tracked across Indian automotive networks.",
-      "Primary dispatches and data confirmed by Cartoq.com.",
-      "Consumer advisory and regulatory implications active."
-    ],
-    "slides": [
-      {
-        "slide_number": 1,
-        "heading": "First Clear Look: Toyota Leaked With Major Design Upgrades Inside",
-        "badge": "🚨 BREAKING",
-        "text": "Vehicle ownership in India comes with unique weather extremes—from heavy monsoon moisture and intense summer heat to bone-chilling",
-        "image": "https://cdn.cartoq.com/photos/toyota_innova_hycross_facelift_gx_video_walkaround_1ad9a472ff.webp",
-        "alt": "First Clear Look: Toyota Leaked With Major Design Upgrades Inside & Out cover slide"
-      },
-      {
-        "slide_number": 2,
-        "heading": "The Core Reality",
-        "badge": "⚡ GROUND REPORT",
-        "text": "Take the widespread problem of foggy windshields during humid monsoon drives and winter mornings. When warm, moisture-laden air inside the c",
-        "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&h=1920&fit=crop",
-        "alt": "Core development visual"
-      },
-      {
-        "slide_number": 3,
-        "heading": "Numbers & Benchmarks",
-        "badge": "📊 REAL STATS",
-        "text": "The proven 10-second fix is straightforward: turn on your vehicle's air conditioner (AC), adjust temperature to neutral or mild warm, and sw",
-        "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1080&h=1920&fit=crop",
-        "alt": "Key facts visual"
-      },
-      {
-        "slide_number": 4,
-        "heading": "What Dealerships Hide",
-        "badge": "💡 INSIDER TRUTH",
-        "text": "Similarly, keeping dry newspaper sheets beneath your car's rubber or 7D floor mats during damp weather acts as an organic desiccant. Wet sho",
-        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1080&h=1920&fit=crop",
-        "alt": "Insider truth visual"
-      },
-      {
-        "slide_number": 5,
-        "heading": "Segment Showdown",
-        "badge": "🚙 RIVAL MATRIX",
-        "text": "Comparing primary competitors in India: how this matches up against segment kings.",
-        "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=1080&h=1920&fit=crop",
-        "alt": "Comparison visual"
-      },
-      {
-        "slide_number": 6,
-        "heading": "Buyer / Driver Verdict",
-        "badge": "🎯 EXPERT ADVICE",
-        "text": "By executing these simple, practical DIY techniques, motorists can prolong the life of their cabin air filters, prevent electrical connector",
-        "image": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=1080&h=1920&fit=crop",
-        "alt": "Verdict visual"
-      }
-    ],
-    "ai_generated": false,
-    "word_count": 309
   }
 ]

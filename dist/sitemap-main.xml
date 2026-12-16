@@ -3,39 +3,139 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-16T01:56:23Z</lastmod>
+    <lastmod>2026-12-16T04:30:55Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-16T01:56:23Z</lastmod>
+    <lastmod>2026-12-16T04:30:55Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-16T01:56:23Z</lastmod>
+    <lastmod>2026-12-16T04:30:55Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-16T01:56:23Z</lastmod>
+    <lastmod>2026-12-16T04:30:55Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-16T01:56:23Z</lastmod>
+    <lastmod>2026-12-16T04:30:55Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-16T01:56:23Z</lastmod>
+    <lastmod>2026-12-16T04:30:55Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-seltos-wins-indian-car-of-the-year-2027-icoty-award/</loc>
+    <lastmod>2026-12-16T04:16:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_seltos_india_car_of_the_year_2027_cb72925c72.webp</image:loc>
+      <image:title>Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-seltos-wins-indian-car-of-the-year-2027-icoty-award/</loc>
+    <lastmod>2026-12-16T04:16:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_seltos_india_car_of_the_year_2027_cb72925c72.webp</image:loc>
+      <image:title>Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-december-offers-save-rs-186-lakh-on-the-city-up-to-rs-104-l/</loc>
+    <lastmod>2026-12-16T04:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_december_offers_fdb5ad0e21.webp</image:loc>
+      <image:title>Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-december-offers-save-rs-186-lakh-on-the-city-up-to-rs-104-l/</loc>
+    <lastmod>2026-12-16T04:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_december_offers_fdb5ad0e21.webp</image:loc>
+      <image:title>Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-vision-s-is-it-a-mini-thar-or-mini-scorpio-n/</loc>
+    <lastmod>2026-12-16T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_vision_s_scorpio_n_thar_roxx_featured_5784bb3087.webp</image:loc>
+      <image:title>Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-vision-s-is-it-a-mini-thar-or-mini-scorpio-n/</loc>
+    <lastmod>2026-12-16T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_vision_s_scorpio_n_thar_roxx_featured_5784bb3087.webp</image:loc>
+      <image:title>Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-most-sold-cars-nov-2026-dzire-swift-nexon-punch-scorpio/</loc>
+    <lastmod>2026-12-16T02:30:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2024/11/New-2025-Maruti-Suzuki-Dzire.jpg</image:loc>
+      <image:title>Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scorpio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-most-sold-cars-nov-2026-dzire-swift-nexon-punch-scorpio/</loc>
+    <lastmod>2026-12-16T02:30:03+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2024/11/New-2025-Maruti-Suzuki-Dzire.jpg</image:loc>
+      <image:title>Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scorpio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/i-will-not-allow-driverless-cars-in-india-nitin-gadkari/</loc>
+    <lastmod>2026-12-16T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_self_driving_cars_41de6c86e6.webp</image:loc>
+      <image:title>I Will Not Allow Driverless Cars In India: Nitin Gadkari</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/i-will-not-allow-driverless-cars-in-india-nitin-gadkari/</loc>
+    <lastmod>2026-12-16T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_self_driving_cars_41de6c86e6.webp</image:loc>
+      <image:title>I Will Not Allow Driverless Cars In India: Nitin Gadkari</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/eu-just-unbanned-petrol-and-diesel-cars/</loc>
@@ -2935,106 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/norton_atlas_atlas_gt_spied_b24fb68c3b.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-genesis-g90-facelift-debuts-more-luxury-size-features/</loc>
-    <lastmod>2026-12-11T04:13:46+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-genesis-g90-facelift-debuts-4.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-genesis-g90-facelift-debuts-more-luxury-size-features/</loc>
-    <lastmod>2026-12-11T04:13:46+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-genesis-g90-facelift-debuts-4.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mg-motor-2027-price-hike-up-to-5-announced-hector-windsor-comet/</loc>
-    <lastmod>2026-12-11T03:48:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2025/06/mg-windsor-pro-base-variant-reach-showrooms-new-3.jpg</image:loc>
-      <image:title>MG Motor 2027 Price Hike Up To 5% Announced - Hector, Windsor, Comet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mg-motor-2027-price-hike-up-to-5-announced-hector-windsor-comet/</loc>
-    <lastmod>2026-12-11T03:48:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2025/06/mg-windsor-pro-base-variant-reach-showrooms-new-3.jpg</image:loc>
-      <image:title>MG Motor 2027 Price Hike Up To 5% Announced - Hector, Windsor, Comet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-be-07-7-seat-electric-suv-launch-timeline-revealed/</loc>
-    <lastmod>2026-12-11T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_be07_launch_timeline_revealed_450c828622.webp</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-be-07-7-seat-electric-suv-launch-timeline-revealed/</loc>
-    <lastmod>2026-12-11T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_be07_launch_timeline_revealed_450c828622.webp</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-genesis-g90-facelift-revealed-with-notable-changes/</loc>
-    <lastmod>2026-12-11T02:49:21+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Genesis-G90-6.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-genesis-g90-facelift-revealed-with-notable-changes/</loc>
-    <lastmod>2026-12-11T02:49:21+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Genesis-G90-6.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/toyota-innova-hycross-gx-hybrid-facelift-detailed-walkaround/</loc>
-    <lastmod>2026-12-11T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_innova_hycross_facelift_gx_video_walkaround_1ad9a472ff.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/toyota-innova-hycross-gx-hybrid-facelift-detailed-walkaround/</loc>
-    <lastmod>2026-12-11T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/toyota_innova_hycross_facelift_gx_video_walkaround_1ad9a472ff.webp</image:loc>
-      <image:title>First Clear Look: Toyota Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
