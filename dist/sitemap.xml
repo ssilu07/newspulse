@@ -3,39 +3,219 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-17T08:40:22Z</lastmod>
+    <lastmod>2026-12-17T12:25:47Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-17T08:40:22Z</lastmod>
+    <lastmod>2026-12-17T12:25:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-17T08:40:22Z</lastmod>
+    <lastmod>2026-12-17T12:25:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-17T08:40:22Z</lastmod>
+    <lastmod>2026-12-17T12:25:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-17T08:40:22Z</lastmod>
+    <lastmod>2026-12-17T12:25:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-17T08:40:22Z</lastmod>
+    <lastmod>2026-12-17T12:25:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/india-effect-suzuki-all-set-to-overtake-ford/</loc>
+    <lastmod>2026-12-17T12:05:17+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/suzuki_to_beat_ford_in_global_sales_5ca579532c.webp</image:loc>
+      <image:title>India Effect: Suzuki All Set To Overtake Ford</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/india-effect-suzuki-all-set-to-overtake-ford/</loc>
+    <lastmod>2026-12-17T12:05:17+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/suzuki_to_beat_ford_in_global_sales_5ca579532c.webp</image:loc>
+      <image:title>India Effect: Suzuki All Set To Overtake Ford</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/5-upcoming-suvs-in-india-worth-waiting-for-in-2027/</loc>
+    <lastmod>2026-12-17T11:30:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/renault-bridger-9.jpg</image:loc>
+      <image:title>5+ Upcoming SUVs In India Worth Waiting For In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/5-upcoming-suvs-in-india-worth-waiting-for-in-2027/</loc>
+    <lastmod>2026-12-17T11:30:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/renault-bridger-9.jpg</image:loc>
+      <image:title>5+ Upcoming SUVs In India Worth Waiting For In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mgs-toyota-innova-hycross-challenger-launching-soon-with-both-phe/</loc>
+    <lastmod>2026-12-17T11:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_toyota_hycross_rival_coming_to_india_wuling_730_2742674ade.webp</image:loc>
+      <image:title>MG&#x27;s Toyota Innova Hycross Challenger Launching Soon With Both PHEV And EV Options</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mgs-toyota-innova-hycross-challenger-launching-soon-with-both-phe/</loc>
+    <lastmod>2026-12-17T11:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mg_toyota_hycross_rival_coming_to_india_wuling_730_2742674ade.webp</image:loc>
+      <image:title>MG&#x27;s Toyota Innova Hycross Challenger Launching Soon With Both PHEV And EV Options</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-motorcycles-nov-2026-splendor-shine-pulsar-deluxe-apache-c/</loc>
+    <lastmod>2026-12-17T10:35:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2025/06/2025-tvs-apache-rtr-200-4v-launch-price.jpg</image:loc>
+      <image:title>Top 10 Motorcycles Nov 2026 - Splendor, Shine, Pulsar, Deluxe, Apache, Classic, Unicorn</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-motorcycles-nov-2026-splendor-shine-pulsar-deluxe-apache-c/</loc>
+    <lastmod>2026-12-17T10:35:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2025/06/2025-tvs-apache-rtr-200-4v-launch-price.jpg</image:loc>
+      <image:title>Top 10 Motorcycles Nov 2026 - Splendor, Shine, Pulsar, Deluxe, Apache, Classic, Unicorn</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-cars-price-hike-in-january-2027/</loc>
+    <lastmod>2026-12-17T10:10:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/new-honda-elevate-cvt-base-vase-variant-walkaround-3.jpg</image:loc>
+      <image:title>Honda Cars Price Hike In January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-cars-price-hike-in-january-2027/</loc>
+    <lastmod>2026-12-17T10:10:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/new-honda-elevate-cvt-base-vase-variant-walkaround-3.jpg</image:loc>
+      <image:title>Honda Cars Price Hike In January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-qc3-e-scooter-could-become-a-hit-when-activa-e-and-qc1-did-/</loc>
+    <lastmod>2026-12-17T10:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_qc3_why_it_will_work_29cd075501.webp</image:loc>
+      <image:title>Honda QC3 e-Scooter Could Become A Hit When Activa e And QC1 Did Not: Here&#x27;s Why</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-qc3-e-scooter-could-become-a-hit-when-activa-e-and-qc1-did-/</loc>
+    <lastmod>2026-12-17T10:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_qc3_why_it_will_work_29cd075501.webp</image:loc>
+      <image:title>Honda QC3 e-Scooter Could Become A Hit When Activa e And QC1 Did Not: Here&#x27;s Why</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2027-yamaha-mt-15-facelift-showcased-to-dealers-launch-soon/</loc>
+    <lastmod>2026-12-17T10:03:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/new-yamaha-mt-125-facelift-debuts.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/2027-yamaha-mt-15-facelift-showcased-to-dealers-launch-soon/</loc>
+    <lastmod>2026-12-17T10:03:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/new-yamaha-mt-125-facelift-debuts.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/all-new-maruti-suzuki-y43-small-suv-spied-testing-launch-soon/</loc>
+    <lastmod>2026-12-17T09:57:27+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/maruti-suzuki-y43-front-spy.jpg</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/all-new-maruti-suzuki-y43-small-suv-spied-testing-launch-soon/</loc>
+    <lastmod>2026-12-17T09:57:27+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/maruti-suzuki-y43-front-spy.jpg</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/stellantis-delays-supplier-payments-to-conserve-cash/</loc>
+    <lastmod>2026-12-17T09:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/stellantis_delaying_supplier_payments_de96f013c6.webp</image:loc>
+      <image:title>Stellantis Delays Supplier Payments To Conserve Cash</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/stellantis-delays-supplier-payments-to-conserve-cash/</loc>
+    <lastmod>2026-12-17T09:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/stellantis_delaying_supplier_payments_de96f013c6.webp</image:loc>
+      <image:title>Stellantis Delays Supplier Payments To Conserve Cash</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/why-maruti-suzuki-toyotas-hybrid-bet-makes-more-sense-now/</loc>
@@ -255,6 +435,26 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/maruti_y43_suv_spied_17261f2179.webp</image:loc>
       <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-announces-a-price-hike-of-up-to-rs-30000/</loc>
+    <lastmod>2026-12-17T04:30:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/Maruti-Victoris-11.jpg</image:loc>
+      <image:title>Price Hike Alert: Maruti Suzuki Announces A Becomes More Expensive Starting This Month</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-suzuki-announces-a-price-hike-of-up-to-rs-30000/</loc>
+    <lastmod>2026-12-17T04:30:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/Maruti-Victoris-11.jpg</image:loc>
+      <image:title>Price Hike Alert: Maruti Suzuki Announces A Becomes More Expensive Starting This Month</image:title>
     </image:image>
   </url>
   <url>
@@ -2835,206 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/big_alloy_wheels_equals_big_future_problems_featured_b0b37c73d2.webp</image:loc>
       <image:title>Big Alloy Wheels Make SUVs Look Better But They Come With Big Hidden Costs: We Explain</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-upcoming-tata-cars-to-watch-out-for/</loc>
-    <lastmod>2026-12-13T04:28:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/Tata-Safari-EV-Rendering-1.jpg</image:loc>
-      <image:title>3 Upcoming Tata Cars To Watch Out For</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-upcoming-tata-cars-to-watch-out-for/</loc>
-    <lastmod>2026-12-13T04:28:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/Tata-Safari-EV-Rendering-1.jpg</image:loc>
-      <image:title>3 Upcoming Tata Cars To Watch Out For</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/your-car-can-sound-like-a-sportscar-without-any-cop-ever-busting-/</loc>
-    <lastmod>2026-12-13T03:17:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Sportscar_Sound_But_Zero_Cop_Trouble_Thor_Electronic_Exhaust_Featured_6f13db80a5.webp</image:loc>
-      <image:title>Your Car Can Sound Like A Sportscar Without Any Cop Ever Busting You: Here&#x27;s How [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/your-car-can-sound-like-a-sportscar-without-any-cop-ever-busting-/</loc>
-    <lastmod>2026-12-13T03:17:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Sportscar_Sound_But_Zero_Cop_Trouble_Thor_Electronic_Exhaust_Featured_6f13db80a5.webp</image:loc>
-      <image:title>Your Car Can Sound Like A Sportscar Without Any Cop Ever Busting You: Here&#x27;s How [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-mahindra-suvs-launching-in-2027-be07-to-scorpio-lifestyler/</loc>
-    <lastmod>2026-12-13T02:41:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_mahindra_suvs_launching_in_2027_featured_d1f323679d.webp</image:loc>
-      <image:title>5 New Mahindra SUVs Launching In 2027: BE07 To Scorpio Lifestyler</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-new-mahindra-suvs-launching-in-2027-be07-to-scorpio-lifestyler/</loc>
-    <lastmod>2026-12-13T02:41:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_mahindra_suvs_launching_in_2027_featured_d1f323679d.webp</image:loc>
-      <image:title>5 New Mahindra SUVs Launching In 2027: BE07 To Scorpio Lifestyler</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/all-car-launches-of-the-past-6-months-and-how-theyre-doing-from-m/</loc>
-    <lastmod>2026-12-13T02:12:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/cars_launched_in_the_past_6_months_report_card_featured_daebe102e7.webp</image:loc>
-      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/all-car-launches-of-the-past-6-months-and-how-theyre-doing-from-m/</loc>
-    <lastmod>2026-12-13T02:12:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/cars_launched_in_the_past_6_months_report_card_featured_daebe102e7.webp</image:loc>
-      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-new-hatchbacks-launching-in-2027-facelifted-wagonr-to-new-i10/</loc>
-    <lastmod>2026-12-13T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_new_hatchbacks_of_2027_featured_e92867f593.webp</image:loc>
-      <image:title>4 New Hatchbacks Launching In 2027: Facelifted WagonR To New i10</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/4-new-hatchbacks-launching-in-2027-facelifted-wagonr-to-new-i10/</loc>
-    <lastmod>2026-12-13T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_new_hatchbacks_of_2027_featured_e92867f593.webp</image:loc>
-      <image:title>4 New Hatchbacks Launching In 2027: Facelifted WagonR To New i10</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/10-new-maruti-and-toyota-suvs-for-india-next-generation-toyota-fo/</loc>
-    <lastmod>2026-12-13T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/10_upcoming_maruti_toyota_suvs_9167f7052f.webp</image:loc>
-      <image:title>10 New Maruti And Toyota SUVs For India: Next-Generation Toyota Fortuner To New Maruti Fronx</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/10-new-maruti-and-toyota-suvs-for-india-next-generation-toyota-fo/</loc>
-    <lastmod>2026-12-13T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/10_upcoming_maruti_toyota_suvs_9167f7052f.webp</image:loc>
-      <image:title>10 New Maruti And Toyota SUVs For India: Next-Generation Toyota Fortuner To New Maruti Fronx</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/motovolt-urbn-x-e-bike-new-tvc-released/</loc>
-    <lastmod>2026-12-12T15:39:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbnx_electric_bike_tvc_featured_e85f4962d2.webp</image:loc>
-      <image:title>Motovolt URBN X E-Bike: New TVC Released</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/motovolt-urbn-x-e-bike-new-tvc-released/</loc>
-    <lastmod>2026-12-12T15:39:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/motovolt_urbnx_electric_bike_tvc_featured_e85f4962d2.webp</image:loc>
-      <image:title>Motovolt URBN X E-Bike: New TVC Released</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/men-in-land-rover-defender-attack-maruti-brezza-driver-for-not-gi/</loc>
-    <lastmod>2026-12-12T13:40:35+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/noida_road_rage_land_rover_defender_maruti_brezza_featured_aed7fed350.webp</image:loc>
-      <image:title>Men In Land Rover Defender Attack Maruti Brezza Driver For Not Giving Space To Overtake, Arrested! [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/men-in-land-rover-defender-attack-maruti-brezza-driver-for-not-gi/</loc>
-    <lastmod>2026-12-12T13:40:35+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/noida_road_rage_land_rover_defender_maruti_brezza_featured_aed7fed350.webp</image:loc>
-      <image:title>Men In Land Rover Defender Attack Maruti Brezza Driver For Not Giving Space To Overtake, Arrested! [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/renault-nissan-sales-breakup-nov-2026-duster-double-tekton-new-lo/</loc>
-    <lastmod>2026-12-12T11:50:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/renault-duster-hybrid-launch-price-5.jpg</image:loc>
-      <image:title>Renault, Nissan Sales Breakup Nov 2026 - Duster Double, Tekton New Low</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/renault-nissan-sales-breakup-nov-2026-duster-double-tekton-new-lo/</loc>
-    <lastmod>2026-12-12T11:50:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/renault-duster-hybrid-launch-price-5.jpg</image:loc>
-      <image:title>Renault, Nissan Sales Breakup Nov 2026 - Duster Double, Tekton New Low</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/how-mahindra-beat-bmw-xev-9e-stiluxe-offers-more-power-space-feat/</loc>
-    <lastmod>2026-12-12T11:24:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/how_mahindra_beat_bmw_in_electric_cars_featured_b3044540fe.webp</image:loc>
-      <image:title>The Truth Revealed: How Mahindra Beat BMW: XEV 9e Stiluxe Offers More Power, Space &amp; Features Than iX1 LWB For 24 Lakh Less</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/how-mahindra-beat-bmw-xev-9e-stiluxe-offers-more-power-space-feat/</loc>
-    <lastmod>2026-12-12T11:24:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/how_mahindra_beat_bmw_in_electric_cars_featured_b3044540fe.webp</image:loc>
-      <image:title>The Truth Revealed: How Mahindra Beat BMW: XEV 9e Stiluxe Offers More Power, Space &amp; Features Than iX1 LWB For 24 Lakh Less</image:title>
     </image:image>
   </url>
 </urlset>
