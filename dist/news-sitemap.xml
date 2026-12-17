@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/yamaha-mt-15-facelift-to-launch-in-2027-with-a-new-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:05:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/yamaha_mt15_facelift_coming_in_2027_bd3fbdd284.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-scooters-nov-2026-activa-jupiter-access-chetak-iqube-ntorq/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:17:54+00:00</news:publication_date>
+      <news:title>Top 10 Scooters Nov 2026 - Activa, Jupiter, Access, Chetak, iQube, Ntorq, Burgman</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/new-honda-activa-scooter-sales.jpg</image:loc>
+      <image:title>Top 10 Scooters Nov 2026 - Activa, Jupiter, Access, Chetak, iQube, Ntorq, Burgman</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/small-cars-beat-compact-suvs-in-november-sales/</loc>
     <news:news>
       <news:publication>
@@ -45,6 +75,21 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/india_eur_fta_to_make_german_cars_cheaper_e8335c95db.webp</image:loc>
       <image:title>India-EU Free Trade Agreement (FTA) To Make Some Mercedes, BMW And Audi Cars Cheaper</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-motors-january-2027-price-hike-up-to-rs-35000-more/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:32:44+00:00</news:publication_date>
+      <news:title>Price Hike Alert: Tata Motors January 2027 Becomes More Expensive Starting This Month</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/new-tata-aeris-review7.jpeg</image:loc>
+      <image:title>Price Hike Alert: Tata Motors January 2027 Becomes More Expensive Starting This Month</image:title>
     </image:image>
   </url>
   <url>
@@ -945,51 +990,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/2_upcoming_tata_electric_suvs_in_2_montgs_bc63a8e3ef.webp</image:loc>
       <image:title>2 New Tata Electric SUVs In The Next 2 Months: Details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bmw-to-launch-alpina-luxury-brand-in-january-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:42:00+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/bmw_alpina_india_launch_confirmed_66dd472f9c.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/stellantis-stopping-production-at-multiple-factories-reason-poor-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:25:00+00:00</news:publication_date>
-      <news:title>Stellantis Stopping Production At Multiple Factories: Reason? Poor Sales</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/stellantis_stops_production_at_9_factories_7fb76f5e7c.webp</image:loc>
-      <image:title>Stellantis Stopping Production At Multiple Factories: Reason? Poor Sales</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/this-indian-state-wants-to-make-used-cars-costlier-through-green-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T16:05:00+00:00</news:publication_date>
-      <news:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/assam_green_tax_used_cars_4fb2330425.webp</image:loc>
-      <image:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</image:title>
     </image:image>
   </url>
 </urlset>
