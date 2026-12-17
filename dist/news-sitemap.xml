@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/small-cars-beat-compact-suvs-in-november-sales/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:05:00+00:00</news:publication_date>
+      <news:title>Small Cars Beat Compact SUVs In November Sales</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/small_cars_outsell_compact_suvs_ab42806f2a.webp</image:loc>
+      <image:title>Small Cars Beat Compact SUVs In November Sales</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/this-indian-state-just-banned-physical-driving-licenses/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:11:50+00:00</news:publication_date>
+      <news:title>This Indian State Just Banned Physical Driving Licenses</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tamil_nadu_bans_physical_driving_license_rc_ca2a9fa0c5.webp</image:loc>
+      <image:title>This Indian State Just Banned Physical Driving Licenses</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/india-eu-free-trade-agreement-fta-to-make-some-mercedes-bmw-and-a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:05:00+00:00</news:publication_date>
+      <news:title>India-EU Free Trade Agreement (FTA) To Make Some Mercedes, BMW And Audi Cars Cheaper</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/india_eur_fta_to_make_german_cars_cheaper_e8335c95db.webp</image:loc>
+      <image:title>India-EU Free Trade Agreement (FTA) To Make Some Mercedes, BMW And Audi Cars Cheaper</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/india-effect-suzuki-all-set-to-overtake-ford/</loc>
     <news:news>
       <news:publication>
@@ -945,111 +990,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/assam_green_tax_used_cars_4fb2330425.webp</image:loc>
       <image:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-pushed-out-of-top-10-selling-cars-in-november/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:45:00+00:00</news:publication_date>
-      <news:title>Hyundai Pushed Out of Top 10 Selling Cars In November</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_not_in_top_10_best_selling_cars_d212ee520e.webp</image:loc>
-      <image:title>Hyundai Pushed Out of Top 10 Selling Cars In November</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-10-two-wheelers-nov-2026-splendor-activa-shine-jupiter-pulsar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:40:06+00:00</news:publication_date>
-      <news:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/hero-splendor-flex-fuel-discount-offer-3.jpeg</image:loc>
-      <image:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/government-messed-up-e20-petrol-rollout-ethanol-makers-associatio/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:06:36+00:00</news:publication_date>
-      <news:title>Government Messed Up E20 Petrol Rollout: Ethanol Makers Association</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ethanol_makers_about_e20_rollout_41da377a2e.webp</image:loc>
-      <image:title>Government Messed Up E20 Petrol Rollout: Ethanol Makers Association</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/harley-davidsons-livewire-electric-bike-brand-now-bankrupt/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:25:00+00:00</news:publication_date>
-      <news:title>Harley Davidson&#x27;s LiveWire Electric Bike Brand Now Bankrupt</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/harley_davidson_livewire_ev_business_bankrupt_f16c83fc39.webp</image:loc>
-      <image:title>Harley Davidson&#x27;s LiveWire Electric Bike Brand Now Bankrupt</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/strange-but-true-evs-are-making-service-centers-more-money-than-i/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:05:00+00:00</news:publication_date>
-      <news:title>Strange But True: EVs Are Making Service Centers More Money Than ICE Cars, Says Top Dealer</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/top_dealer_about_ev_service_centre_revenue_ca7db5803d.webp</image:loc>
-      <image:title>Strange But True: EVs Are Making Service Centers More Money Than ICE Cars, Says Top Dealer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/nissan-skyline-globally-debuts-3l-twin-turbo-v6-manual-rwd/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:46:08+00:00</news:publication_date>
-      <news:title>Nissan Skyline Globally Debuts - 3L Twin-Turbo V6, Manual, RWD</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-nissan-skyline-sedan-debuts-4.jpg</image:loc>
-      <image:title>Nissan Skyline Globally Debuts - 3L Twin-Turbo V6, Manual, RWD</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/government-proposes-mandatory-abs-for-all-two-wheelers-from-april/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:34:59+00:00</news:publication_date>
-      <news:title>Government Proposes Mandatory ABS For All Two-Wheelers From April 2028</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/TVS-Jupiter-125-ABS-1.jpeg</image:loc>
-      <image:title>Government Proposes Mandatory ABS For All Two-Wheelers From April 2028</image:title>
     </image:image>
   </url>
 </urlset>

@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-17T12:25:47Z</lastmod>
+    <lastmod>2026-12-17T15:57:53Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-17T12:25:47Z</lastmod>
+    <lastmod>2026-12-17T15:57:53Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-17T12:25:47Z</lastmod>
+    <lastmod>2026-12-17T15:57:53Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-17T12:25:47Z</lastmod>
+    <lastmod>2026-12-17T15:57:53Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-17T12:25:47Z</lastmod>
+    <lastmod>2026-12-17T15:57:53Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-17T12:25:47Z</lastmod>
+    <lastmod>2026-12-17T15:57:53Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/small-cars-beat-compact-suvs-in-november-sales/</loc>
+    <lastmod>2026-12-17T15:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/small_cars_outsell_compact_suvs_ab42806f2a.webp</image:loc>
+      <image:title>Small Cars Beat Compact SUVs In November Sales</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/small-cars-beat-compact-suvs-in-november-sales/</loc>
+    <lastmod>2026-12-17T15:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/small_cars_outsell_compact_suvs_ab42806f2a.webp</image:loc>
+      <image:title>Small Cars Beat Compact SUVs In November Sales</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/this-indian-state-just-banned-physical-driving-licenses/</loc>
+    <lastmod>2026-12-17T14:11:50+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tamil_nadu_bans_physical_driving_license_rc_ca2a9fa0c5.webp</image:loc>
+      <image:title>This Indian State Just Banned Physical Driving Licenses</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/this-indian-state-just-banned-physical-driving-licenses/</loc>
+    <lastmod>2026-12-17T14:11:50+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tamil_nadu_bans_physical_driving_license_rc_ca2a9fa0c5.webp</image:loc>
+      <image:title>This Indian State Just Banned Physical Driving Licenses</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/india-eu-free-trade-agreement-fta-to-make-some-mercedes-bmw-and-a/</loc>
+    <lastmod>2026-12-17T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/india_eur_fta_to_make_german_cars_cheaper_e8335c95db.webp</image:loc>
+      <image:title>India-EU Free Trade Agreement (FTA) To Make Some Mercedes, BMW And Audi Cars Cheaper</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/india-eu-free-trade-agreement-fta-to-make-some-mercedes-bmw-and-a/</loc>
+    <lastmod>2026-12-17T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/india_eur_fta_to_make_german_cars_cheaper_e8335c95db.webp</image:loc>
+      <image:title>India-EU Free Trade Agreement (FTA) To Make Some Mercedes, BMW And Audi Cars Cheaper</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/india-effect-suzuki-all-set-to-overtake-ford/</loc>
@@ -2975,66 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/kia_syros_ev_sales_surge_featured_98db1707b1.webp</image:loc>
       <image:title>Electric Effect: Kia Syros Sales Show Nearly 400% Improvement Thanks To Syros EV</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/sajjan-jindal-explains-how-jsw-motors-was-born-my-cousin-and-me-b/</loc>
-    <lastmod>2026-12-13T05:44:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_chairman_sajjan_jindal_car_building_kid_featured_b1b9c5814f.webp</image:loc>
-      <image:title>Sajjan Jindal Explains How JSW Motors Was Born: My Cousin And Me Built A Car As Teenagers [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/sajjan-jindal-explains-how-jsw-motors-was-born-my-cousin-and-me-b/</loc>
-    <lastmod>2026-12-13T05:44:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_chairman_sajjan_jindal_car_building_kid_featured_b1b9c5814f.webp</image:loc>
-      <image:title>Sajjan Jindal Explains How JSW Motors Was Born: My Cousin And Me Built A Car As Teenagers [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-sales-analysis-nov-2026-seltos-sonet-syros-sorento-carens/</loc>
-    <lastmod>2026-12-13T05:30:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/New-Kia-Seltos-10.jpg</image:loc>
-      <image:title>Kia Sales Analysis Nov 2026 - Seltos, Sonet, Syros, Sorento, Carens</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-sales-analysis-nov-2026-seltos-sonet-syros-sorento-carens/</loc>
-    <lastmod>2026-12-13T05:30:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/04/New-Kia-Seltos-10.jpg</image:loc>
-      <image:title>Kia Sales Analysis Nov 2026 - Seltos, Sonet, Syros, Sorento, Carens</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/big-alloy-wheels-make-suvs-look-better-but-they-come-with-big-hid/</loc>
-    <lastmod>2026-12-13T05:07:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/big_alloy_wheels_equals_big_future_problems_featured_b0b37c73d2.webp</image:loc>
-      <image:title>Big Alloy Wheels Make SUVs Look Better But They Come With Big Hidden Costs: We Explain</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/big-alloy-wheels-make-suvs-look-better-but-they-come-with-big-hid/</loc>
-    <lastmod>2026-12-13T05:07:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/big_alloy_wheels_equals_big_future_problems_featured_b0b37c73d2.webp</image:loc>
-      <image:title>Big Alloy Wheels Make SUVs Look Better But They Come With Big Hidden Costs: We Explain</image:title>
     </image:image>
   </url>
 </urlset>
