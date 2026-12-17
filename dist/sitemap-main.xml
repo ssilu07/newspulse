@@ -3,39 +3,279 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-17T02:50:10Z</lastmod>
+    <lastmod>2026-12-17T08:40:22Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-17T02:50:10Z</lastmod>
+    <lastmod>2026-12-17T08:40:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-17T02:50:10Z</lastmod>
+    <lastmod>2026-12-17T08:40:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-17T02:50:10Z</lastmod>
+    <lastmod>2026-12-17T08:40:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-17T02:50:10Z</lastmod>
+    <lastmod>2026-12-17T08:40:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-17T02:50:10Z</lastmod>
+    <lastmod>2026-12-17T08:40:22Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/why-maruti-suzuki-toyotas-hybrid-bet-makes-more-sense-now/</loc>
+    <lastmod>2026-12-17T08:30:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2023/09/Toyota-Fortuner-Hilux-Mild-Hybrid-Diesel-Engine.jpg</image:loc>
+      <image:title>The Hidden Reason Why Maruti Suzuki &amp; Toyota&#x27;s Hybrid Bet Makes More Sense Now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/why-maruti-suzuki-toyotas-hybrid-bet-makes-more-sense-now/</loc>
+    <lastmod>2026-12-17T08:30:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2023/09/Toyota-Fortuner-Hilux-Mild-Hybrid-Diesel-Engine.jpg</image:loc>
+      <image:title>The Hidden Reason Why Maruti Suzuki &amp; Toyota&#x27;s Hybrid Bet Makes More Sense Now</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-bayon-owner-explains-why-bayon-is-better-than-venue-and-c/</loc>
+    <lastmod>2026-12-17T08:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_bayon_ownership_review_6548759f6a.webp</image:loc>
+      <image:title>Hyundai Bayon Owner Explains Why Bayon Is Better Than Venue And Creta</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-bayon-owner-explains-why-bayon-is-better-than-venue-and-c/</loc>
+    <lastmod>2026-12-17T08:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_bayon_ownership_review_6548759f6a.webp</image:loc>
+      <image:title>Hyundai Bayon Owner Explains Why Bayon Is Better Than Venue And Creta</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/skoda-epiq-scores-5-star-euro-ncap-safety-rating/</loc>
+    <lastmod>2026-12-17T07:31:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Skoda-Epiq-5-Stars-1.jpeg</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/skoda-epiq-scores-5-star-euro-ncap-safety-rating/</loc>
+    <lastmod>2026-12-17T07:31:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Skoda-Epiq-5-Stars-1.jpeg</image:loc>
+      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/its-official-us-senate-bans-chinese-cars-for-15-years/</loc>
+    <lastmod>2026-12-17T07:10:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/us_bans_chinese_cars_15_years_dc2806f225.webp</image:loc>
+      <image:title>It&#x27;s Official: US Senate Bans Chinese Cars For 15 Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/its-official-us-senate-bans-chinese-cars-for-15-years/</loc>
+    <lastmod>2026-12-17T07:10:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/us_bans_chinese_cars_15_years_dc2806f225.webp</image:loc>
+      <image:title>It&#x27;s Official: US Senate Bans Chinese Cars For 15 Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-bayon-gets-nearly-rs-2-lakh-dealer-offer-should-you-choos/</loc>
+    <lastmod>2026-12-17T07:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/discounted_bayon_or_creta_or_venue_which_one_makes_more_sense_dbbee82458.webp</image:loc>
+      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Creta - Variant-Wise Offers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-bayon-gets-nearly-rs-2-lakh-dealer-offer-should-you-choos/</loc>
+    <lastmod>2026-12-17T07:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/discounted_bayon_or_creta_or_venue_which_one_makes_more_sense_dbbee82458.webp</image:loc>
+      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Creta - Variant-Wise Offers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-10-car-exporters-nov-2026-maruti-hyundai-nissan-vw-kia-honda/</loc>
+    <lastmod>2026-12-17T07:00:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/01/maruti-suzuki-jimny-5-door-export-japan.jpg</image:loc>
+      <image:title>Top 10 Car Exporters Nov 2026 - Maruti, Hyundai, Nissan, VW, Kia, Honda</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-10-car-exporters-nov-2026-maruti-hyundai-nissan-vw-kia-honda/</loc>
+    <lastmod>2026-12-17T07:00:19+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/01/maruti-suzuki-jimny-5-door-export-japan.jpg</image:loc>
+      <image:title>Top 10 Car Exporters Nov 2026 - Maruti, Hyundai, Nissan, VW, Kia, Honda</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/50-minute-services-ai-repairs-how-tata-motors-plans-to-improve-it/</loc>
+    <lastmod>2026-12-17T06:22:25+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_motors_service_improvement_plan_project_delight_410b7624fe.webp</image:loc>
+      <image:title>50-Minute Services &amp; AI Repairs: How Tata Motors Plans To Improve Its Ownership Experience</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/50-minute-services-ai-repairs-how-tata-motors-plans-to-improve-it/</loc>
+    <lastmod>2026-12-17T06:22:25+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_motors_service_improvement_plan_project_delight_410b7624fe.webp</image:loc>
+      <image:title>50-Minute Services &amp; AI Repairs: How Tata Motors Plans To Improve Its Ownership Experience</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/nissan-patrol-india-bookings-to-open-in-january-2027/</loc>
+    <lastmod>2026-12-17T06:05:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2027-Nissan-Patrol-India-Launch-4.jpeg</image:loc>
+      <image:title>Nissan Patrol India Bookings To Open In January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/nissan-patrol-india-bookings-to-open-in-january-2027/</loc>
+    <lastmod>2026-12-17T06:05:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/2027-Nissan-Patrol-India-Launch-4.jpeg</image:loc>
+      <image:title>Nissan Patrol India Bookings To Open In January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-to-invest-rs-4000-cr-in-new-sanand-plant-new-cars-incoming/</loc>
+    <lastmod>2026-12-17T05:30:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Tata_Sierra_Rugged_SUV_Scrarlet_Front_1400x800.jpg</image:loc>
+      <image:title>Tata To Invest Rs. 4,000 Cr In New Sanand Plant</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-to-invest-rs-4000-cr-in-new-sanand-plant-new-cars-incoming/</loc>
+    <lastmod>2026-12-17T05:30:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Tata_Sierra_Rugged_SUV_Scrarlet_Front_1400x800.jpg</image:loc>
+      <image:title>Tata To Invest Rs. 4,000 Cr In New Sanand Plant</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-qc3-electric-scooter-first-ride-reviews-out-as-scooter-reac/</loc>
+    <lastmod>2026-12-17T05:20:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_qc3_electric_scooter_review_d469a80ddc.webp</image:loc>
+      <image:title>Honda QC3 Electric Scooter: First Ride Reviews Out As Scooter Reaches Dealers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-qc3-electric-scooter-first-ride-reviews-out-as-scooter-reac/</loc>
+    <lastmod>2026-12-17T05:20:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_qc3_electric_scooter_review_d469a80ddc.webp</image:loc>
+      <image:title>Honda QC3 Electric Scooter: First Ride Reviews Out As Scooter Reaches Dealers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-y43-micro-suv-tata-punch-rival-spied-testing/</loc>
+    <lastmod>2026-12-17T05:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/maruti_y43_suv_spied_17261f2179.webp</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-y43-micro-suv-tata-punch-rival-spied-testing/</loc>
+    <lastmod>2026-12-17T05:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/maruti_y43_suv_spied_17261f2179.webp</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/gadkari-barrier-free-tolling-will-add-rs-15000-crore-to-nhai-reve/</loc>
+    <lastmod>2026-12-17T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_barrierless_tolling_08c6609cb5.webp</image:loc>
+      <image:title>Gadkari: Barrier-Free Tolling Will Add Rs 15000 Crore To NHAI Revenue</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/gadkari-barrier-free-tolling-will-add-rs-15000-crore-to-nhai-reve/</loc>
+    <lastmod>2026-12-17T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_barrierless_tolling_08c6609cb5.webp</image:loc>
+      <image:title>Gadkari: Barrier-Free Tolling Will Add Rs 15000 Crore To NHAI Revenue</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/2-new-nissan-suvs-confirmed-for-2027/</loc>
@@ -2795,246 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/how_mahindra_beat_bmw_in_electric_cars_featured_b3044540fe.webp</image:loc>
       <image:title>The Truth Revealed: How Mahindra Beat BMW: XEV 9e Stiluxe Offers More Power, Space &amp; Features Than iX1 LWB For 24 Lakh Less</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/living-with-the-mahindra-xuv-3xo-six-weeks-and-1500-km-later/</loc>
-    <lastmod>2026-12-12T09:52:14+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xuv3xo-review-cover.jpg</image:loc>
-      <image:title>Living With The Mahindra XUV 3XO - Six Weeks And 1,500 Km Later</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/living-with-the-mahindra-xuv-3xo-six-weeks-and-1500-km-later/</loc>
-    <lastmod>2026-12-12T09:52:14+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xuv3xo-review-cover.jpg</image:loc>
-      <image:title>Living With The Mahindra XUV 3XO - Six Weeks And 1,500 Km Later</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-upcoming-jsw-motors-new-energy-cars-confirmed-for-india-chery-q/</loc>
-    <lastmod>2026-12-12T09:02:12+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_upcoming_jsw_cars_india_516f5d1b62.webp</image:loc>
-      <image:title>4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/4-upcoming-jsw-motors-new-energy-cars-confirmed-for-india-chery-q/</loc>
-    <lastmod>2026-12-12T09:02:12+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/4_upcoming_jsw_cars_india_516f5d1b62.webp</image:loc>
-      <image:title>4 Upcoming JSW Motors New Energy Cars Confirmed For India: Chery Q To iCaur V23</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/vw-virtus-facelift-gets-only-camera-based-adas-we-explain/</loc>
-    <lastmod>2026-12-12T08:23:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Volkswagen_Virtus_Facelift_ADAS_Radar_Plus_Camera_System_Featured_aed4f0554f.webp</image:loc>
-      <image:title>New AI Speed Cameras Activated: Rs 2,000+ Challan For These 3 Hidden Violations</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/vw-virtus-facelift-gets-only-camera-based-adas-we-explain/</loc>
-    <lastmod>2026-12-12T08:23:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Volkswagen_Virtus_Facelift_ADAS_Radar_Plus_Camera_System_Featured_aed4f0554f.webp</image:loc>
-      <image:title>New AI Speed Cameras Activated: Rs 2,000+ Challan For These 3 Hidden Violations</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-motors-to-launch-chery-q-based-electric-hatchback-in-2027/</loc>
-    <lastmod>2026-12-12T07:47:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_motors_chery_q_launch_2027_1c87784596.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jsw-motors-to-launch-chery-q-based-electric-hatchback-in-2027/</loc>
-    <lastmod>2026-12-12T07:47:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_motors_chery_q_launch_2027_1c87784596.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2027-bajaj-pulsar-ns160-ug-tft-variant-at-showroom-launch-soon/</loc>
-    <lastmod>2026-12-12T06:21:29+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2027-bajaj-pulsar-ns160-ug-tft-reach-showrooms-8.jpg</image:loc>
-      <image:title>2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2027-bajaj-pulsar-ns160-ug-tft-variant-at-showroom-launch-soon/</loc>
-    <lastmod>2026-12-12T06:21:29+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2027-bajaj-pulsar-ns160-ug-tft-reach-showrooms-8.jpg</image:loc>
-      <image:title>2027 Bajaj Pulsar NS160 UG TFT Variant At Showroom</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-is-indias-1st-e25-petrol-compliant-mas/</loc>
-    <lastmod>2026-12-12T06:14:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/volkswagen_virtus_facelift_e25_compliance_0118a37bad.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/volkswagen-virtus-facelift-is-indias-1st-e25-petrol-compliant-mas/</loc>
-    <lastmod>2026-12-12T06:14:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/volkswagen_virtus_facelift_e25_compliance_0118a37bad.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-india-begins-work-on-new-rd-centre-multiple-new-launches-/</loc>
-    <lastmod>2026-12-12T05:30:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/11/Hyundai-Crater-Concept-2-1.jpg</image:loc>
-      <image:title>Hyundai India Begins Work On New R&amp;D Centre</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-india-begins-work-on-new-rd-centre-multiple-new-launches-/</loc>
-    <lastmod>2026-12-12T05:30:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/11/Hyundai-Crater-Concept-2-1.jpg</image:loc>
-      <image:title>Hyundai India Begins Work On New R&amp;D Centre</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/volkswagen-virtus-facelift-variant-wise-features-colours-specs-mo/</loc>
-    <lastmod>2026-12-12T04:40:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/VW_Virtus_Production_02.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/volkswagen-virtus-facelift-variant-wise-features-colours-specs-mo/</loc>
-    <lastmod>2026-12-12T04:40:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/VW_Virtus_Production_02.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/iconic-bollywood-singer-kumar-sanu-buys-land-rover-defender-110-v/</loc>
-    <lastmod>2026-12-12T04:34:17+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kumar_sanu_land_rover_defender_featured_1ead5f1d28.webp</image:loc>
-      <image:title>Iconic Bollywood Singer Kumar Sanu Buys Land Rover Defender 110 [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/iconic-bollywood-singer-kumar-sanu-buys-land-rover-defender-110-v/</loc>
-    <lastmod>2026-12-12T04:34:17+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kumar_sanu_land_rover_defender_featured_1ead5f1d28.webp</image:loc>
-      <image:title>Iconic Bollywood Singer Kumar Sanu Buys Land Rover Defender 110 [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2nd-gen-mercedes-glb-ev-launch-in-q1-2027-85-kwh-631-km-range/</loc>
-    <lastmod>2026-12-12T04:06:42+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2nd-gen-mercedes-glb-ev-launch-confirmed-2.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2nd-gen-mercedes-glb-ev-launch-in-q1-2027-85-kwh-631-km-range/</loc>
-    <lastmod>2026-12-12T04:06:42+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2nd-gen-mercedes-glb-ev-launch-confirmed-2.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-iqube-st-with-segment-first-android-auto-debuts-at-motosoul/</loc>
-    <lastmod>2026-12-12T03:16:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/TVS_iQube_ST_Android_Auto_1400x800.jpg</image:loc>
-      <image:title>TVS iQube ST With Segment-First Android Auto Debuts At MotoSoul</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tvs-iqube-st-with-segment-first-android-auto-debuts-at-motosoul/</loc>
-    <lastmod>2026-12-12T03:16:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/TVS_iQube_ST_Android_Auto_1400x800.jpg</image:loc>
-      <image:title>TVS iQube ST With Segment-First Android Auto Debuts At MotoSoul</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hondas-new-ceo-want-to-make-honda-exciting-again/</loc>
-    <lastmod>2026-12-12T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_new_ceo_wants_honda_to_become_interesting_3e1dfed5ac.webp</image:loc>
-      <image:title>Honda&#x27;s New CEO: Want To Make Honda Exciting Again</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hondas-new-ceo-want-to-make-honda-exciting-again/</loc>
-    <lastmod>2026-12-12T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_new_ceo_wants_honda_to_become_interesting_3e1dfed5ac.webp</image:loc>
-      <image:title>Honda&#x27;s New CEO: Want To Make Honda Exciting Again</image:title>
     </image:image>
   </url>
 </urlset>
