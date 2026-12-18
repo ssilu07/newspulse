@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:20:22+00:00</news:publication_date>
+      <news:title>Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-Beacon-Name-Reveal-2.jpeg</image:loc>
+      <image:title>Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-xuv3xo-e/</loc>
     <news:news>
       <news:publication>
@@ -915,21 +930,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/jsw_chery_q_all_details_6dc04f8670.webp</image:loc>
       <image:title>JSW Chery Q Coming In 2027: All You Need To Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-brezza-beats-tata-nexon-again-in-november/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:05:00+00:00</news:publication_date>
-      <news:title>Maruti Brezza Beats Tata Nexon Again In November</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_brezza_beats_tata_nexon_08ef3d248d.webp</image:loc>
-      <image:title>Maruti Brezza Beats Tata Nexon Again In November</image:title>
     </image:image>
   </url>
 </urlset>
