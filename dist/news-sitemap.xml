@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/honda-activa-is-top-selling-scooter-bajaj-chetak-no1-electric-sco/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T01:15:00+00:00</news:publication_date>
+      <news:title>Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_activa_bajaj_chetak_november_26f534984f.webp</image:loc>
+      <image:title>Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/</loc>
     <news:news>
       <news:publication>
@@ -915,21 +930,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/tata_scarlett_sierra_featured_1a88b93c32.webp</image:loc>
       <image:title>Tata Scarlett Will Be A Mini Sierra!</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jsw-chery-q-coming-in-2027-all-you-need-to-know/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T01:15:00+00:00</news:publication_date>
-      <news:title>JSW Chery Q Coming In 2027: All You Need To Know</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_chery_q_all_details_6dc04f8670.webp</image:loc>
-      <image:title>JSW Chery Q Coming In 2027: All You Need To Know</image:title>
     </image:image>
   </url>
 </urlset>
