@@ -3,6 +3,96 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/gadkari-say-v2v-tech-will-reduce-accidents-by-80-but-what-is-v2v-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:45:00+00:00</news:publication_date>
+      <news:title>Gadkari Say V2V Tech Will Reduce Accidents By 80% But What Is V2V Tech?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/what_is_v2v_technology_explained_1223eca230.webp</image:loc>
+      <image:title>Gadkari Say V2V Tech Will Reduce Accidents By 80% But What Is V2V Tech?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/supreme-court-reduce-or-suspend-toll-for-broken-or-unfinished-hig/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:50:26+00:00</news:publication_date>
+      <news:title>Supreme Court: Reduce Or Suspend Toll For Broken Or Unfinished Highways</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/supreme_court_on_toll_collection_broken_roads_unfinished_highways_80f11317be.webp</image:loc>
+      <image:title>Supreme Court: Reduce Or Suspend Toll For Broken Or Unfinished Highways</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/chinese-electric-supercar-beats-porsche-denza-z-racing-sets-new-r/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:42:34+00:00</news:publication_date>
+      <news:title>Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/denza_z_fastest_production_ev_eda923f887.webp</image:loc>
+      <image:title>Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/42m-to-45m-suv-sales-nov-2026-creta-victoris-seltos-vitara-sierra/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:35:15+00:00</news:publication_date>
+      <news:title>4.2m to 4.5m SUV Sales Nov 2026 - Creta, Victoris, Seltos, Vitara, Sierra, Hyryder, ROXX, Elevate, Bayon</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/02/new-hyundai-creta-sales-delivery.jpeg</image:loc>
+      <image:title>4.2m to 4.5m SUV Sales Nov 2026 - Creta, Victoris, Seltos, Vitara, Sierra, Hyryder, ROXX, Elevate, Bayon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-targets-major-after-sales-service-overhaul-in-2-years-heres-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T12:30:36+00:00</news:publication_date>
+      <news:title>Tata Targets Major After-Sales Service Overhaul In 2 Years - Here&#x27;s The Plan</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/tata-nexon-service-bay.jpg</image:loc>
+      <image:title>Tata Targets Major After-Sales Service Overhaul In 2 Years - Here&#x27;s The Plan</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/man-uses-power-bank-to-charge-ev-is-this-practical-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T11:41:00+00:00</news:publication_date>
+      <news:title>Man Uses Power Bank To Charge EV: Is This Practical? [Video]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/powerbank_charges_ev_video_6554950c2d.webp</image:loc>
+      <image:title>Man Uses Power Bank To Charge EV: Is This Practical? [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/tatas-ev-service-and-support-to-take-a-quantum-leap-1000-more-wor/</loc>
     <news:news>
       <news:publication>
@@ -765,81 +855,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/new-honda-activa-scooter-sales.jpg</image:loc>
       <image:title>Top 10 Scooters Nov 2026 - Activa, Jupiter, Access, Chetak, iQube, Ntorq, Burgman</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/small-cars-beat-compact-suvs-in-november-sales/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:05:00+00:00</news:publication_date>
-      <news:title>Small Cars Beat Compact SUVs In November Sales</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/small_cars_outsell_compact_suvs_ab42806f2a.webp</image:loc>
-      <image:title>Small Cars Beat Compact SUVs In November Sales</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/this-indian-state-just-banned-physical-driving-licenses/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:11:50+00:00</news:publication_date>
-      <news:title>This Indian State Just Banned Physical Driving Licenses</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tamil_nadu_bans_physical_driving_license_rc_ca2a9fa0c5.webp</image:loc>
-      <image:title>This Indian State Just Banned Physical Driving Licenses</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/india-eu-free-trade-agreement-fta-to-make-some-mercedes-bmw-and-a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T13:05:00+00:00</news:publication_date>
-      <news:title>India-EU Free Trade Agreement (FTA) To Make Some Mercedes, BMW And Audi Cars Cheaper</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_eur_fta_to_make_german_cars_cheaper_e8335c95db.webp</image:loc>
-      <image:title>India-EU Free Trade Agreement (FTA) To Make Some Mercedes, BMW And Audi Cars Cheaper</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-motors-january-2027-price-hike-up-to-rs-35000-more/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:32:44+00:00</news:publication_date>
-      <news:title>Price Hike Alert: Tata Motors January 2027 Becomes More Expensive Starting This Month</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/new-tata-aeris-review7.jpeg</image:loc>
-      <image:title>Price Hike Alert: Tata Motors January 2027 Becomes More Expensive Starting This Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/india-effect-suzuki-all-set-to-overtake-ford/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:05:17+00:00</news:publication_date>
-      <news:title>India Effect: Suzuki All Set To Overtake Ford</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/suzuki_to_beat_ford_in_global_sales_5ca579532c.webp</image:loc>
-      <image:title>India Effect: Suzuki All Set To Overtake Ford</image:title>
     </image:image>
   </url>
 </urlset>
