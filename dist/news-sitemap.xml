@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/9-maruti-suzuki-cars-launching-in-2027-ymc-to-fronx-facelift/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:15:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/9_upcoming_maruti_launches_1d61d37e4e.webp</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/gadkari-say-v2v-tech-will-reduce-accidents-by-80-but-what-is-v2v-/</loc>
     <news:news>
       <news:publication>
@@ -810,21 +825,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/hazard_perceptoion_test_driving_test_keralam_a111198887.webp</image:loc>
       <image:title>Kerala Adds Hazard Perception Test For Applicants, Driving Tests Get Tougher</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-upcoming-products-from-jsw-motors-teased/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:15:00+00:00</news:publication_date>
-      <news:title>5 Upcoming Products From JSW Motors Teased!</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/jsw_teases_5_new_products_ad2201edf8.webp</image:loc>
-      <image:title>5 Upcoming Products From JSW Motors Teased!</image:title>
     </image:image>
   </url>
 </urlset>

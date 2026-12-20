@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-19T21:30:10Z</lastmod>
+    <lastmod>2026-12-20T01:27:23Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-19T21:30:10Z</lastmod>
+    <lastmod>2026-12-20T01:27:23Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-19T21:30:10Z</lastmod>
+    <lastmod>2026-12-20T01:27:23Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-19T21:30:10Z</lastmod>
+    <lastmod>2026-12-20T01:27:23Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-19T21:30:10Z</lastmod>
+    <lastmod>2026-12-20T01:27:23Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-19T21:30:10Z</lastmod>
+    <lastmod>2026-12-20T01:27:23Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/9-maruti-suzuki-cars-launching-in-2027-ymc-to-fronx-facelift/</loc>
+    <lastmod>2026-12-20T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/9_upcoming_maruti_launches_1d61d37e4e.webp</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/9-maruti-suzuki-cars-launching-in-2027-ymc-to-fronx-facelift/</loc>
+    <lastmod>2026-12-20T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/9_upcoming_maruti_launches_1d61d37e4e.webp</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/gadkari-say-v2v-tech-will-reduce-accidents-by-80-but-what-is-v2v-/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/tata_mahindra_suvs_launching_january_02228d6685.webp</image:loc>
       <image:title>Tata and Mahindra SUV Launches Confirmed For January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-upcoming-twin-cylinder-adventure-motorcycles-to-challenge-royal/</loc>
-    <lastmod>2026-12-15T04:52:17+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_royal_enfield_himalayan_750_challengers_launching_soon_featured_0923b6b7c7.webp</image:loc>
-      <image:title>5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-upcoming-twin-cylinder-adventure-motorcycles-to-challenge-royal/</loc>
-    <lastmod>2026-12-15T04:52:17+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_royal_enfield_himalayan_750_challengers_launching_soon_featured_0923b6b7c7.webp</image:loc>
-      <image:title>5 Upcoming Twin-Cylinder Adventure Motorcycles To Challenge Royal Enfield Himalayan 750</image:title>
     </image:image>
   </url>
 </urlset>
