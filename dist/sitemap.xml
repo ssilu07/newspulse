@@ -3,39 +3,119 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-20T08:29:53Z</lastmod>
+    <lastmod>2026-12-20T11:41:20Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-20T08:29:53Z</lastmod>
+    <lastmod>2026-12-20T11:41:20Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-20T08:29:53Z</lastmod>
+    <lastmod>2026-12-20T11:41:20Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-20T08:29:53Z</lastmod>
+    <lastmod>2026-12-20T11:41:20Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-20T08:29:53Z</lastmod>
+    <lastmod>2026-12-20T11:41:20Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-20T08:29:53Z</lastmod>
+    <lastmod>2026-12-20T11:41:20Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-to-introduce-a-line-up-of-six-cars-in-india/</loc>
+    <lastmod>2026-12-20T10:25:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/chery-icar-v23-india-mg.jpg</image:loc>
+      <image:title>JSW To Introduce A Line-Up Of Six Cars In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jsw-to-introduce-a-line-up-of-six-cars-in-india/</loc>
+    <lastmod>2026-12-20T10:25:37+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/chery-icar-v23-india-mg.jpg</image:loc>
+      <image:title>JSW To Introduce A Line-Up Of Six Cars In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-ioniq-p-electric-suv-to-debut-in-january-2027-what-to-exp/</loc>
+    <lastmod>2026-12-20T10:17:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/hyundai-compact-EV-rendering.jpg</image:loc>
+      <image:title>Hyundai Ioniq P Electric SUV To Debut In January 2027: What To Expect</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-ioniq-p-electric-suv-to-debut-in-january-2027-what-to-exp/</loc>
+    <lastmod>2026-12-20T10:17:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/hyundai-compact-EV-rendering.jpg</image:loc>
+      <image:title>Hyundai Ioniq P Electric SUV To Debut In January 2027: What To Expect</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/157-vehicles-busted-in-a-single-day-in-gurgaon-for-driving-withou/</loc>
+    <lastmod>2026-12-20T10:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/157_vehicles_busted_in_a_single_day_gurgaon_f39ee9b269.webp</image:loc>
+      <image:title>157 Vehicles Busted In A Single Day In Gurgaon For Driving Without Number Plates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/157-vehicles-busted-in-a-single-day-in-gurgaon-for-driving-withou/</loc>
+    <lastmod>2026-12-20T10:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/157_vehicles_busted_in_a_single_day_gurgaon_f39ee9b269.webp</image:loc>
+      <image:title>157 Vehicles Busted In A Single Day In Gurgaon For Driving Without Number Plates</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/ceer-exobot-suv-patented-in-india-850-bhp-0-100-in-29s/</loc>
+    <lastmod>2026-12-20T09:49:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/ceer-exobot-suv-patented-in-india-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/ceer-exobot-suv-patented-in-india-850-bhp-0-100-in-29s/</loc>
+    <lastmod>2026-12-20T09:49:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/ceer-exobot-suv-patented-in-india-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/driving-too-slow-this-city-will-fine-you/</loc>
@@ -2955,86 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mg-comet-facelift.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/nissan-unveils-new-skyline-sedan-bmw-3-series-rival/</loc>
-    <lastmod>2026-12-15T10:33:05+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_nissan_skyline_revealed_globally_6350045925.webp</image:loc>
-      <image:title>Nissan Unveils New Skyline Sedan: BMW 3 Series Rival</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/nissan-unveils-new-skyline-sedan-bmw-3-series-rival/</loc>
-    <lastmod>2026-12-15T10:33:05+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_nissan_skyline_revealed_globally_6350045925.webp</image:loc>
-      <image:title>Nissan Unveils New Skyline Sedan: BMW 3 Series Rival</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-10-cars-suvs-nov-2026-dzire-brezza-nexon-scorpio-creta-seltos/</loc>
-    <lastmod>2026-12-15T09:31:02+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review.jpg</image:loc>
-      <image:title>Top 10 Cars, SUVs Nov 2026 - Dzire, Brezza, Nexon, Scorpio, Creta, Seltos, Venue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/top-10-cars-suvs-nov-2026-dzire-brezza-nexon-scorpio-creta-seltos/</loc>
-    <lastmod>2026-12-15T09:31:02+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review.jpg</image:loc>
-      <image:title>Top 10 Cars, SUVs Nov 2026 - Dzire, Brezza, Nexon, Scorpio, Creta, Seltos, Venue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-mahindra-be-7-spy-shots-confirm-digital-mirrors-like-audi-etr/</loc>
-    <lastmod>2026-12-15T09:15:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-be-7-spied-with-digital-mirrors.jpg</image:loc>
-      <image:title>New Mahindra BE 7 Spy Shots Confirm Digital Mirrors Like Audi eTron</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-mahindra-be-7-spy-shots-confirm-digital-mirrors-like-audi-etr/</loc>
-    <lastmod>2026-12-15T09:15:43+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-be-7-spied-with-digital-mirrors.jpg</image:loc>
-      <image:title>New Mahindra BE 7 Spy Shots Confirm Digital Mirrors Like Audi eTron</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-scorpio-outsells-hyundai-creta-again/</loc>
-    <lastmod>2026-12-15T09:15:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_scoprio_outsells_hyundai_creta_b736ef81f7.webp</image:loc>
-      <image:title>Inside Look: Mahindra Scorpio Outsells Hyundai Creta Again! - What Every Indian Car Owner Must Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-scorpio-outsells-hyundai-creta-again/</loc>
-    <lastmod>2026-12-15T09:15:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_scoprio_outsells_hyundai_creta_b736ef81f7.webp</image:loc>
-      <image:title>Inside Look: Mahindra Scorpio Outsells Hyundai Creta Again! - What Every Indian Car Owner Must Know</image:title>
     </image:image>
   </url>
 </urlset>
