@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/new-tata-tiagoev-ownership-review-man-reveals-why-he-bought-it-as/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:05:00+00:00</news:publication_date>
+      <news:title>New Tata Tiago.EV Ownership Review: Man Reveals Why He Bought It As First Car</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_tiago_ev_ownership_review_bcc2574c83.webp</image:loc>
+      <image:title>New Tata Tiago.EV Ownership Review: Man Reveals Why He Bought It As First Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-confirmed-launches-of-january-2027-tata-safari-ev-mahindra-beac/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:38:24+00:00</news:publication_date>
+      <news:title>3 Confirmed Launches Of January 2027: Tata Safari EV, Mahindra Beacon And Hyundai Ioniq P</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/january_2027_confirmed_launches_featured_35b4eaceb6.webp</image:loc>
+      <image:title>3 Confirmed Launches Of January 2027: Tata Safari EV, Mahindra Beacon And Hyundai Ioniq P</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/tvs-sales-breakup-nov-2026-jupiter-apache-xl-iqube-raider-ntorq-r/</loc>
     <news:news>
       <news:publication>
@@ -645,51 +675,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/honda_activa_bajaj_chetak_november_26f534984f.webp</image:loc>
       <image:title>Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:20:22+00:00</news:publication_date>
-      <news:title>Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-Beacon-Name-Reveal-2.jpeg</image:loc>
-      <image:title>Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-xuv3xo-e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:46:25+00:00</news:publication_date>
-      <news:title>Sub 4m SUV Sales Nov 2026 - Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review-3.jpg</image:loc>
-      <image:title>Sub 4m SUV Sales Nov 2026 - Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/how-india-plans-to-protect-tata-mahindra-electric-cars-from-the-e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:40:44+00:00</news:publication_date>
-      <news:title>The Truth Revealed: How India Plans To Protect Tata, Mahindra Electric Cars From the EU FTA</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_eu_fta_how_india_will_protect_tata_mahindra_evs_b9910bebe8.webp</image:loc>
-      <image:title>The Truth Revealed: How India Plans To Protect Tata, Mahindra Electric Cars From the EU FTA</image:title>
     </image:image>
   </url>
 </urlset>
