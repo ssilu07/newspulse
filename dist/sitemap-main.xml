@@ -3,39 +3,199 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-21T09:18:00Z</lastmod>
+    <lastmod>2026-12-21T14:18:29Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-21T09:18:00Z</lastmod>
+    <lastmod>2026-12-21T14:18:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-21T09:18:00Z</lastmod>
+    <lastmod>2026-12-21T14:18:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-21T09:18:00Z</lastmod>
+    <lastmod>2026-12-21T14:18:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-21T09:18:00Z</lastmod>
+    <lastmod>2026-12-21T14:18:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-21T09:18:00Z</lastmod>
+    <lastmod>2026-12-21T14:18:29Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/volvos-global-crisis-what-does-it-mean-for-its-india-operations/</loc>
+    <lastmod>2026-12-21T13:30:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/volvo-EX90-ES90-India.jpg</image:loc>
+      <image:title>Volvo&#x27;s Global Crisis - What Does It Mean For Its India Operations?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/volvos-global-crisis-what-does-it-mean-for-its-india-operations/</loc>
+    <lastmod>2026-12-21T13:30:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/volvo-EX90-ES90-India.jpg</image:loc>
+      <image:title>Volvo&#x27;s Global Crisis - What Does It Mean For Its India Operations?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/nissan-patrol-india-bookings-open-in-jan-2027-35l-v6-425-hp/</loc>
+    <lastmod>2026-12-21T12:53:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/04/nissan-patrol-suv-india-launch-2026-8.jpeg</image:loc>
+      <image:title>Nissan Patrol India Bookings Open In Jan 2027 - 3.5L V6, 425 HP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/nissan-patrol-india-bookings-open-in-jan-2027-35l-v6-425-hp/</loc>
+    <lastmod>2026-12-21T12:53:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/04/nissan-patrol-suv-india-launch-2026-8.jpeg</image:loc>
+      <image:title>Nissan Patrol India Bookings Open In Jan 2027 - 3.5L V6, 425 HP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-hero-mopeds-patented-in-india-bajaj-yulu-tvs-xl-rivals/</loc>
+    <lastmod>2026-12-21T12:09:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hero-mopeds-patented-in-india-6.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-hero-mopeds-patented-in-india-bajaj-yulu-tvs-xl-rivals/</loc>
+    <lastmod>2026-12-21T12:09:48+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hero-mopeds-patented-in-india-6.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/marutis-new-sub-4-meter-y2v-electric-suv-to-target-tata-punchev-n/</loc>
+    <lastmod>2026-12-21T12:02:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Maruti_Y2_V_Compact_Electric_SUV_Spied_Video_Featured_e36964a679.webp</image:loc>
+      <image:title>Maruti&#x27;s New Sub-4 Meter Y2V Electric SUV To Target Tata Punch.EV: New Spy Video Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/marutis-new-sub-4-meter-y2v-electric-suv-to-target-tata-punchev-n/</loc>
+    <lastmod>2026-12-21T12:02:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Maruti_Y2_V_Compact_Electric_SUV_Spied_Video_Featured_e36964a679.webp</image:loc>
+      <image:title>Maruti&#x27;s New Sub-4 Meter Y2V Electric SUV To Target Tata Punch.EV: New Spy Video Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-owned-norton-to-make-bharat-mobility-expo-debut-with-450-urba/</loc>
+    <lastmod>2026-12-21T11:29:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Norton_Bikes_Coming_To_Bharat_Mobility_Expo_2027_Featured_9c2f7a85c7.webp</image:loc>
+      <image:title>TVS-Owned Norton To Make Bharat Mobility Expo Debut With 450 Urban And Atlas ADV Motorcycles</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tvs-owned-norton-to-make-bharat-mobility-expo-debut-with-450-urba/</loc>
+    <lastmod>2026-12-21T11:29:01+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Norton_Bikes_Coming_To_Bharat_Mobility_Expo_2027_Featured_9c2f7a85c7.webp</image:loc>
+      <image:title>TVS-Owned Norton To Make Bharat Mobility Expo Debut With 450 Urban And Atlas ADV Motorcycles</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-aeris-owner-spends-rs-24-lakh-to-buy-fancy-0001-number/</loc>
+    <lastmod>2026-12-21T10:40:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_aeris_owner_24_lakh_rupee_fancy_number_rajkot_gujarat_featured_206dd7220f.webp</image:loc>
+      <image:title>Tata Aeris Owner Spends Rs 24 Lakh To Buy Fancy 0001 Number</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-aeris-owner-spends-rs-24-lakh-to-buy-fancy-0001-number/</loc>
+    <lastmod>2026-12-21T10:40:11+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_aeris_owner_24_lakh_rupee_fancy_number_rajkot_gujarat_featured_206dd7220f.webp</image:loc>
+      <image:title>Tata Aeris Owner Spends Rs 24 Lakh To Buy Fancy 0001 Number</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-gen-hyundai-creta-arriving-in-2027-all-key-details-you-should/</loc>
+    <lastmod>2026-12-21T10:00:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/01/2027-Next-Gen-Hyundai-Creta-Rendered-1.jpg</image:loc>
+      <image:title>Inside Look: New-Gen Hyundai Creta Arriving In 2027 - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-gen-hyundai-creta-arriving-in-2027-all-key-details-you-should/</loc>
+    <lastmod>2026-12-21T10:00:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/01/2027-Next-Gen-Hyundai-Creta-Rendered-1.jpg</image:loc>
+      <image:title>Inside Look: New-Gen Hyundai Creta Arriving In 2027 - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/did-foxconn-copy-tata-sierra-design-madras-high-court-grants-tata/</loc>
+    <lastmod>2026-12-21T09:53:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Foxconn-Electric-SUV-Patented-In-India.jpg</image:loc>
+      <image:title>Did Foxconn Copy Tata Sierra Design? Madras High Court Grants Tata Motors Interim Relief</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/did-foxconn-copy-tata-sierra-design-madras-high-court-grants-tata/</loc>
+    <lastmod>2026-12-21T09:53:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Foxconn-Electric-SUV-Patented-In-India.jpg</image:loc>
+      <image:title>Did Foxconn Copy Tata Sierra Design? Madras High Court Grants Tata Motors Interim Relief</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/hyundai-n1i-interiors-spied-for-the-first-time-7-seat-suv-to-chal/</loc>
@@ -2875,166 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/tata-punch-hbx.jpg</image:loc>
       <image:title>Tata Sales Analysis Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/updated-triumph-tiger-900-debuts-new-tech-adas-more-power/</loc>
-    <lastmod>2026-12-16T05:38:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/updated-triumph-tiger-900-debuts.jpg</image:loc>
-      <image:title>Updated Triumph Tiger 900 Debuts - New Tech, ADAS, More Power</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/updated-triumph-tiger-900-debuts-new-tech-adas-more-power/</loc>
-    <lastmod>2026-12-16T05:38:10+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/updated-triumph-tiger-900-debuts.jpg</image:loc>
-      <image:title>Updated Triumph Tiger 900 Debuts - New Tech, ADAS, More Power</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-2027-price-hike-up-to-rs-30000-announced-details/</loc>
-    <lastmod>2026-12-16T05:27:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-maruti-baleno-review-tracking-2.jpg</image:loc>
-      <image:title>Price Hike Alert: Maruti 2027 Becomes More Expensive Starting This Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/maruti-2027-price-hike-up-to-rs-30000-announced-details/</loc>
-    <lastmod>2026-12-16T05:27:24+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-maruti-baleno-review-tracking-2.jpg</image:loc>
-      <image:title>Price Hike Alert: Maruti 2027 Becomes More Expensive Starting This Month</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/rohit-sharma-is-the-only-person-in-entire-maharashtra-who-legally/</loc>
-    <lastmod>2026-12-16T05:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/rohit_sharma_tinted_windows_ab53aa3ec6.webp</image:loc>
-      <image:title>Rohit Sharma Is The Only Person In Entire Maharashtra Who Legally Has Window Tints</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/rohit-sharma-is-the-only-person-in-entire-maharashtra-who-legally/</loc>
-    <lastmod>2026-12-16T05:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/rohit_sharma_tinted_windows_ab53aa3ec6.webp</image:loc>
-      <image:title>Rohit Sharma Is The Only Person In Entire Maharashtra Who Legally Has Window Tints</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/royal-enfield-himalayan-750-wins-indian-motorcycle-of-the-year-20/</loc>
-    <lastmod>2026-12-16T04:59:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/himalayan_750_indian_motorcycle_of_the_year_2027_7cc9b6440d.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750 Wins Indian Motorcycle Of The Year 2027 (IMOTY) Award</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/royal-enfield-himalayan-750-wins-indian-motorcycle-of-the-year-20/</loc>
-    <lastmod>2026-12-16T04:59:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/himalayan_750_indian_motorcycle_of_the_year_2027_7cc9b6440d.webp</image:loc>
-      <image:title>Royal Enfield Himalayan 750 Wins Indian Motorcycle Of The Year 2027 (IMOTY) Award</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-seltos-wins-indian-car-of-the-year-2027-icoty-award/</loc>
-    <lastmod>2026-12-16T04:16:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kia_seltos_india_car_of_the_year_2027_cb72925c72.webp</image:loc>
-      <image:title>Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-seltos-wins-indian-car-of-the-year-2027-icoty-award/</loc>
-    <lastmod>2026-12-16T04:16:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kia_seltos_india_car_of_the_year_2027_cb72925c72.webp</image:loc>
-      <image:title>Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-december-offers-save-rs-186-lakh-on-the-city-up-to-rs-104-l/</loc>
-    <lastmod>2026-12-16T04:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_december_offers_fdb5ad0e21.webp</image:loc>
-      <image:title>Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-december-offers-save-rs-186-lakh-on-the-city-up-to-rs-104-l/</loc>
-    <lastmod>2026-12-16T04:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_december_offers_fdb5ad0e21.webp</image:loc>
-      <image:title>Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-vision-s-is-it-a-mini-thar-or-mini-scorpio-n/</loc>
-    <lastmod>2026-12-16T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_vision_s_scorpio_n_thar_roxx_featured_5784bb3087.webp</image:loc>
-      <image:title>Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-vision-s-is-it-a-mini-thar-or-mini-scorpio-n/</loc>
-    <lastmod>2026-12-16T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_vision_s_scorpio_n_thar_roxx_featured_5784bb3087.webp</image:loc>
-      <image:title>Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-10-most-sold-cars-nov-2026-dzire-swift-nexon-punch-scorpio/</loc>
-    <lastmod>2026-12-16T02:30:03+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2024/11/New-2025-Maruti-Suzuki-Dzire.jpg</image:loc>
-      <image:title>Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scorpio</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/top-10-most-sold-cars-nov-2026-dzire-swift-nexon-punch-scorpio/</loc>
-    <lastmod>2026-12-16T02:30:03+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2024/11/New-2025-Maruti-Suzuki-Dzire.jpg</image:loc>
-      <image:title>Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scorpio</image:title>
     </image:image>
   </url>
 </urlset>
