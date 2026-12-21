@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/delhi-bangalore-and-chennai-are-indias-3-most-dangerous-cities-to/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:09:34+00:00</news:publication_date>
+      <news:title>Delhi, Bangalore And Chennai Are India&#x27;s 3 Most Dangerous Cities To Drive/Ride</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_Most_Dangerous_Cities_To_Drive_Ride_Delhi_Bangalore_And_Chennai_Featured_d1061adfaa.webp</image:loc>
+      <image:title>Delhi, Bangalore And Chennai Are India&#x27;s 3 Most Dangerous Cities To Drive/Ride</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/volvos-global-crisis-what-does-it-mean-for-its-india-operations/</loc>
     <news:news>
       <news:publication>
@@ -600,21 +615,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/9_upcoming_maruti_launches_1d61d37e4e.webp</image:loc>
       <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/gadkari-say-v2v-tech-will-reduce-accidents-by-80-but-what-is-v2v-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T14:45:00+00:00</news:publication_date>
-      <news:title>Gadkari Say V2V Tech Will Reduce Accidents By 80% But What Is V2V Tech?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/what_is_v2v_technology_explained_1223eca230.webp</image:loc>
-      <image:title>Gadkari Say V2V Tech Will Reduce Accidents By 80% But What Is V2V Tech?</image:title>
     </image:image>
   </url>
 </urlset>

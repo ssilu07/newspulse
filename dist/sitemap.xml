@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-21T14:18:29Z</lastmod>
+    <lastmod>2026-12-21T19:19:44Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-21T14:18:29Z</lastmod>
+    <lastmod>2026-12-21T19:19:44Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-21T14:18:29Z</lastmod>
+    <lastmod>2026-12-21T19:19:44Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-21T14:18:29Z</lastmod>
+    <lastmod>2026-12-21T19:19:44Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-21T14:18:29Z</lastmod>
+    <lastmod>2026-12-21T19:19:44Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-21T14:18:29Z</lastmod>
+    <lastmod>2026-12-21T19:19:44Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/delhi-bangalore-and-chennai-are-indias-3-most-dangerous-cities-to/</loc>
+    <lastmod>2026-12-21T16:09:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_Most_Dangerous_Cities_To_Drive_Ride_Delhi_Bangalore_And_Chennai_Featured_d1061adfaa.webp</image:loc>
+      <image:title>Delhi, Bangalore And Chennai Are India&#x27;s 3 Most Dangerous Cities To Drive/Ride</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/delhi-bangalore-and-chennai-are-indias-3-most-dangerous-cities-to/</loc>
+    <lastmod>2026-12-21T16:09:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_Most_Dangerous_Cities_To_Drive_Ride_Delhi_Bangalore_And_Chennai_Featured_d1061adfaa.webp</image:loc>
+      <image:title>Delhi, Bangalore And Chennai Are India&#x27;s 3 Most Dangerous Cities To Drive/Ride</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/volvos-global-crisis-what-does-it-mean-for-its-india-operations/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/mahindra-xuv-7xo-sales-new-month.jpg</image:loc>
       <image:title>Mahindra Sales Breakup Nov 2026 - Scorpio, XUV 3XO, Bolero, 7XO, Thar ROXX, OG, XEV 9S</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-sales-analysis-nov-2026-nexon-punch-sierra-tiago-aeris-harri/</loc>
-    <lastmod>2026-12-16T05:53:21+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/tata-punch-hbx.jpg</image:loc>
-      <image:title>Tata Sales Analysis Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tata-sales-analysis-nov-2026-nexon-punch-sierra-tiago-aeris-harri/</loc>
-    <lastmod>2026-12-16T05:53:21+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/tata-punch-hbx.jpg</image:loc>
-      <image:title>Tata Sales Analysis Nov 2026 - Nexon, Punch, Sierra, Tiago, Aeris, Harrier</image:title>
     </image:image>
   </url>
 </urlset>
