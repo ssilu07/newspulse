@@ -3,39 +3,279 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-21T01:34:16Z</lastmod>
+    <lastmod>2026-12-21T09:18:00Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-21T01:34:16Z</lastmod>
+    <lastmod>2026-12-21T09:18:00Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-21T01:34:16Z</lastmod>
+    <lastmod>2026-12-21T09:18:00Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-21T01:34:16Z</lastmod>
+    <lastmod>2026-12-21T09:18:00Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-21T01:34:16Z</lastmod>
+    <lastmod>2026-12-21T09:18:00Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-21T01:34:16Z</lastmod>
+    <lastmod>2026-12-21T09:18:00Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-n1i-interiors-spied-for-the-first-time-7-seat-suv-to-chal/</loc>
+    <lastmod>2026-12-21T08:26:41+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/ni1i_featured_6917a878fd.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-n1i-interiors-spied-for-the-first-time-7-seat-suv-to-chal/</loc>
+    <lastmod>2026-12-21T08:26:41+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/ni1i_featured_6917a878fd.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundais-2-new-cars-launching-in-a-month-all-you-need-to-know/</loc>
+    <lastmod>2026-12-21T07:36:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2_new_hyundai_cars_1_month_featured_64f6ba1409.webp</image:loc>
+      <image:title>Hyundai&#x27;s 2 New Cars Launching In A Month: All You Need To Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundais-2-new-cars-launching-in-a-month-all-you-need-to-know/</loc>
+    <lastmod>2026-12-21T07:36:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2_new_hyundai_cars_1_month_featured_64f6ba1409.webp</image:loc>
+      <image:title>Hyundai&#x27;s 2 New Cars Launching In A Month: All You Need To Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/4-upcoming-maruti-suzuki-launches-in-india-in-2027/</loc>
+    <lastmod>2026-12-21T07:36:22+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/maruti-suzuki-y43-front-spy.jpg</image:loc>
+      <image:title>4 Upcoming Maruti Suzuki Launches In India In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/4-upcoming-maruti-suzuki-launches-in-india-in-2027/</loc>
+    <lastmod>2026-12-21T07:36:22+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/maruti-suzuki-y43-front-spy.jpg</image:loc>
+      <image:title>4 Upcoming Maruti Suzuki Launches In India In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/7-upcoming-yamaha-bikes-scooters-likely-launched-in-india/</loc>
+    <lastmod>2026-12-21T07:00:16+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/10/Yamaha-Nmax-155.jpg</image:loc>
+      <image:title>7 Upcoming Yamaha Bikes &amp; Scooters Likely Launched In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/7-upcoming-yamaha-bikes-scooters-likely-launched-in-india/</loc>
+    <lastmod>2026-12-21T07:00:16+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/10/Yamaha-Nmax-155.jpg</image:loc>
+      <image:title>7 Upcoming Yamaha Bikes &amp; Scooters Likely Launched In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-y2v-electric-suv-launch-in-h2-2027-first-arena-ev-tour-ver/</loc>
+    <lastmod>2026-12-21T06:48:56+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/maruti-y2v-electric-suv-spied-new.jpeg</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-y2v-electric-suv-launch-in-h2-2027-first-arena-ev-tour-ver/</loc>
+    <lastmod>2026-12-21T06:48:56+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/maruti-y2v-electric-suv-spied-new.jpeg</image:loc>
+      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/suv-sales-45m-5m-nov-2026-scorpio-xuv-7xo-xev-9s-harrier-fortuner/</loc>
+    <lastmod>2026-12-21T05:44:05+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/mahindra-xuv-7xo-sales-new-month.jpg</image:loc>
+      <image:title>SUV Sales (4.5m-5m) Nov 2026 - Scorpio, XUV 7XO, XEV 9S, Harrier, Fortuner, Safari, Sorento, Sealion 7</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/suv-sales-45m-5m-nov-2026-scorpio-xuv-7xo-xev-9s-harrier-fortuner/</loc>
+    <lastmod>2026-12-21T05:44:05+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/mahindra-xuv-7xo-sales-new-month.jpg</image:loc>
+      <image:title>SUV Sales (4.5m-5m) Nov 2026 - Scorpio, XUV 7XO, XEV 9S, Harrier, Fortuner, Safari, Sorento, Sealion 7</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/foxconn-copies-tata-sierra-banned-from-launching-car-in-india/</loc>
+    <lastmod>2026-12-21T05:41:54+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Indian_Court_Bans_Foxconn_s_Copycat_Tata_Sierra_Featured_48ea1ff86d.webp</image:loc>
+      <image:title>Foxconn Copies Tata Sierra: Banned From Launching Car In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/foxconn-copies-tata-sierra-banned-from-launching-car-in-india/</loc>
+    <lastmod>2026-12-21T05:41:54+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Indian_Court_Bans_Foxconn_s_Copycat_Tata_Sierra_Featured_48ea1ff86d.webp</image:loc>
+      <image:title>Foxconn Copies Tata Sierra: Banned From Launching Car In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-crosses-20-lakh-domestic-sales-in-just-11-months/</loc>
+    <lastmod>2026-12-21T05:30:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/07/2026-Maruti-Suzuki-Brezza-3.jpg</image:loc>
+      <image:title>Maruti Suzuki Crosses 20 Lakh Domestic Sales In Just 11 Months</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-suzuki-crosses-20-lakh-domestic-sales-in-just-11-months/</loc>
+    <lastmod>2026-12-21T05:30:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/07/2026-Maruti-Suzuki-Brezza-3.jpg</image:loc>
+      <image:title>Maruti Suzuki Crosses 20 Lakh Domestic Sales In Just 11 Months</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-alpha-ev-has-indias-best-battery-warranty-brand-new-battery/</loc>
+    <lastmod>2026-12-21T05:10:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Honda_Alpha_EV_Warranty_Featured_b1a131c694.webp</image:loc>
+      <image:title>Honda Alpha EV Has India&#x27;s Best Battery Warranty: Brand New Battery In Case Of Faults</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-alpha-ev-has-indias-best-battery-warranty-brand-new-battery/</loc>
+    <lastmod>2026-12-21T05:10:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Honda_Alpha_EV_Warranty_Featured_b1a131c694.webp</image:loc>
+      <image:title>Honda Alpha EV Has India&#x27;s Best Battery Warranty: Brand New Battery In Case Of Faults</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/6-upcoming-electric-suvs-arriving-within-the-next-3-4-months-in-i/</loc>
+    <lastmod>2026-12-21T04:00:40+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/vinfast_vf5_facelift_04_rear_three_quarter.jpg</image:loc>
+      <image:title>6 Upcoming Electric SUVs Arriving Within The Next 3-4 Months In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/6-upcoming-electric-suvs-arriving-within-the-next-3-4-months-in-i/</loc>
+    <lastmod>2026-12-21T04:00:40+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/vinfast_vf5_facelift_04_rear_three_quarter.jpg</image:loc>
+      <image:title>6 Upcoming Electric SUVs Arriving Within The Next 3-4 Months In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jaguar-land-rover-takes-byd-to-court-again-over-defender-design-r/</loc>
+    <lastmod>2026-12-21T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jlr_takes_byd_to_court_again_05d3818af3.webp</image:loc>
+      <image:title>Jaguar Land Rover Takes BYD To Court Again Over Defender Design Rights</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jaguar-land-rover-takes-byd-to-court-again-over-defender-design-r/</loc>
+    <lastmod>2026-12-21T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/jlr_takes_byd_to_court_again_05d3818af3.webp</image:loc>
+      <image:title>Jaguar Land Rover Takes BYD To Court Again Over Defender Design Rights</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/audi-building-a-rugged-off-roader-suv-mercedes-g-wagen-rival/</loc>
+    <lastmod>2026-12-21T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/audi_building_mercedes_g_wagen_rival_f0c71cbfd5.webp</image:loc>
+      <image:title>Audi Building A Rugged Off-Roader SUV: Mercedes G Wagen Rival</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/audi-building-a-rugged-off-roader-suv-mercedes-g-wagen-rival/</loc>
+    <lastmod>2026-12-21T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/audi_building_mercedes_g_wagen_rival_f0c71cbfd5.webp</image:loc>
+      <image:title>Audi Building A Rugged Off-Roader SUV: Mercedes G Wagen Rival</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/mercedes-benz-explains-why-2-in-5-luxury-cars-will-be-electric/</loc>
@@ -2795,246 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2024/11/New-2025-Maruti-Suzuki-Dzire.jpg</image:loc>
       <image:title>Top 10 Most Sold Cars Nov 2026 - Dzire, Swift, Nexon, Punch, Scorpio</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/i-will-not-allow-driverless-cars-in-india-nitin-gadkari/</loc>
-    <lastmod>2026-12-16T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_self_driving_cars_41de6c86e6.webp</image:loc>
-      <image:title>I Will Not Allow Driverless Cars In India: Nitin Gadkari</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/i-will-not-allow-driverless-cars-in-india-nitin-gadkari/</loc>
-    <lastmod>2026-12-16T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/gadkari_about_self_driving_cars_41de6c86e6.webp</image:loc>
-      <image:title>I Will Not Allow Driverless Cars In India: Nitin Gadkari</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/eu-just-unbanned-petrol-and-diesel-cars/</loc>
-    <lastmod>2026-12-16T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/europe_unbans_petrol_diesel_cars_6005b22812.webp</image:loc>
-      <image:title>EU Just Unbanned Petrol And Diesel Cars</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/eu-just-unbanned-petrol-and-diesel-cars/</loc>
-    <lastmod>2026-12-16T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/europe_unbans_petrol_diesel_cars_6005b22812.webp</image:loc>
-      <image:title>EU Just Unbanned Petrol And Diesel Cars</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2-new-tata-electric-suvs-in-the-next-2-months-details/</loc>
-    <lastmod>2026-12-16T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/2_upcoming_tata_electric_suvs_in_2_montgs_bc63a8e3ef.webp</image:loc>
-      <image:title>2 New Tata Electric SUVs In The Next 2 Months: Details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2-new-tata-electric-suvs-in-the-next-2-months-details/</loc>
-    <lastmod>2026-12-16T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/2_upcoming_tata_electric_suvs_in_2_montgs_bc63a8e3ef.webp</image:loc>
-      <image:title>2 New Tata Electric SUVs In The Next 2 Months: Details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/bmw-to-launch-alpina-luxury-brand-in-january-2027/</loc>
-    <lastmod>2026-12-15T16:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/bmw_alpina_india_launch_confirmed_66dd472f9c.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/bmw-to-launch-alpina-luxury-brand-in-january-2027/</loc>
-    <lastmod>2026-12-15T16:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/bmw_alpina_india_launch_confirmed_66dd472f9c.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/stellantis-stopping-production-at-multiple-factories-reason-poor-/</loc>
-    <lastmod>2026-12-15T16:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/stellantis_stops_production_at_9_factories_7fb76f5e7c.webp</image:loc>
-      <image:title>Stellantis Stopping Production At Multiple Factories: Reason? Poor Sales</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/stellantis-stopping-production-at-multiple-factories-reason-poor-/</loc>
-    <lastmod>2026-12-15T16:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/stellantis_stops_production_at_9_factories_7fb76f5e7c.webp</image:loc>
-      <image:title>Stellantis Stopping Production At Multiple Factories: Reason? Poor Sales</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/this-indian-state-wants-to-make-used-cars-costlier-through-green-/</loc>
-    <lastmod>2026-12-15T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/assam_green_tax_used_cars_4fb2330425.webp</image:loc>
-      <image:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/this-indian-state-wants-to-make-used-cars-costlier-through-green-/</loc>
-    <lastmod>2026-12-15T16:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/assam_green_tax_used_cars_4fb2330425.webp</image:loc>
-      <image:title>This Indian State Wants To Make Used Cars Costlier Through &#x27;Green Tax</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-pushed-out-of-top-10-selling-cars-in-november/</loc>
-    <lastmod>2026-12-15T15:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_not_in_top_10_best_selling_cars_d212ee520e.webp</image:loc>
-      <image:title>Hyundai Pushed Out of Top 10 Selling Cars In November</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/hyundai-pushed-out-of-top-10-selling-cars-in-november/</loc>
-    <lastmod>2026-12-15T15:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/hyundai_not_in_top_10_best_selling_cars_d212ee520e.webp</image:loc>
-      <image:title>Hyundai Pushed Out of Top 10 Selling Cars In November</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-10-two-wheelers-nov-2026-splendor-activa-shine-jupiter-pulsar/</loc>
-    <lastmod>2026-12-15T15:40:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/hero-splendor-flex-fuel-discount-offer-3.jpeg</image:loc>
-      <image:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/top-10-two-wheelers-nov-2026-splendor-activa-shine-jupiter-pulsar/</loc>
-    <lastmod>2026-12-15T15:40:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/06/hero-splendor-flex-fuel-discount-offer-3.jpeg</image:loc>
-      <image:title>Top 10 Two Wheelers Nov 2026 - Splendor, Activa, Shine, Jupiter, Pulsar, Deluxe, Access, Chetak, Apache</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/government-messed-up-e20-petrol-rollout-ethanol-makers-associatio/</loc>
-    <lastmod>2026-12-15T14:06:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ethanol_makers_about_e20_rollout_41da377a2e.webp</image:loc>
-      <image:title>Government Messed Up E20 Petrol Rollout: Ethanol Makers Association</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/government-messed-up-e20-petrol-rollout-ethanol-makers-associatio/</loc>
-    <lastmod>2026-12-15T14:06:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ethanol_makers_about_e20_rollout_41da377a2e.webp</image:loc>
-      <image:title>Government Messed Up E20 Petrol Rollout: Ethanol Makers Association</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/harley-davidsons-livewire-electric-bike-brand-now-bankrupt/</loc>
-    <lastmod>2026-12-15T13:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/harley_davidson_livewire_ev_business_bankrupt_f16c83fc39.webp</image:loc>
-      <image:title>Harley Davidson&#x27;s LiveWire Electric Bike Brand Now Bankrupt</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/harley-davidsons-livewire-electric-bike-brand-now-bankrupt/</loc>
-    <lastmod>2026-12-15T13:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/harley_davidson_livewire_ev_business_bankrupt_f16c83fc39.webp</image:loc>
-      <image:title>Harley Davidson&#x27;s LiveWire Electric Bike Brand Now Bankrupt</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/strange-but-true-evs-are-making-service-centers-more-money-than-i/</loc>
-    <lastmod>2026-12-15T13:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/top_dealer_about_ev_service_centre_revenue_ca7db5803d.webp</image:loc>
-      <image:title>Strange But True: EVs Are Making Service Centers More Money Than ICE Cars, Says Top Dealer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/strange-but-true-evs-are-making-service-centers-more-money-than-i/</loc>
-    <lastmod>2026-12-15T13:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/top_dealer_about_ev_service_centre_revenue_ca7db5803d.webp</image:loc>
-      <image:title>Strange But True: EVs Are Making Service Centers More Money Than ICE Cars, Says Top Dealer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/nissan-skyline-globally-debuts-3l-twin-turbo-v6-manual-rwd/</loc>
-    <lastmod>2026-12-15T12:46:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-nissan-skyline-sedan-debuts-4.jpg</image:loc>
-      <image:title>Nissan Skyline Globally Debuts - 3L Twin-Turbo V6, Manual, RWD</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/nissan-skyline-globally-debuts-3l-twin-turbo-v6-manual-rwd/</loc>
-    <lastmod>2026-12-15T12:46:08+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-nissan-skyline-sedan-debuts-4.jpg</image:loc>
-      <image:title>Nissan Skyline Globally Debuts - 3L Twin-Turbo V6, Manual, RWD</image:title>
     </image:image>
   </url>
 </urlset>
