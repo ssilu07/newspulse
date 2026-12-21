@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-20T21:46:59Z</lastmod>
+    <lastmod>2026-12-21T01:34:16Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-20T21:46:59Z</lastmod>
+    <lastmod>2026-12-21T01:34:16Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-20T21:46:59Z</lastmod>
+    <lastmod>2026-12-21T01:34:16Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-20T21:46:59Z</lastmod>
+    <lastmod>2026-12-21T01:34:16Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-20T21:46:59Z</lastmod>
+    <lastmod>2026-12-21T01:34:16Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-20T21:46:59Z</lastmod>
+    <lastmod>2026-12-21T01:34:16Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mercedes-benz-explains-why-2-in-5-luxury-cars-will-be-electric/</loc>
+    <lastmod>2026-12-21T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mercedes_benz_ceo_about_electric_car_luxury_segment_538f601d34.webp</image:loc>
+      <image:title>Mercedes Benz Explains Why 2 In 5 Luxury Cars Will Be Electric</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mercedes-benz-explains-why-2-in-5-luxury-cars-will-be-electric/</loc>
+    <lastmod>2026-12-21T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mercedes_benz_ceo_about_electric_car_luxury_segment_538f601d34.webp</image:loc>
+      <image:title>Mercedes Benz Explains Why 2 In 5 Luxury Cars Will Be Electric</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/new-tata-tiagoev-ownership-review-man-reveals-why-he-bought-it-as/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-nissan-skyline-sedan-debuts-4.jpg</image:loc>
       <image:title>Nissan Skyline Globally Debuts - 3L Twin-Turbo V6, Manual, RWD</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/government-proposes-mandatory-abs-for-all-two-wheelers-from-april/</loc>
-    <lastmod>2026-12-15T12:34:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/TVS-Jupiter-125-ABS-1.jpeg</image:loc>
-      <image:title>Government Proposes Mandatory ABS For All Two-Wheelers From April 2028</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/government-proposes-mandatory-abs-for-all-two-wheelers-from-april/</loc>
-    <lastmod>2026-12-15T12:34:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/TVS-Jupiter-125-ABS-1.jpeg</image:loc>
-      <image:title>Government Proposes Mandatory ABS For All Two-Wheelers From April 2028</image:title>
     </image:image>
   </url>
 </urlset>

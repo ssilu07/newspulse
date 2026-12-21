@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/mercedes-benz-explains-why-2-in-5-luxury-cars-will-be-electric/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T01:15:00+00:00</news:publication_date>
+      <news:title>Mercedes Benz Explains Why 2 In 5 Luxury Cars Will Be Electric</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mercedes_benz_ceo_about_electric_car_luxury_segment_538f601d34.webp</image:loc>
+      <image:title>Mercedes Benz Explains Why 2 In 5 Luxury Cars Will Be Electric</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/new-tata-tiagoev-ownership-review-man-reveals-why-he-bought-it-as/</loc>
     <news:news>
       <news:publication>
@@ -660,21 +675,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/11_upcoming_tatap_suvs_9b67218bf2.webp</image:loc>
       <image:title>11 Upcoming Tata SUVs Starting January 2027: Safari.EV To Kuno</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-activa-is-top-selling-scooter-bajaj-chetak-no1-electric-sco/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:15:00+00:00</news:publication_date>
-      <news:title>Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_activa_bajaj_chetak_november_26f534984f.webp</image:loc>
-      <image:title>Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November</image:title>
     </image:image>
   </url>
 </urlset>
