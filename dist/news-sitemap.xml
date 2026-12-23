@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/indias-ethanol-makers-to-govt-unable-to-produce-enough-ethanol-fo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:49:41+00:00</news:publication_date>
+      <news:title>India&#x27;s Ethanol Makers To Govt: Unable To Produce Enough Ethanol For E20 Petrol</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Ethanol_Makers_Demand_Imported_Maize_For_E20_Petrol_Featured_d369bc3e81.webp</image:loc>
+      <image:title>India&#x27;s Ethanol Makers To Govt: Unable To Produce Enough Ethanol For E20 Petrol</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/ktm-sales-breakup-nov-2026-125-160-200-250-350-390/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:07:44+00:00</news:publication_date>
+      <news:title>KTM Sales Breakup Nov 2026 - 125, 160, 200, 250, 350, 390</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/ktm-160-duke-updated-reach-showrooms-6.jpg</image:loc>
+      <image:title>KTM Sales Breakup Nov 2026 - 125, 160, 200, 250, 350, 390</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-confirms-4-new-suvs-for-2027-bayon-cng-to-all-new-creta/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:27:16+00:00</news:publication_date>
+      <news:title>Hyundai Confirms 4 New SUVs For 2027: Bayon CNG To All New Creta</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Hyundai_s_Four_New_SU_Vs_For_2027_Featured_04941f08b3.webp</image:loc>
+      <image:title>Hyundai Confirms 4 New SUVs For 2027: Bayon CNG To All New Creta</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/3-new-skodas-confirmed-for-2027-peaq-to-updated-kylaq/</loc>
     <news:news>
       <news:publication>
@@ -720,36 +765,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/honda_alpha_only_electric_car_transferable_battery_warranty_featured_bc6d1d2916.webp</image:loc>
       <image:title>Honda Alpha Is The Only EV With Transferable Battery Warranty For Higher Resale Value</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/delhi-bangalore-and-chennai-are-indias-3-most-dangerous-cities-to/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:09:34+00:00</news:publication_date>
-      <news:title>Delhi, Bangalore And Chennai Are India&#x27;s 3 Most Dangerous Cities To Drive/Ride</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_Most_Dangerous_Cities_To_Drive_Ride_Delhi_Bangalore_And_Chennai_Featured_d1061adfaa.webp</image:loc>
-      <image:title>Delhi, Bangalore And Chennai Are India&#x27;s 3 Most Dangerous Cities To Drive/Ride</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/volvos-global-crisis-what-does-it-mean-for-its-india-operations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T13:30:49+00:00</news:publication_date>
-      <news:title>Volvo&#x27;s Global Crisis - What Does It Mean For Its India Operations?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/volvo-EX90-ES90-India.jpg</image:loc>
-      <image:title>Volvo&#x27;s Global Crisis - What Does It Mean For Its India Operations?</image:title>
     </image:image>
   </url>
 </urlset>
