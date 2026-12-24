@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-24T13:17:30Z</lastmod>
+    <lastmod>2026-12-24T16:43:43Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-24T13:17:30Z</lastmod>
+    <lastmod>2026-12-24T16:43:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-24T13:17:30Z</lastmod>
+    <lastmod>2026-12-24T16:43:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-24T13:17:30Z</lastmod>
+    <lastmod>2026-12-24T16:43:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-24T13:17:30Z</lastmod>
+    <lastmod>2026-12-24T16:43:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-24T13:17:30Z</lastmod>
+    <lastmod>2026-12-24T16:43:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/compressed-biogas-cbg-blending-in-transport-cng-to-rise-to-3-perc/</loc>
+    <lastmod>2026-12-24T16:09:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/cbg_blending_in_cng_to_rise_to_3_featured_56a132860d.webp</image:loc>
+      <image:title>Compressed Biogas (CBG) Blending In Transport CNG To Rise To 3 Percent Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/compressed-biogas-cbg-blending-in-transport-cng-to-rise-to-3-perc/</loc>
+    <lastmod>2026-12-24T16:09:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/cbg_blending_in_cng_to_rise_to_3_featured_56a132860d.webp</image:loc>
+      <image:title>Compressed Biogas (CBG) Blending In Transport CNG To Rise To 3 Percent Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jaguar-land-rover-loses-copyright-claim-against-byd-but-defender-/</loc>
+    <lastmod>2026-12-24T15:57:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/JLR_Loses_Case_Against_BYD_But_Ti7_Still_Banned_EU_Featured_9d7739d298.webp</image:loc>
+      <image:title>Jaguar-Land Rover Loses Copyright Claim Against BYD, But Defender-Like Ti7 Still Banned In EU</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/jaguar-land-rover-loses-copyright-claim-against-byd-but-defender-/</loc>
+    <lastmod>2026-12-24T15:57:18+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/JLR_Loses_Case_Against_BYD_But_Ti7_Still_Banned_EU_Featured_9d7739d298.webp</image:loc>
+      <image:title>Jaguar-Land Rover Loses Copyright Claim Against BYD, But Defender-Like Ti7 Still Banned In EU</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-motors-wants-to-sell-avinya-luxury-evs-from-separate-dealers/</loc>
+    <lastmod>2026-12-24T14:58:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Tata_Planning_Separate_Dealerships_For_Avinya_Luxury_Electric_Cars_Featured_81c4838034.webp</image:loc>
+      <image:title>Tata Motors Wants To Sell Avinya Luxury EVs From Separate Dealerships</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-motors-wants-to-sell-avinya-luxury-evs-from-separate-dealers/</loc>
+    <lastmod>2026-12-24T14:58:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Tata_Planning_Separate_Dealerships_For_Avinya_Luxury_Electric_Cars_Featured_81c4838034.webp</image:loc>
+      <image:title>Tata Motors Wants To Sell Avinya Luxury EVs From Separate Dealerships</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/its-official-shoffr-electric-airport-taxi-service-has-shut-down-c/</loc>
@@ -355,6 +415,26 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2024/12/bajaj-freedom-cng-price-cut-december-2024-cover.jpg</image:loc>
       <image:title>Bajaj Freedom CNG Price Hiked Up To Rs 2K - Base, Mid Variants Axed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mercedes-gle-gls-facelifts-india-launch-on-jan-7th-2027-details/</loc>
+    <lastmod>2026-12-24T03:24:13+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2027-mercedes-benz-gle-gls-india-launch-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mercedes-gle-gls-facelifts-india-launch-on-jan-7th-2027-details/</loc>
+    <lastmod>2026-12-24T03:24:13+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2027-mercedes-benz-gle-gls-india-launch-1.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
   <url>
@@ -2955,86 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/Mercedes-AMG-G-63-Offroad-Pro-3.jpg</image:loc>
       <image:title>Mercedes-Benz Cars To Get Cheaper By Up To Rs. 65 Lakh - Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/marutis-new-rs-65-lakh-suv-can-it-succeed-where-the-ignis-couldnt/</loc>
-    <lastmod>2026-12-18T11:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_y43_ignis_replacement_7e00dfe25e.webp</image:loc>
-      <image:title>Maruti&#x27;s New Rs 6.5 Lakh SUV: Can It Succeed Where The Ignis Couldn&#x27;t?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/marutis-new-rs-65-lakh-suv-can-it-succeed-where-the-ignis-couldnt/</loc>
-    <lastmod>2026-12-18T11:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_y43_ignis_replacement_7e00dfe25e.webp</image:loc>
-      <image:title>Maruti&#x27;s New Rs 6.5 Lakh SUV: Can It Succeed Where The Ignis Couldn&#x27;t?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ktm-490-duke-with-twin-cyl-engine-spied-launch-2027/</loc>
-    <lastmod>2026-12-18T10:54:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/upcoming-ktm-490-duke-spied-testing-in-austria-cover.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/ktm-490-duke-with-twin-cyl-engine-spied-launch-2027/</loc>
-    <lastmod>2026-12-18T10:54:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/upcoming-ktm-490-duke-spied-testing-in-austria-cover.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-y43-latest-spy-shots-show-it-in-an-ev-charging-station/</loc>
-    <lastmod>2026-12-18T10:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_y43_at_ev_charging_station_da575e3a02.webp</image:loc>
-      <image:title>Maruti Y43: Latest Spy Shots Show It In An EV Charging Station</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/maruti-y43-latest-spy-shots-show-it-in-an-ev-charging-station/</loc>
-    <lastmod>2026-12-18T10:25:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_y43_at_ev_charging_station_da575e3a02.webp</image:loc>
-      <image:title>Maruti Y43: Latest Spy Shots Show It In An EV Charging Station</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indias-most-affordable-harley-davidson-launching-in-january/</loc>
-    <lastmod>2026-12-18T10:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/harley_davidson_x350t_launch_in_2027_488c09da4e.webp</image:loc>
-      <image:title>India&#x27;s most affordable Harley Davidson launching in January</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/indias-most-affordable-harley-davidson-launching-in-january/</loc>
-    <lastmod>2026-12-18T10:05:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/harley_davidson_x350t_launch_in_2027_488c09da4e.webp</image:loc>
-      <image:title>India&#x27;s most affordable Harley Davidson launching in January</image:title>
     </image:image>
   </url>
 </urlset>
