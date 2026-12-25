@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-25T13:06:06Z</lastmod>
+    <lastmod>2026-12-25T16:44:56Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-25T13:06:06Z</lastmod>
+    <lastmod>2026-12-25T16:44:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-25T13:06:06Z</lastmod>
+    <lastmod>2026-12-25T16:44:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-25T13:06:06Z</lastmod>
+    <lastmod>2026-12-25T16:44:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-25T13:06:06Z</lastmod>
+    <lastmod>2026-12-25T16:44:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-25T13:06:06Z</lastmod>
+    <lastmod>2026-12-25T16:44:56Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/anand-mahindra-drives-flagship-beacon-electric-suv-ahead-of-11th-/</loc>
+    <lastmod>2026-12-25T15:37:21+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Anand_Mahindra_s_Beacon_EV_Gift_Test_Drive_Christmas_Featured_564bc91435.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/anand-mahindra-drives-flagship-beacon-electric-suv-ahead-of-11th-/</loc>
+    <lastmod>2026-12-25T15:37:21+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Anand_Mahindra_s_Beacon_EV_Gift_Test_Drive_Christmas_Featured_564bc91435.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-owned-norton-to-launch-in-india-on-republic-day-2027-three-pr/</loc>
+    <lastmod>2026-12-25T14:28:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Norton_Motorcycles_Launch_India_26th_January_2027_Featured_d78ab72c1e.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tvs-owned-norton-to-launch-in-india-on-republic-day-2027-three-pr/</loc>
+    <lastmod>2026-12-25T14:28:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Norton_Motorcycles_Launch_India_26th_January_2027_Featured_d78ab72c1e.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sonet-crosses-6-lakh-sales-in-india-nearly-one-in-four-buyers/</loc>
+    <lastmod>2026-12-25T13:44:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_sonet_6_lakh_sold_in_india_featured_37f29dc647.webp</image:loc>
+      <image:title>Kia Sonet Crosses 6 Lakh Sales In India: Nearly One In Four Buyers Opt For Automatics</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-sonet-crosses-6-lakh-sales-in-india-nearly-one-in-four-buyers/</loc>
+    <lastmod>2026-12-25T13:44:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_sonet_6_lakh_sold_in_india_featured_37f29dc647.webp</image:loc>
+      <image:title>Kia Sonet Crosses 6 Lakh Sales In India: Nearly One In Four Buyers Opt For Automatics</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/mahindra-vision-s-spotted-testing-again-ahead-of-launch/</loc>
@@ -2975,66 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/powerbank_charges_ev_video_6554950c2d.webp</image:loc>
       <image:title>Man Uses Power Bank To Charge EV: Is This Practical? [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tatas-ev-service-and-support-to-take-a-quantum-leap-1000-more-wor/</loc>
-    <lastmod>2026-12-19T10:58:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_big_plan_to_improve_service_support_52d00a0298.webp</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tatas-ev-service-and-support-to-take-a-quantum-leap-1000-more-wor/</loc>
-    <lastmod>2026-12-19T10:58:06+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_big_plan_to_improve_service_support_52d00a0298.webp</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/yamaha-sales-breakup-nov-2026-rayzr-xsr-fascino-rz-r15-mt15-aerox/</loc>
-    <lastmod>2026-12-19T09:26:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/03/yamaha-r15-sales-new.jpeg</image:loc>
-      <image:title>Yamaha Sales Breakup Nov 2026 - RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/yamaha-sales-breakup-nov-2026-rayzr-xsr-fascino-rz-r15-mt15-aerox/</loc>
-    <lastmod>2026-12-19T09:26:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/03/yamaha-r15-sales-new.jpeg</image:loc>
-      <image:title>Yamaha Sales Breakup Nov 2026 - RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-2026-vw-virtus-facelift-driven-better-than-before/</loc>
-    <lastmod>2026-12-19T08:33:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/vw-virtus-facelift-front-three-quarters.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-2026-vw-virtus-facelift-driven-better-than-before/</loc>
-    <lastmod>2026-12-19T08:33:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/vw-virtus-facelift-front-three-quarters.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>

@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/anand-mahindra-drives-flagship-beacon-electric-suv-ahead-of-11th-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:37:21+00:00</news:publication_date>
+      <news:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Anand_Mahindra_s_Beacon_EV_Gift_Test_Drive_Christmas_Featured_564bc91435.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-owned-norton-to-launch-in-india-on-republic-day-2027-three-pr/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T14:28:26+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Norton_Motorcycles_Launch_India_26th_January_2027_Featured_d78ab72c1e.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sonet-crosses-6-lakh-sales-in-india-nearly-one-in-four-buyers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:44:07+00:00</news:publication_date>
+      <news:title>Kia Sonet Crosses 6 Lakh Sales In India: Nearly One In Four Buyers Opt For Automatics</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kia_sonet_6_lakh_sold_in_india_featured_37f29dc647.webp</image:loc>
+      <image:title>Kia Sonet Crosses 6 Lakh Sales In India: Nearly One In Four Buyers Opt For Automatics</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/mahindra-vision-s-spotted-testing-again-ahead-of-launch/</loc>
     <news:news>
       <news:publication>
@@ -735,51 +780,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/new_generation_toyota_fortuner_imagined_4f5dd9ae96.webp</image:loc>
       <image:title>All-New Toyota Fortuner Ready For Official Reveal In 2027: What It&#x27;ll Look Like</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/indias-ethanol-makers-to-govt-unable-to-produce-enough-ethanol-fo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:49:41+00:00</news:publication_date>
-      <news:title>India&#x27;s Ethanol Makers To Govt: Unable To Produce Enough Ethanol For E20 Petrol</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Ethanol_Makers_Demand_Imported_Maize_For_E20_Petrol_Featured_d369bc3e81.webp</image:loc>
-      <image:title>India&#x27;s Ethanol Makers To Govt: Unable To Produce Enough Ethanol For E20 Petrol</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ktm-sales-breakup-nov-2026-125-160-200-250-350-390/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:07:44+00:00</news:publication_date>
-      <news:title>KTM Sales Breakup Nov 2026 - 125, 160, 200, 250, 350, 390</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/ktm-160-duke-updated-reach-showrooms-6.jpg</image:loc>
-      <image:title>KTM Sales Breakup Nov 2026 - 125, 160, 200, 250, 350, 390</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-confirms-4-new-suvs-for-2027-bayon-cng-to-all-new-creta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:27:16+00:00</news:publication_date>
-      <news:title>Hyundai Confirms 4 New SUVs For 2027: Bayon CNG To All New Creta</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Hyundai_s_Four_New_SU_Vs_For_2027_Featured_04941f08b3.webp</image:loc>
-      <image:title>Hyundai Confirms 4 New SUVs For 2027: Bayon CNG To All New Creta</image:title>
     </image:image>
   </url>
 </urlset>
