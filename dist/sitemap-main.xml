@@ -3,39 +3,119 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-24T23:06:24Z</lastmod>
+    <lastmod>2026-12-25T02:46:46Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-24T23:06:24Z</lastmod>
+    <lastmod>2026-12-25T02:46:46Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-24T23:06:24Z</lastmod>
+    <lastmod>2026-12-25T02:46:46Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-24T23:06:24Z</lastmod>
+    <lastmod>2026-12-25T02:46:46Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-24T23:06:24Z</lastmod>
+    <lastmod>2026-12-25T02:46:46Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-24T23:06:24Z</lastmod>
+    <lastmod>2026-12-25T02:46:46Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sonet-gets-past-6-lakh-unit-sales-milestone-in-india/</loc>
+    <lastmod>2026-12-25T02:30:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/2026-Kia-Sonet.jpg</image:loc>
+      <image:title>Kia Sonet Gets Past 6 Lakh Unit Sales Milestone In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-sonet-gets-past-6-lakh-unit-sales-milestone-in-india/</loc>
+    <lastmod>2026-12-25T02:30:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/2026-Kia-Sonet.jpg</image:loc>
+      <image:title>Kia Sonet Gets Past 6 Lakh Unit Sales Milestone In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-beacon-premium-electric-suv-everything-we-know-so-far/</loc>
+    <lastmod>2026-12-25T02:19:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_ev_what_we_know_so_far_featured_4a37855bd6.webp</image:loc>
+      <image:title>Mahindra Beacon Premium Electric SUV: Everything We Know So Far</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-beacon-premium-electric-suv-everything-we-know-so-far/</loc>
+    <lastmod>2026-12-25T02:19:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_ev_what_we_know_so_far_featured_4a37855bd6.webp</image:loc>
+      <image:title>Mahindra Beacon Premium Electric SUV: Everything We Know So Far</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-to-launch-its-sportiest-car-for-india-soon-colour-already-a/</loc>
+    <lastmod>2026-12-25T01:52:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/prelude_colour_featured_f477ba19a5.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-to-launch-its-sportiest-car-for-india-soon-colour-already-a/</loc>
+    <lastmod>2026-12-25T01:52:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/prelude_colour_featured_f477ba19a5.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-toyota-suvs-launching-next-year/</loc>
+    <lastmod>2026-12-25T01:17:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_new_toyota_suvs_launching_2027_featured_433488a1d5.webp</image:loc>
+      <image:title>3 New Toyota SUVs Launching Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/3-new-toyota-suvs-launching-next-year/</loc>
+    <lastmod>2026-12-25T01:17:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_new_toyota_suvs_launching_2027_featured_433488a1d5.webp</image:loc>
+      <image:title>3 New Toyota SUVs Launching Next Year</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/compressed-biogas-cbg-blending-in-transport-cng-to-rise-to-3-perc/</loc>
@@ -2955,86 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/mahindra_teases_beacon_suv_2c8225955f.webp</image:loc>
       <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-47m/</loc>
-    <lastmod>2026-12-18T14:26:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-electric-suv-teased.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-47m/</loc>
-    <lastmod>2026-12-18T14:26:09+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-electric-suv-teased.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-names-its-flagship-electric-suv-beacon-unveil-on-january/</loc>
-    <lastmod>2026-12-18T14:20:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mahindra-Beacon-Electric-SUV.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-names-its-flagship-electric-suv-beacon-unveil-on-january/</loc>
-    <lastmod>2026-12-18T14:20:53+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mahindra-Beacon-Electric-SUV.jpg</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/next-gen-bmw-m3-leaked-an-entire-year-before-official-debut/</loc>
-    <lastmod>2026-12-18T11:30:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Next-Gen-BMW-M3.jpg</image:loc>
-      <image:title>Next-Gen BMW M3 Leaked An Entire Year Before Official Debut</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/next-gen-bmw-m3-leaked-an-entire-year-before-official-debut/</loc>
-    <lastmod>2026-12-18T11:30:28+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Next-Gen-BMW-M3.jpg</image:loc>
-      <image:title>Next-Gen BMW M3 Leaked An Entire Year Before Official Debut</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mercedes-benz-cars-to-get-cheaper-by-up-to-rs-65-lakh-heres-why/</loc>
-    <lastmod>2026-12-18T11:10:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/Mercedes-AMG-G-63-Offroad-Pro-3.jpg</image:loc>
-      <image:title>Mercedes-Benz Cars To Get Cheaper By Up To Rs. 65 Lakh - Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mercedes-benz-cars-to-get-cheaper-by-up-to-rs-65-lakh-heres-why/</loc>
-    <lastmod>2026-12-18T11:10:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/Mercedes-AMG-G-63-Offroad-Pro-3.jpg</image:loc>
-      <image:title>Mercedes-Benz Cars To Get Cheaper By Up To Rs. 65 Lakh - Here&#x27;s Why</image:title>
     </image:image>
   </url>
 </urlset>

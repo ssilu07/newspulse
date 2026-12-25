@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/kia-sonet-gets-past-6-lakh-unit-sales-milestone-in-india/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:30:33+00:00</news:publication_date>
+      <news:title>Kia Sonet Gets Past 6 Lakh Unit Sales Milestone In India</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/2026-Kia-Sonet.jpg</image:loc>
+      <image:title>Kia Sonet Gets Past 6 Lakh Unit Sales Milestone In India</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-beacon-premium-electric-suv-everything-we-know-so-far/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:19:00+00:00</news:publication_date>
+      <news:title>Mahindra Beacon Premium Electric SUV: Everything We Know So Far</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_ev_what_we_know_so_far_featured_4a37855bd6.webp</image:loc>
+      <image:title>Mahindra Beacon Premium Electric SUV: Everything We Know So Far</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-to-launch-its-sportiest-car-for-india-soon-colour-already-a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:52:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/prelude_colour_featured_f477ba19a5.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-toyota-suvs-launching-next-year/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:17:00+00:00</news:publication_date>
+      <news:title>3 New Toyota SUVs Launching Next Year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_new_toyota_suvs_launching_2027_featured_433488a1d5.webp</image:loc>
+      <image:title>3 New Toyota SUVs Launching Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/compressed-biogas-cbg-blending-in-transport-cng-to-rise-to-3-perc/</loc>
     <news:news>
       <news:publication>
@@ -600,51 +660,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Tata_Sierra_With_260_Bhp_Toyota_Fortuner_Diesel_Engine_1fbe88664e.webp</image:loc>
       <image:title>Tata Sierra With 260 BHP Fortuner Diesel Engine On Video</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-beacon-electric-suv-teased-again-revealing-multiple-deta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T02:30:20+00:00</news:publication_date>
-      <news:title>Mahindra Beacon Electric SUV Teased Again Revealing Multiple Details</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Beacon_01_Spaced_1400x800.jpg</image:loc>
-      <image:title>Mahindra Beacon Electric SUV Teased Again Revealing Multiple Details</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hardik-pandya-got-me-a-kia-seltos-without-the-6-month-waiting-per/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T02:05:00+00:00</news:publication_date>
-      <news:title>Delivery Timeline Crisis: Real Waiting Period On Top Selling SUVs &amp; Dealer Backdoor Truth</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/indian_cricket_physio_arun_kanade_kia_seltos_hardik_pandya_featured_0b8a059c7c.webp</image:loc>
-      <image:title>Delivery Timeline Crisis: Real Waiting Period On Top Selling SUVs &amp; Dealer Backdoor Truth</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-to-launch-4-sub-10-lakh-rupee-suvs-next-year-all-you-need-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T01:15:00+00:00</news:publication_date>
-      <news:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_suzuki_4_upcoming_sub_10_lakh_rupee_suvs_featured_a54536bf94.webp</image:loc>
-      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
