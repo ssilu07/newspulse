@@ -3,39 +3,259 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-25T02:46:46Z</lastmod>
+    <lastmod>2026-12-25T09:16:07Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-25T02:46:46Z</lastmod>
+    <lastmod>2026-12-25T09:16:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-25T02:46:46Z</lastmod>
+    <lastmod>2026-12-25T09:16:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-25T02:46:46Z</lastmod>
+    <lastmod>2026-12-25T09:16:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-25T02:46:46Z</lastmod>
+    <lastmod>2026-12-25T09:16:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-25T02:46:46Z</lastmod>
+    <lastmod>2026-12-25T09:16:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/byd-wins-legal-battle-against-jlr-over-defender-lookalike-suv/</loc>
+    <lastmod>2026-12-25T08:30:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/BYD-Ti7-2.jpg</image:loc>
+      <image:title>BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/byd-wins-legal-battle-against-jlr-over-defender-lookalike-suv/</loc>
+    <lastmod>2026-12-25T08:30:45+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/BYD-Ti7-2.jpg</image:loc>
+      <image:title>BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/flex-fuel-vehicles-get-up-to-rs-1-lakh-subsidy-in-this-state-wago/</loc>
+    <lastmod>2026-12-25T08:01:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/flex_fuel_vehicles_subsidy_bihar_0180eb911b.webp</image:loc>
+      <image:title>Flex-Fuel Vehicles Get Up To Rs 1 Lakh Subsidy In This State: WagonR, Innova Hycross Get 1 Lakh Cheaper!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/flex-fuel-vehicles-get-up-to-rs-1-lakh-subsidy-in-this-state-wago/</loc>
+    <lastmod>2026-12-25T08:01:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/flex_fuel_vehicles_subsidy_bihar_0180eb911b.webp</image:loc>
+      <image:title>Flex-Fuel Vehicles Get Up To Rs 1 Lakh Subsidy In This State: WagonR, Innova Hycross Get 1 Lakh Cheaper!</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-beacon-spied-with-5-screens-digital-orvm-before-11th-jan/</loc>
+    <lastmod>2026-12-25T07:44:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-beacon-flagship-suv-5-screens-confirmed-4.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-beacon-spied-with-5-screens-digital-orvm-before-11th-jan/</loc>
+    <lastmod>2026-12-25T07:44:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-beacon-flagship-suv-5-screens-confirmed-4.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-royal-enfield-roadster-spied-res-first-250cc/</loc>
+    <lastmod>2026-12-25T06:14:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-royal-enfield-250cc-bike-spied-cover.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-royal-enfield-roadster-spied-res-first-250cc/</loc>
+    <lastmod>2026-12-25T06:14:46+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-royal-enfield-250cc-bike-spied-cover.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/250cc-royal-enfield-spied-for-the-first-time/</loc>
+    <lastmod>2026-12-25T06:01:54+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/all_new_royal_enfield_250cc_bike_spied_1st_time_featured_be64f632e5.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/250cc-royal-enfield-spied-for-the-first-time/</loc>
+    <lastmod>2026-12-25T06:01:54+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/all_new_royal_enfield_250cc_bike_spied_1st_time_featured_be64f632e5.webp</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/how-keralas-car-guys-celebrated-christmas-from-luxury-car-meets-t/</loc>
+    <lastmod>2026-12-25T05:42:16+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kerala_car_guys_celebrate_christmas_4b114e8563.webp</image:loc>
+      <image:title>The Truth Revealed: How Kerala&#x27;s Car Guys Celebrated Christmas: From Luxury Car Meets To RC Car Rally</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/how-keralas-car-guys-celebrated-christmas-from-luxury-car-meets-t/</loc>
+    <lastmod>2026-12-25T05:42:16+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/kerala_car_guys_celebrate_christmas_4b114e8563.webp</image:loc>
+      <image:title>The Truth Revealed: How Kerala&#x27;s Car Guys Celebrated Christmas: From Luxury Car Meets To RC Car Rally</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/6-upcoming-mpvs-to-watch-out-for-in-2027-hybrid-ev-phev-more/</loc>
+    <lastmod>2026-12-25T04:00:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/Maruti-Suzuki-YMC-Rendered-2.jpg</image:loc>
+      <image:title>6 Upcoming MPVs To Watch Out For In 2027 - Hybrid, EV, PHEV &amp; More</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/6-upcoming-mpvs-to-watch-out-for-in-2027-hybrid-ev-phev-more/</loc>
+    <lastmod>2026-12-25T04:00:53+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/Maruti-Suzuki-YMC-Rendered-2.jpg</image:loc>
+      <image:title>6 Upcoming MPVs To Watch Out For In 2027 - Hybrid, EV, PHEV &amp; More</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-mulling-arena-nexa-style-showrooms-focus-on-retail-service/</loc>
+    <lastmod>2026-12-25T03:34:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/tata-cars-new-dealership-look.jpg</image:loc>
+      <image:title>Tata Mulling Arena-Nexa Style Showrooms - Focus On Retail, Service</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-mulling-arena-nexa-style-showrooms-focus-on-retail-service/</loc>
+    <lastmod>2026-12-25T03:34:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/tata-cars-new-dealership-look.jpg</image:loc>
+      <image:title>Tata Mulling Arena-Nexa Style Showrooms - Focus On Retail, Service</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/your-dashcam-is-worthless-without-this-paper-video/</loc>
+    <lastmod>2026-12-25T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/dashcam_certification_eed77da101.webp</image:loc>
+      <image:title>Your Dashcam Is Worthless Without This Paper [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/your-dashcam-is-worthless-without-this-paper-video/</loc>
+    <lastmod>2026-12-25T03:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/dashcam_certification_eed77da101.webp</image:loc>
+      <image:title>Your Dashcam Is Worthless Without This Paper [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/kia-sonet-achieves-6-lakh-sales-milestone-before-new-gen-launch/</loc>
+    <lastmod>2026-12-25T03:12:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2024/03/new-affordable-kia-sonet-sunroof-variants.jpg</image:loc>
+      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/kia-sonet-achieves-6-lakh-sales-milestone-before-new-gen-launch/</loc>
+    <lastmod>2026-12-25T03:12:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2024/03/new-affordable-kia-sonet-sunroof-variants.jpg</image:loc>
+      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/five-7-seat-suvs-launching-in-2-months-renault-boreal-to-mahindra/</loc>
+    <lastmod>2026-12-25T02:48:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_new_7_seat_suvs_launching_soon_featured_4a2ebffe57.webp</image:loc>
+      <image:title>Five 7 Seat SUVs Launching In 2 Months: Renault Boreal To Mahindra Beacon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/five-7-seat-suvs-launching-in-2-months-renault-boreal-to-mahindra/</loc>
+    <lastmod>2026-12-25T02:48:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_new_7_seat_suvs_launching_soon_featured_4a2ebffe57.webp</image:loc>
+      <image:title>Five 7 Seat SUVs Launching In 2 Months: Renault Boreal To Mahindra Beacon</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/kia-sonet-gets-past-6-lakh-unit-sales-milestone-in-india/</loc>
@@ -2815,226 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/hero_splendor_honda_activa_will_get_abs_38b6544afb.webp</image:loc>
       <image:title>Even Hero Splendor And Honda Activa To get ABS From 2028</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-new-mg-hybrid-and-electric-cars-confirmed-for-2027/</loc>
-    <lastmod>2026-12-19T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/upcoming_mg_evs_and_hybrids_7f81ad6995.webp</image:loc>
-      <image:title>4 New MG Hybrid and Electric Cars Confirmed For 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/4-new-mg-hybrid-and-electric-cars-confirmed-for-2027/</loc>
-    <lastmod>2026-12-19T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/upcoming_mg_evs_and_hybrids_7f81ad6995.webp</image:loc>
-      <image:title>4 New MG Hybrid and Electric Cars Confirmed For 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mercedes-cbu-model-price-cut-up-to-rs-65-lakh-heres-why/</loc>
-    <lastmod>2026-12-19T03:13:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mercedes-benz-g-class.jpg</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mercedes-cbu-model-price-cut-up-to-rs-65-lakh-heres-why/</loc>
-    <lastmod>2026-12-19T03:13:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mercedes-benz-g-class.jpg</image:loc>
-      <image:title>Year-End Mega Clearance: Up To Rs 2 Lakh Off On Top SUVs - Variant-Wise Offers</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/10-upcoming-7-seaters-to-watch-out-for-in-2027-in-india/</loc>
-    <lastmod>2026-12-19T02:45:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/07/renault-boreal.jpg</image:loc>
-      <image:title>10+ Upcoming 7-Seaters To Watch Out For In 2027 In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/10-upcoming-7-seaters-to-watch-out-for-in-2027-in-india/</loc>
-    <lastmod>2026-12-19T02:45:38+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/07/renault-boreal.jpg</image:loc>
-      <image:title>10+ Upcoming 7-Seaters To Watch Out For In 2027 In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-electric-suvs-launching-in-january-2027/</loc>
-    <lastmod>2026-12-19T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_electric_suv_launches_january_2027_2f69a1f10e.webp</image:loc>
-      <image:title>3 Electric SUVs Launching In January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-electric-suvs-launching-in-january-2027/</loc>
-    <lastmod>2026-12-19T02:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_upcoming_electric_suv_launches_january_2027_2f69a1f10e.webp</image:loc>
-      <image:title>3 Electric SUVs Launching In January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ktm-490-duke-spied-in-near-production-guise-with-all-new-twin-cyl/</loc>
-    <lastmod>2026-12-19T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ktm_490_duke_spied_f3be1ad77e.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/ktm-490-duke-spied-in-near-production-guise-with-all-new-twin-cyl/</loc>
-    <lastmod>2026-12-19T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ktm_490_duke_spied_f3be1ad77e.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/11-upcoming-tata-suvs-starting-january-2027-safariev-to-kuno/</loc>
-    <lastmod>2026-12-19T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/11_upcoming_tatap_suvs_9b67218bf2.webp</image:loc>
-      <image:title>11 Upcoming Tata SUVs Starting January 2027: Safari.EV To Kuno</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/11-upcoming-tata-suvs-starting-january-2027-safariev-to-kuno/</loc>
-    <lastmod>2026-12-19T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/11_upcoming_tatap_suvs_9b67218bf2.webp</image:loc>
-      <image:title>11 Upcoming Tata SUVs Starting January 2027: Safari.EV To Kuno</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-activa-is-top-selling-scooter-bajaj-chetak-no1-electric-sco/</loc>
-    <lastmod>2026-12-19T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_activa_bajaj_chetak_november_26f534984f.webp</image:loc>
-      <image:title>Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-activa-is-top-selling-scooter-bajaj-chetak-no1-electric-sco/</loc>
-    <lastmod>2026-12-19T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_activa_bajaj_chetak_november_26f534984f.webp</image:loc>
-      <image:title>Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/</loc>
-    <lastmod>2026-12-18T16:20:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-Beacon-Name-Reveal-2.jpeg</image:loc>
-      <image:title>Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/</loc>
-    <lastmod>2026-12-18T16:20:22+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://dvps8uz7lyvra.cloudfront.net/wp-content/uploads/Mahindra-Beacon-Name-Reveal-2.jpeg</image:loc>
-      <image:title>Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-xuv3xo-e/</loc>
-    <lastmod>2026-12-18T15:46:25+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review-3.jpg</image:loc>
-      <image:title>Sub 4m SUV Sales Nov 2026 - Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-xuv3xo-e/</loc>
-    <lastmod>2026-12-18T15:46:25+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/07/new-brezza-booster-jet-review-3.jpg</image:loc>
-      <image:title>Sub 4m SUV Sales Nov 2026 - Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/how-india-plans-to-protect-tata-mahindra-electric-cars-from-the-e/</loc>
-    <lastmod>2026-12-18T15:40:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_eu_fta_how_india_will_protect_tata_mahindra_evs_b9910bebe8.webp</image:loc>
-      <image:title>The Truth Revealed: How India Plans To Protect Tata, Mahindra Electric Cars From the EU FTA</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/how-india-plans-to-protect-tata-mahindra-electric-cars-from-the-e/</loc>
-    <lastmod>2026-12-18T15:40:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_eu_fta_how_india_will_protect_tata_mahindra_evs_b9910bebe8.webp</image:loc>
-      <image:title>The Truth Revealed: How India Plans To Protect Tata, Mahindra Electric Cars From the EU FTA</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-beacon-electric-suv-teased-launch-jan-11/</loc>
-    <lastmod>2026-12-18T14:48:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_teases_beacon_suv_2c8225955f.webp</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-beacon-electric-suv-teased-launch-jan-11/</loc>
-    <lastmod>2026-12-18T14:48:19+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_teases_beacon_suv_2c8225955f.webp</image:loc>
-      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
