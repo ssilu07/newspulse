@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-is-preparing-an-electric-mpv-can-it-replicate-the-s/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:42:00+00:00</news:publication_date>
+      <news:title>Maruti Suzuki Is Preparing An Electric MPV: Can It Replicate The Success Of The Ertiga?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/maruti_ertiga_ymc_comparo_c9e06363f5.webp</image:loc>
+      <image:title>Maruti Suzuki Is Preparing An Electric MPV: Can It Replicate The Success Of The Ertiga?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-motorcycles-launching-in-january-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:41:00+00:00</news:publication_date>
+      <news:title>3 New Motorcycles Launching In January 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_New_Norton_Motorcycles_Launching_in_January_Featured_8d250bb0db.webp</image:loc>
+      <image:title>3 New Motorcycles Launching In January 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/the-only-ethanol-proof-petrol-cars-you-can-buy-in-india-today/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:42:02+00:00</news:publication_date>
+      <news:title>The Only Ethanol Proof Petrol Cars You Can Buy In India Today</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/india_only_flex_fuel_cars_11fd9bae46.webp</image:loc>
+      <image:title>The Only Ethanol Proof Petrol Cars You Can Buy In India Today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-ev-can-slow-down-for-potholes-says-anand-mahindra-in-new/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:34:27+00:00</news:publication_date>
+      <news:title>Mahindra EV Can Slow Down For Potholes</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-automatic-pothole.jpg</image:loc>
+      <image:title>Mahindra EV Can Slow Down For Potholes</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/5-upcoming-royal-enfield-motorcycles-in-2027-continental-gt-750-t/</loc>
     <news:news>
       <news:publication>
@@ -720,51 +780,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/JLR_Loses_Case_Against_BYD_But_Ti7_Still_Banned_EU_Featured_9d7739d298.webp</image:loc>
       <image:title>Jaguar-Land Rover Loses Copyright Claim Against BYD, But Defender-Like Ti7 Still Banned In EU</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-motors-wants-to-sell-avinya-luxury-evs-from-separate-dealers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T14:58:59+00:00</news:publication_date>
-      <news:title>Tata Motors Wants To Sell Avinya Luxury EVs From Separate Dealerships</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Tata_Planning_Separate_Dealerships_For_Avinya_Luxury_Electric_Cars_Featured_81c4838034.webp</image:loc>
-      <image:title>Tata Motors Wants To Sell Avinya Luxury EVs From Separate Dealerships</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/its-official-shoffr-electric-airport-taxi-service-has-shut-down-c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T13:01:13+00:00</news:publication_date>
-      <news:title>It&#x27;s Official: Shoffr Electric Airport Taxi Service Has Shut Down, Confirms Co-Founder Vikas Bardia</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/shoffr_shuts_down_operations_f844f43ca2.webp</image:loc>
-      <image:title>It&#x27;s Official: Shoffr Electric Airport Taxi Service Has Shut Down, Confirms Co-Founder Vikas Bardia</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/confirmed-ioniq-p-indias-first-hyundai-car-to-have-pleos-infotain/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T13:00:18+00:00</news:publication_date>
-      <news:title>Confirmed: Ioniq P India&#x27;s First Hyundai Car To Have Pleos Infotainment Unit</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ioniq_p_featured_fe57b1fa92.webp</image:loc>
-      <image:title>Confirmed: Ioniq P India&#x27;s First Hyundai Car To Have Pleos Infotainment Unit</image:title>
     </image:image>
   </url>
 </urlset>
