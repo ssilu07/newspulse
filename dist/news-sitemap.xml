@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/despite-eu-ban-3-times-more-buyers-interested-in-byd-ti7-phev-tha/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:37:33+00:00</news:publication_date>
+      <news:title>Despite EU Ban, 3 Times More Buyers Interested In BYD Ti7 PHEV Than Land Rover Defender: AutoTrader Report</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_times_more_buyer_interest_for_byd_t17_than_land_rover_defender_autotrader_report_featured_5ed07845b9.webp</image:loc>
+      <image:title>Despite EU Ban, 3 Times More Buyers Interested In BYD Ti7 PHEV Than Land Rover Defender: AutoTrader Report</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/maruti-suzuki-is-preparing-an-electric-mpv-can-it-replicate-the-s/</loc>
     <news:news>
       <news:publication>
@@ -750,36 +765,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/3_new_toyota_suvs_launching_2027_featured_433488a1d5.webp</image:loc>
       <image:title>3 New Toyota SUVs Launching Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/compressed-biogas-cbg-blending-in-transport-cng-to-rise-to-3-perc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:09:32+00:00</news:publication_date>
-      <news:title>Compressed Biogas (CBG) Blending In Transport CNG To Rise To 3 Percent Next Year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/cbg_blending_in_cng_to_rise_to_3_featured_56a132860d.webp</image:loc>
-      <image:title>Compressed Biogas (CBG) Blending In Transport CNG To Rise To 3 Percent Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jaguar-land-rover-loses-copyright-claim-against-byd-but-defender-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T15:57:18+00:00</news:publication_date>
-      <news:title>Jaguar-Land Rover Loses Copyright Claim Against BYD, But Defender-Like Ti7 Still Banned In EU</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/JLR_Loses_Case_Against_BYD_But_Ti7_Still_Banned_EU_Featured_9d7739d298.webp</image:loc>
-      <image:title>Jaguar-Land Rover Loses Copyright Claim Against BYD, But Defender-Like Ti7 Still Banned In EU</image:title>
     </image:image>
   </url>
 </urlset>

@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-26T15:49:49Z</lastmod>
+    <lastmod>2026-12-26T18:27:06Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-26T15:49:49Z</lastmod>
+    <lastmod>2026-12-26T18:27:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-26T15:49:49Z</lastmod>
+    <lastmod>2026-12-26T18:27:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-26T15:49:49Z</lastmod>
+    <lastmod>2026-12-26T18:27:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-26T15:49:49Z</lastmod>
+    <lastmod>2026-12-26T18:27:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-26T15:49:49Z</lastmod>
+    <lastmod>2026-12-26T18:27:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/despite-eu-ban-3-times-more-buyers-interested-in-byd-ti7-phev-tha/</loc>
+    <lastmod>2026-12-26T16:37:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_times_more_buyer_interest_for_byd_t17_than_land_rover_defender_autotrader_report_featured_5ed07845b9.webp</image:loc>
+      <image:title>Despite EU Ban, 3 Times More Buyers Interested In BYD Ti7 PHEV Than Land Rover Defender: AutoTrader Report</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/despite-eu-ban-3-times-more-buyers-interested-in-byd-ti7-phev-tha/</loc>
+    <lastmod>2026-12-26T16:37:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_times_more_buyer_interest_for_byd_t17_than_land_rover_defender_autotrader_report_featured_5ed07845b9.webp</image:loc>
+      <image:title>Despite EU Ban, 3 Times More Buyers Interested In BYD Ti7 PHEV Than Land Rover Defender: AutoTrader Report</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/maruti-suzuki-is-preparing-an-electric-mpv-can-it-replicate-the-s/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/january_2027_confirmed_launches_featured_35b4eaceb6.webp</image:loc>
       <image:title>3 Confirmed Launches Of January 2027: Tata Safari EV, Mahindra Beacon And Hyundai Ioniq P</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-sales-breakup-nov-2026-jupiter-apache-xl-iqube-raider-ntorq-r/</loc>
-    <lastmod>2026-12-20T13:35:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-tvs-apache-160-sales-high.jpg</image:loc>
-      <image:title>TVS Sales Breakup Nov 2026 - Jupiter, Apache, XL, iQube, Raider, Ntorq, Radeon, Ronin</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tvs-sales-breakup-nov-2026-jupiter-apache-xl-iqube-raider-ntorq-r/</loc>
-    <lastmod>2026-12-20T13:35:58+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-tvs-apache-160-sales-high.jpg</image:loc>
-      <image:title>TVS Sales Breakup Nov 2026 - Jupiter, Apache, XL, iQube, Raider, Ntorq, Radeon, Ronin</image:title>
     </image:image>
   </url>
 </urlset>
