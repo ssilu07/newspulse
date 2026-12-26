@@ -3,39 +3,119 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-25T23:04:18Z</lastmod>
+    <lastmod>2026-12-26T02:39:47Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-25T23:04:18Z</lastmod>
+    <lastmod>2026-12-26T02:39:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-25T23:04:18Z</lastmod>
+    <lastmod>2026-12-26T02:39:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-25T23:04:18Z</lastmod>
+    <lastmod>2026-12-26T02:39:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-25T23:04:18Z</lastmod>
+    <lastmod>2026-12-26T02:39:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-25T23:04:18Z</lastmod>
+    <lastmod>2026-12-26T02:39:47Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-ioniq-p-interior-caught-testing-revealing-new-details/</loc>
+    <lastmod>2026-12-26T02:30:27+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Hyundai-Inster-2.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-ioniq-p-interior-caught-testing-revealing-new-details/</loc>
+    <lastmod>2026-12-26T02:30:27+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Hyundai-Inster-2.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/combat-phev-how-its-built-at-the-brand-new-jsw-motors-factory-vid/</loc>
+    <lastmod>2026-12-26T02:25:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/JSW_Combat_PHEV_Chhatrapati_Sambhajinagar_AURIC_Factory_Production_Featured_608cabc604.webp</image:loc>
+      <image:title>Combat PHEV: How It&#x27;s Built At The Brand New JSW Motors Factory [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/combat-phev-how-its-built-at-the-brand-new-jsw-motors-factory-vid/</loc>
+    <lastmod>2026-12-26T02:25:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/JSW_Combat_PHEV_Chhatrapati_Sambhajinagar_AURIC_Factory_Production_Featured_608cabc604.webp</image:loc>
+      <image:title>Combat PHEV: How It&#x27;s Built At The Brand New JSW Motors Factory [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/january-unveil-dates-of-mahindra-beacon-tata-safari-ev-and-hyunda/</loc>
+    <lastmod>2026-12-26T01:51:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/January_2027_Electric_SUV_Unveil_Dates_Mahindra_Beacon_Tata_Safari_EV_Hyundai_IONIQ_P_Featured_340c68a35b.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/january-unveil-dates-of-mahindra-beacon-tata-safari-ev-and-hyunda/</loc>
+    <lastmod>2026-12-26T01:51:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/January_2027_Electric_SUV_Unveil_Dates_Mahindra_Beacon_Tata_Safari_EV_Hyundai_IONIQ_P_Featured_340c68a35b.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-to-unveil-2-new-suvs-in-january-2027-all-you-need-to-know/</loc>
+    <lastmod>2026-12-26T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_2_big_january_unveils_314a3c0f90.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-to-unveil-2-new-suvs-in-january-2027-all-you-need-to-know/</loc>
+    <lastmod>2026-12-26T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_2_big_january_unveils_314a3c0f90.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/anand-mahindra-drives-flagship-beacon-electric-suv-ahead-of-11th-/</loc>
@@ -2955,86 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/supreme_court_on_toll_collection_broken_roads_unfinished_highways_80f11317be.webp</image:loc>
       <image:title>Supreme Court: Reduce Or Suspend Toll For Broken Or Unfinished Highways</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/chinese-electric-supercar-beats-porsche-denza-z-racing-sets-new-r/</loc>
-    <lastmod>2026-12-19T13:42:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/denza_z_fastest_production_ev_eda923f887.webp</image:loc>
-      <image:title>Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/chinese-electric-supercar-beats-porsche-denza-z-racing-sets-new-r/</loc>
-    <lastmod>2026-12-19T13:42:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/denza_z_fastest_production_ev_eda923f887.webp</image:loc>
-      <image:title>Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/42m-to-45m-suv-sales-nov-2026-creta-victoris-seltos-vitara-sierra/</loc>
-    <lastmod>2026-12-19T13:35:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/02/new-hyundai-creta-sales-delivery.jpeg</image:loc>
-      <image:title>4.2m to 4.5m SUV Sales Nov 2026 - Creta, Victoris, Seltos, Vitara, Sierra, Hyryder, ROXX, Elevate, Bayon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/42m-to-45m-suv-sales-nov-2026-creta-victoris-seltos-vitara-sierra/</loc>
-    <lastmod>2026-12-19T13:35:15+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/02/new-hyundai-creta-sales-delivery.jpeg</image:loc>
-      <image:title>4.2m to 4.5m SUV Sales Nov 2026 - Creta, Victoris, Seltos, Vitara, Sierra, Hyryder, ROXX, Elevate, Bayon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-targets-major-after-sales-service-overhaul-in-2-years-heres-/</loc>
-    <lastmod>2026-12-19T12:30:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/tata-nexon-service-bay.jpg</image:loc>
-      <image:title>Tata Targets Major After-Sales Service Overhaul In 2 Years - Here&#x27;s The Plan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tata-targets-major-after-sales-service-overhaul-in-2-years-heres-/</loc>
-    <lastmod>2026-12-19T12:30:36+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/tata-nexon-service-bay.jpg</image:loc>
-      <image:title>Tata Targets Major After-Sales Service Overhaul In 2 Years - Here&#x27;s The Plan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/man-uses-power-bank-to-charge-ev-is-this-practical-video/</loc>
-    <lastmod>2026-12-19T11:41:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/powerbank_charges_ev_video_6554950c2d.webp</image:loc>
-      <image:title>Man Uses Power Bank To Charge EV: Is This Practical? [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/man-uses-power-bank-to-charge-ev-is-this-practical-video/</loc>
-    <lastmod>2026-12-19T11:41:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/powerbank_charges_ev_video_6554950c2d.webp</image:loc>
-      <image:title>Man Uses Power Bank To Charge EV: Is This Practical? [Video]</image:title>
     </image:image>
   </url>
 </urlset>

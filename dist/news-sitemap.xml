@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/hyundai-ioniq-p-interior-caught-testing-revealing-new-details/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:30:27+00:00</news:publication_date>
+      <news:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Hyundai-Inster-2.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/combat-phev-how-its-built-at-the-brand-new-jsw-motors-factory-vid/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:25:00+00:00</news:publication_date>
+      <news:title>Combat PHEV: How It&#x27;s Built At The Brand New JSW Motors Factory [Video]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/JSW_Combat_PHEV_Chhatrapati_Sambhajinagar_AURIC_Factory_Production_Featured_608cabc604.webp</image:loc>
+      <image:title>Combat PHEV: How It&#x27;s Built At The Brand New JSW Motors Factory [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/january-unveil-dates-of-mahindra-beacon-tata-safari-ev-and-hyunda/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:51:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/January_2027_Electric_SUV_Unveil_Dates_Mahindra_Beacon_Tata_Safari_EV_Hyundai_IONIQ_P_Featured_340c68a35b.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-to-unveil-2-new-suvs-in-january-2027-all-you-need-to-know/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:15:00+00:00</news:publication_date>
+      <news:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/hyundai_2_big_january_unveils_314a3c0f90.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/anand-mahindra-drives-flagship-beacon-electric-suv-ahead-of-11th-/</loc>
     <news:news>
       <news:publication>
@@ -750,36 +810,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/3_tata_evs_launching_in_2027_9060116c26.webp</image:loc>
       <image:title>3 All-New Tata EVs Confirmed For 2027: Safari.EV To Avinya X</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/newly-launched-honda-adv-160-scooter-first-ride-reviews-out-as-de/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:45:00+00:00</news:publication_date>
-      <news:title>Newly-Launched Honda ADV 160 Scooter: First Ride Reviews Out As Deliveries Commence [Video]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_adv_160_video_review_5db8bb6c29.webp</image:loc>
-      <image:title>Newly-Launched Honda ADV 160 Scooter: First Ride Reviews Out As Deliveries Commence [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/all-new-toyota-fortuner-ready-for-official-reveal-in-2027-what-it/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:15:00+00:00</news:publication_date>
-      <news:title>All-New Toyota Fortuner Ready For Official Reveal In 2027: What It&#x27;ll Look Like</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/new_generation_toyota_fortuner_imagined_4f5dd9ae96.webp</image:loc>
-      <image:title>All-New Toyota Fortuner Ready For Official Reveal In 2027: What It&#x27;ll Look Like</image:title>
     </image:image>
   </url>
 </urlset>
