@@ -3,39 +3,239 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-26T02:39:47Z</lastmod>
+    <lastmod>2026-12-26T08:52:07Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-26T02:39:47Z</lastmod>
+    <lastmod>2026-12-26T08:52:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-26T02:39:47Z</lastmod>
+    <lastmod>2026-12-26T08:52:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-26T02:39:47Z</lastmod>
+    <lastmod>2026-12-26T08:52:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-26T02:39:47Z</lastmod>
+    <lastmod>2026-12-26T08:52:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-26T02:39:47Z</lastmod>
+    <lastmod>2026-12-26T08:52:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-beacon-flagship-electric-suv-what-it-will-look-like/</loc>
+    <lastmod>2026-12-26T08:29:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_design_unmasked_8dc18f1da0.webp</image:loc>
+      <image:title>Mahindra Beacon Flagship Electric SUV: What It Will Look Like</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-beacon-flagship-electric-suv-what-it-will-look-like/</loc>
+    <lastmod>2026-12-26T08:29:34+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_design_unmasked_8dc18f1da0.webp</image:loc>
+      <image:title>Mahindra Beacon Flagship Electric SUV: What It Will Look Like</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/4-upcoming-kia-cars-of-2027-carnival-hybrid-to-all-new-sonet/</loc>
+    <lastmod>2026-12-26T07:29:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Kia_4_New_Cars_2027_Featured_bf989a26a1.webp</image:loc>
+      <image:title>4 Upcoming Kia Cars Of 2027: Carnival Hybrid To All New Sonet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/4-upcoming-kia-cars-of-2027-carnival-hybrid-to-all-new-sonet/</loc>
+    <lastmod>2026-12-26T07:29:26+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Kia_4_New_Cars_2027_Featured_bf989a26a1.webp</image:loc>
+      <image:title>4 Upcoming Kia Cars Of 2027: Carnival Hybrid To All New Sonet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/maruti-samurai-ymc-7-seat-electric-car-fresh-renders-out/</loc>
+    <lastmod>2026-12-26T06:27:44+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/maruti_ymc_samurai_render_457ac006d0.webp</image:loc>
+      <image:title>Maruti Samurai (YMC) 7-Seat Electric Car: Fresh Renders Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/maruti-samurai-ymc-7-seat-electric-car-fresh-renders-out/</loc>
+    <lastmod>2026-12-26T06:27:44+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/maruti_ymc_samurai_render_457ac006d0.webp</image:loc>
+      <image:title>Maruti Samurai (YMC) 7-Seat Electric Car: Fresh Renders Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/top-20-cng-cars-nov-2026-ertiga-brezza-nexon-aura-exter-clavis-vi/</loc>
+    <lastmod>2026-12-26T06:09:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/maruti-ertiga-cng-sales-new.jpeg</image:loc>
+      <image:title>Top 20 CNG Cars Nov 2026 - Ertiga, Brezza, Nexon, Aura, Exter, Clavis, Vitara, Aeris, XUV 3XO</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/top-20-cng-cars-nov-2026-ertiga-brezza-nexon-aura-exter-clavis-vi/</loc>
+    <lastmod>2026-12-26T06:09:57+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/maruti-ertiga-cng-sales-new.jpeg</image:loc>
+      <image:title>Top 20 CNG Cars Nov 2026 - Ertiga, Brezza, Nexon, Aura, Exter, Clavis, Vitara, Aeris, XUV 3XO</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny/</loc>
+    <lastmod>2026-12-26T06:06:20+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg</image:loc>
+      <image:title>2027 Maruti Car Launches - Fronx, WagonR, YMC, Y43, G Vitara, Jimny</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny/</loc>
+    <lastmod>2026-12-26T06:06:20+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg</image:loc>
+      <image:title>2027 Maruti Car Launches - Fronx, WagonR, YMC, Y43, G Vitara, Jimny</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/cng-car-sales-november-2026-volumes-surge-21-to-114-lakh-units/</loc>
+    <lastmod>2026-12-26T05:30:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Maruti-Suzuki-Victoris-LXI-CNG.jpg</image:loc>
+      <image:title>CNG Car Sales November 2026: Volumes Surge 21% To 1.14 Lakh Units</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/cng-car-sales-november-2026-volumes-surge-21-to-114-lakh-units/</loc>
+    <lastmod>2026-12-26T05:30:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/09/Maruti-Suzuki-Victoris-LXI-CNG.jpg</image:loc>
+      <image:title>CNG Car Sales November 2026: Volumes Surge 21% To 1.14 Lakh Units</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/indias-first-honda-alpha-delivered-even-before-official-deliverie/</loc>
+    <lastmod>2026-12-26T04:47:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/india_first_honda_alpha_delivered_3dd5b42093.webp</image:loc>
+      <image:title>India&#x27;s First Honda ALPHA Delivered Even Before &#x27;Official Deliveries&#x27; Begin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/indias-first-honda-alpha-delivered-even-before-official-deliverie/</loc>
+    <lastmod>2026-12-26T04:47:55+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/india_first_honda_alpha_delivered_3dd5b42093.webp</image:loc>
+      <image:title>India&#x27;s First Honda ALPHA Delivered Even Before &#x27;Official Deliveries&#x27; Begin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hyundai-ioniq-p-testing-continues-ahead-of-launch-new-details/</loc>
+    <lastmod>2026-12-26T04:08:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-ioniq-p-electric-sub-4m-suv-spied-cover.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hyundai-ioniq-p-testing-continues-ahead-of-launch-new-details/</loc>
+    <lastmod>2026-12-26T04:08:28+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-ioniq-p-electric-sub-4m-suv-spied-cover.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/12-upcoming-electric-cars-launching-in-india-in-2027-mahindra-bea/</loc>
+    <lastmod>2026-12-26T04:07:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/12_new_electric_car_launches_confirmed_for_2027_featured_839a47a2f6.webp</image:loc>
+      <image:title>12 Upcoming Electric Cars Launching In India In 2027: Mahindra Beacon To Maruti YMC</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/12-upcoming-electric-cars-launching-in-india-in-2027-mahindra-bea/</loc>
+    <lastmod>2026-12-26T04:07:49+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/12_new_electric_car_launches_confirmed_for_2027_featured_839a47a2f6.webp</image:loc>
+      <image:title>12 Upcoming Electric Cars Launching In India In 2027: Mahindra Beacon To Maruti YMC</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/updated-2027-re-classic-meteor-bullet-hunter-350s-to-get-6th-gear/</loc>
+    <lastmod>2026-12-26T04:00:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/07/2026-re-classic-350-2.jpg</image:loc>
+      <image:title>Updated 2027 RE Classic, Meteor, Bullet &amp; Hunter 350s To Get 6th Gear</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/updated-2027-re-classic-meteor-bullet-hunter-350s-to-get-6th-gear/</loc>
+    <lastmod>2026-12-26T04:00:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/07/2026-re-classic-350-2.jpg</image:loc>
+      <image:title>Updated 2027 RE Classic, Meteor, Bullet &amp; Hunter 350s To Get 6th Gear</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/hyundai-ioniq-p-interior-caught-testing-revealing-new-details/</loc>
@@ -2835,206 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/Tata-Safari-EV-Rendering-1.jpg</image:loc>
       <image:title>3 New Tata SUVs Likely To Be Launched In H1 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindras-big-launches-in-2027-you-should-know-about/</loc>
-    <lastmod>2026-12-20T05:30:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Mahindra-BE-07-2.jpg</image:loc>
-      <image:title>Mahindra&#x27;s Big Launches In 2027 You Should Know About</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindras-big-launches-in-2027-you-should-know-about/</loc>
-    <lastmod>2026-12-20T05:30:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/Mahindra-BE-07-2.jpg</image:loc>
-      <image:title>Mahindra&#x27;s Big Launches In 2027 You Should Know About</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tatas-new-avinya-ev-will-use-a-chinese-linked-platform-instead-of/</loc>
-    <lastmod>2026-12-20T04:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/avinya_to_use_chinese_chery_jlr_platform_fff7acaa5f.webp</image:loc>
-      <image:title>Tata&#x27;s New Avinya EV Will Use A Chinese-Linked Platform Instead Of JLR&#x27;s: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tatas-new-avinya-ev-will-use-a-chinese-linked-platform-instead-of/</loc>
-    <lastmod>2026-12-20T04:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/avinya_to_use_chinese_chery_jlr_platform_fff7acaa5f.webp</image:loc>
-      <image:title>Tata&#x27;s New Avinya EV Will Use A Chinese-Linked Platform Instead Of JLR&#x27;s: Here&#x27;s Why</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/millionaire-indian-owner-welcomes-rs-8-crore-lamborghini-temerari/</loc>
-    <lastmod>2026-12-20T03:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ownner_pooja_on_lamborghini_temerario_GMC_yukon_cdc6619628.webp</image:loc>
-      <image:title>Millionaire Indian Owner Welcomes Rs 8-Crore Lamborghini Temerario And GMC Denali With Traditional Pooja</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/millionaire-indian-owner-welcomes-rs-8-crore-lamborghini-temerari/</loc>
-    <lastmod>2026-12-20T03:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ownner_pooja_on_lamborghini_temerario_GMC_yukon_cdc6619628.webp</image:loc>
-      <image:title>Millionaire Indian Owner Welcomes Rs 8-Crore Lamborghini Temerario And GMC Denali With Traditional Pooja</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/ceer-exobot-suv-patented-in-india/</loc>
-    <lastmod>2026-12-20T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ceer_exobot_ac346dbb12.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/ceer-exobot-suv-patented-in-india/</loc>
-    <lastmod>2026-12-20T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/ceer_exobot_ac346dbb12.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-new-mahindra-suvs-launching-next-year-beacon-to-vision-s/</loc>
-    <lastmod>2026-12-20T02:45:01+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_mahindras_in_2027_a6414c47b3.webp</image:loc>
-      <image:title>5 New Mahindra SUVs Launching Next Year: Beacon To Vision S</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-new-mahindra-suvs-launching-next-year-beacon-to-vision-s/</loc>
-    <lastmod>2026-12-20T02:45:01+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_mahindras_in_2027_a6414c47b3.webp</image:loc>
-      <image:title>5 New Mahindra SUVs Launching Next Year: Beacon To Vision S</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/safari-ev-launching-in-january-what-to-expect-from-tatas-1st-7-se/</loc>
-    <lastmod>2026-12-20T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_safari_ev_what_to_expect_192f007ff4.webp</image:loc>
-      <image:title>Safari EV Launching In January: What To Expect From Tata&#x27;s 1st 7-Seat Electric Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/safari-ev-launching-in-january-what-to-expect-from-tatas-1st-7-se/</loc>
-    <lastmod>2026-12-20T02:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/tata_safari_ev_what_to_expect_192f007ff4.webp</image:loc>
-      <image:title>Safari EV Launching In January: What To Expect From Tata&#x27;s 1st 7-Seat Electric Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/eu-fta-mercedes-officially-cuts-prices-rs-75-lakh-to-rs-65-lakh-l/</loc>
-    <lastmod>2026-12-20T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_eu_fta_mercedes_benz_price_cuts_fce50cd141.webp</image:loc>
-      <image:title>EU FTA: Mercedes Officially Cuts Prices, Rs 7.5 Lakh To Rs 65 Lakh Lower On These Models</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/eu-fta-mercedes-officially-cuts-prices-rs-75-lakh-to-rs-65-lakh-l/</loc>
-    <lastmod>2026-12-20T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/india_eu_fta_mercedes_benz_price_cuts_fce50cd141.webp</image:loc>
-      <image:title>EU FTA: Mercedes Officially Cuts Prices, Rs 7.5 Lakh To Rs 65 Lakh Lower On These Models</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/9-maruti-suzuki-cars-launching-in-2027-ymc-to-fronx-facelift/</loc>
-    <lastmod>2026-12-20T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/9_upcoming_maruti_launches_1d61d37e4e.webp</image:loc>
-      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/9-maruti-suzuki-cars-launching-in-2027-ymc-to-fronx-facelift/</loc>
-    <lastmod>2026-12-20T01:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/9_upcoming_maruti_launches_1d61d37e4e.webp</image:loc>
-      <image:title>First Clear Look: Maruti Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/gadkari-say-v2v-tech-will-reduce-accidents-by-80-but-what-is-v2v-/</loc>
-    <lastmod>2026-12-19T14:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/what_is_v2v_technology_explained_1223eca230.webp</image:loc>
-      <image:title>Gadkari Say V2V Tech Will Reduce Accidents By 80% But What Is V2V Tech?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/gadkari-say-v2v-tech-will-reduce-accidents-by-80-but-what-is-v2v-/</loc>
-    <lastmod>2026-12-19T14:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/what_is_v2v_technology_explained_1223eca230.webp</image:loc>
-      <image:title>Gadkari Say V2V Tech Will Reduce Accidents By 80% But What Is V2V Tech?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/supreme-court-reduce-or-suspend-toll-for-broken-or-unfinished-hig/</loc>
-    <lastmod>2026-12-19T13:50:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/supreme_court_on_toll_collection_broken_roads_unfinished_highways_80f11317be.webp</image:loc>
-      <image:title>Supreme Court: Reduce Or Suspend Toll For Broken Or Unfinished Highways</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/supreme-court-reduce-or-suspend-toll-for-broken-or-unfinished-hig/</loc>
-    <lastmod>2026-12-19T13:50:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/supreme_court_on_toll_collection_broken_roads_unfinished_highways_80f11317be.webp</image:loc>
-      <image:title>Supreme Court: Reduce Or Suspend Toll For Broken Or Unfinished Highways</image:title>
     </image:image>
   </url>
 </urlset>
