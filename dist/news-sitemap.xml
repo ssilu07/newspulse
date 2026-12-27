@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/2-new-motorcycle-brands-launching-in-india-next-year/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:44:00+00:00</news:publication_date>
+      <news:title>2 New Motorcycle Brands Launching In India Next Year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/two_wheeler_brands_coming_f60226b7ba.webp</image:loc>
+      <image:title>2 New Motorcycle Brands Launching In India Next Year</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/5-sub-4-meter-suvs-launching-in-the-next-3-months-hyundai-ioniq-p/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:14:00+00:00</news:publication_date>
+      <news:title>5 Sub-4 Meter SUVs Launching In The Next 3 Months: Hyundai Ioniq P To Vinfast VF5</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_sub_4m_suvs_in_next_3_months_1373a52fd6.webp</image:loc>
+      <image:title>5 Sub-4 Meter SUVs Launching In The Next 3 Months: Hyundai Ioniq P To Vinfast VF5</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/despite-eu-ban-3-times-more-buyers-interested-in-byd-ti7-phev-tha/</loc>
     <news:news>
       <news:publication>
@@ -735,36 +765,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_ev_what_we_know_so_far_featured_4a37855bd6.webp</image:loc>
       <image:title>Mahindra Beacon Premium Electric SUV: Everything We Know So Far</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-to-launch-its-sportiest-car-for-india-soon-colour-already-a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T01:52:00+00:00</news:publication_date>
-      <news:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/prelude_colour_featured_f477ba19a5.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-toyota-suvs-launching-next-year/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T01:17:00+00:00</news:publication_date>
-      <news:title>3 New Toyota SUVs Launching Next Year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_new_toyota_suvs_launching_2027_featured_433488a1d5.webp</image:loc>
-      <image:title>3 New Toyota SUVs Launching Next Year</image:title>
     </image:image>
   </url>
 </urlset>
