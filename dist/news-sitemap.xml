@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/gadkari-says-india-will-lead-the-worlds-auto-industry-in-five-yea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:06:47+00:00</news:publication_date>
+      <news:title>Gadkari Says India Will Lead The World&#x27;s Auto Industry In Five Years: How Realistic Is That?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/nitin_gadkari_india_will_beat_USA_and_China_auto_industry_featured_7248e82cbb.webp</image:loc>
+      <image:title>Gadkari Says India Will Lead The World&#x27;s Auto Industry In Five Years: How Realistic Is That?</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/whats-legal-and-illegal-if-someone-attacks-your-car/</loc>
     <news:news>
       <news:publication>

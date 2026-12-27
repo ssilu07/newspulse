@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-27T16:28:13Z</lastmod>
+    <lastmod>2026-12-27T18:38:01Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-27T16:28:13Z</lastmod>
+    <lastmod>2026-12-27T18:38:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-27T16:28:13Z</lastmod>
+    <lastmod>2026-12-27T18:38:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-27T16:28:13Z</lastmod>
+    <lastmod>2026-12-27T18:38:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-27T16:28:13Z</lastmod>
+    <lastmod>2026-12-27T18:38:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-27T16:28:13Z</lastmod>
+    <lastmod>2026-12-27T18:38:01Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/gadkari-says-india-will-lead-the-worlds-auto-industry-in-five-yea/</loc>
+    <lastmod>2026-12-27T17:06:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/nitin_gadkari_india_will_beat_USA_and_China_auto_industry_featured_7248e82cbb.webp</image:loc>
+      <image:title>Gadkari Says India Will Lead The World&#x27;s Auto Industry In Five Years: How Realistic Is That?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/gadkari-says-india-will-lead-the-worlds-auto-industry-in-five-yea/</loc>
+    <lastmod>2026-12-27T17:06:47+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/nitin_gadkari_india_will_beat_USA_and_China_auto_industry_featured_7248e82cbb.webp</image:loc>
+      <image:title>Gadkari Says India Will Lead The World&#x27;s Auto Industry In Five Years: How Realistic Is That?</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/whats-legal-and-illegal-if-someone-attacks-your-car/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2025/11/Honda-Prelude.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/7-upcoming-hyundai-cars-and-suvs-all-new-creta-hybrid-to-ni1i/</loc>
-    <lastmod>2026-12-22T02:17:52+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/7_upcoming_hyundai_cars_and_suvs_featured_9383235811.webp</image:loc>
-      <image:title>7 Upcoming Hyundai Cars and SUVs: All New Creta Hybrid To Ni1i</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/7-upcoming-hyundai-cars-and-suvs-all-new-creta-hybrid-to-ni1i/</loc>
-    <lastmod>2026-12-22T02:17:52+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/7_upcoming_hyundai_cars_and_suvs_featured_9383235811.webp</image:loc>
-      <image:title>7 Upcoming Hyundai Cars and SUVs: All New Creta Hybrid To Ni1i</image:title>
     </image:image>
   </url>
 </urlset>
