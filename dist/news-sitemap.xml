@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/hyundai-7-seater-suv-fortuner-rival-spied-again-diesel-hybrid-lik/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:40:20+00:00</news:publication_date>
+      <news:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-ni1i-fortuner-rival-spied-testing-again-1.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/byd-takes-on-tesla-fsd-with-free-lifetime-city-driving-assist-in-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:12:02+00:00</news:publication_date>
+      <news:title>BYD Takes On Tesla FSD With Free Lifetime City Driving Assist In China</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/byd-gods-eye-self-driving-tech-1.jpg</image:loc>
+      <image:title>BYD Takes On Tesla FSD With Free Lifetime City Driving Assist In China</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-beacon-teased-again-soft-close-doors-frameless-windows-c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:30:19+00:00</news:publication_date>
+      <news:title>Mahindra Beacon Teased Again - Soft-Close Doors &amp; Frameless Windows Confirmed</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/BEacon_Three_Tiles_01_1400x800.jpg</image:loc>
+      <image:title>Mahindra Beacon Teased Again - Soft-Close Doors &amp; Frameless Windows Confirmed</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/mahindra-beacon-to-get-soft-close-doors-and-frameless-windows/</loc>
     <news:news>
       <news:publication>
@@ -735,66 +780,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/why_mahindra_does_not_want_to_build_batteries_in_india_featured_9a2d25b06a.webp</image:loc>
       <image:title>The Hidden Reason Why Is Mahindra Not Building A Battery Cell Factory In India? Explained</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/hyundai-to-launch-2-new-cars-soon-bayon-cng-and-ioniq-p/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:05:30+00:00</news:publication_date>
-      <news:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/hyundai-ioniq-small-suv-rear.jpg</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2-new-nissan-7-seat-suvs-confirmed-for-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:29:12+00:00</news:publication_date>
-      <news:title>2 New Nissan 7 Seat SUVs Confirmed For 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/2_new_nissan_suvs_d0b4417189.webp</image:loc>
-      <image:title>2 New Nissan 7 Seat SUVs Confirmed For 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/panic-button-is-like-a-toy-button-goa-taxi-union-exposes-mandator/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:26:32+00:00</news:publication_date>
-      <news:title>Hidden Car Secret: The Truth Behind Panic Button Is Like A Toy Button: Goa Taxi Union</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/taxi_union_about_panic_button_in_car_51e4116f42.webp</image:loc>
-      <image:title>Hidden Car Secret: The Truth Behind Panic Button Is Like A Toy Button: Goa Taxi Union</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-to-launch-two-new-suvs-and-one-new-mpv-in-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T02:52:54+00:00</news:publication_date>
-      <news:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/New-Gen-Kia-Sonet-5.jpg</image:loc>
-      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
