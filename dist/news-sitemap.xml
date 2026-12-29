@@ -3,6 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/transport-minister-no-petrol-diesel-vehicles-in-hyderabad-by-2028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:05:50+00:00</news:publication_date>
+      <news:title>Transport Minister: No Petrol, Diesel Vehicles In Hyderabad By 2028</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/telangana_transport_minister_ponnam_prabhakar_about_evs_7ab5d07985.webp</image:loc>
+      <image:title>Transport Minister: No Petrol, Diesel Vehicles In Hyderabad By 2028</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/2027-ktm-duke-160-gets-more-power-quickshifter-and-10-year-warran/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:13:21+00:00</news:publication_date>
+      <news:title>2027 KTM Duke 160 Gets More Power, Quickshifter And 10-Year Warranty, For Just Rs, 1,200 More Than Old Model</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/2027_KTM_Duke_160_Launched_India_Featured_1cfbbcf3d0.webp</image:loc>
+      <image:title>2027 KTM Duke 160 Gets More Power, Quickshifter And 10-Year Warranty, For Just Rs, 1,200 More Than Old Model</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/2027-bajaj-pulsar-ns125-first-look-what-alls-new/</loc>
     <news:news>
       <news:publication>
@@ -705,21 +735,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2024/06/Hyundai-Inster-5.jpg</image:loc>
       <image:title>Mahindra &amp; Hyundai To Kick Off New Year On A High</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/gadkari-says-india-will-lead-the-worlds-auto-industry-in-five-yea/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:06:47+00:00</news:publication_date>
-      <news:title>Gadkari Says India Will Lead The World&#x27;s Auto Industry In Five Years: How Realistic Is That?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/nitin_gadkari_india_will_beat_USA_and_China_auto_industry_featured_7248e82cbb.webp</image:loc>
-      <image:title>Gadkari Says India Will Lead The World&#x27;s Auto Industry In Five Years: How Realistic Is That?</image:title>
     </image:image>
   </url>
 </urlset>
