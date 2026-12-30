@@ -3,39 +3,119 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-30T13:43:15Z</lastmod>
+    <lastmod>2026-12-30T17:13:45Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-30T13:43:15Z</lastmod>
+    <lastmod>2026-12-30T17:13:45Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-30T13:43:15Z</lastmod>
+    <lastmod>2026-12-30T17:13:45Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-30T13:43:15Z</lastmod>
+    <lastmod>2026-12-30T17:13:45Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-30T13:43:15Z</lastmod>
+    <lastmod>2026-12-30T17:13:45Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-30T13:43:15Z</lastmod>
+    <lastmod>2026-12-30T17:13:45Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/how-byd-plans-to-sell-cars-at-prices-european-car-makers-simply-c/</loc>
+    <lastmod>2026-12-30T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/byd_price_gameplan_for_europe_8f6508504b.webp</image:loc>
+      <image:title>The Truth Revealed: How BYD Plans To Sell Cars At Prices European Car Makers Simply Can&#x27;t Match Even In Europe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/how-byd-plans-to-sell-cars-at-prices-european-car-makers-simply-c/</loc>
+    <lastmod>2026-12-30T16:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/byd_price_gameplan_for_europe_8f6508504b.webp</image:loc>
+      <image:title>The Truth Revealed: How BYD Plans To Sell Cars At Prices European Car Makers Simply Can&#x27;t Match Even In Europe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-vision-s-production-version-interior-spied-ahead-of-laun/</loc>
+    <lastmod>2026-12-30T14:30:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_vision_s_interior_spied_207b898e4a.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-vision-s-production-version-interior-spied-ahead-of-laun/</loc>
+    <lastmod>2026-12-30T14:30:32+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/mahindra_vision_s_interior_spied_207b898e4a.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/bihar-govt-to-buy-118-black-suvs-for-mlas-ministers-and-4-range-r/</loc>
+    <lastmod>2026-12-30T14:17:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/bihar_cm_to_buy_4_range_rovers_22ccd6cd71.webp</image:loc>
+      <image:title>Bihar Govt To Buy 118 Black SUVs For MLAs, Ministers And 4 Range Rovers For The CM</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/bihar-govt-to-buy-118-black-suvs-for-mlas-ministers-and-4-range-r/</loc>
+    <lastmod>2026-12-30T14:17:10+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/bihar_cm_to_buy_4_range_rovers_22ccd6cd71.webp</image:loc>
+      <image:title>Bihar Govt To Buy 118 Black SUVs For MLAs, Ministers And 4 Range Rovers For The CM</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/skoda-vw-sales-breakup-nov-2026-kylaq-slavia-kushaq-taigun-virtus/</loc>
+    <lastmod>2026-12-30T13:47:50+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-skoda-slavia-facelift-india-launch-6th-oct-2.jpg</image:loc>
+      <image:title>Skoda, VW Sales Breakup Nov 2026 - Kylaq, Slavia, Kushaq, Taigun, Virtus, Kodiaq</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/skoda-vw-sales-breakup-nov-2026-kylaq-slavia-kushaq-taigun-virtus/</loc>
+    <lastmod>2026-12-30T13:47:50+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/new-skoda-slavia-facelift-india-launch-6th-oct-2.jpg</image:loc>
+      <image:title>Skoda, VW Sales Breakup Nov 2026 - Kylaq, Slavia, Kushaq, Taigun, Virtus, Kodiaq</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/ather-starts-trial-production-at-its-new-chhatrapati-sambhajinaga/</loc>
@@ -55,6 +135,46 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/ather_starts_trial_production_auric_b51eb1e579.webp</image:loc>
       <image:title>Ather Starts Trial Production At Its New Chhatrapati Sambhajinagar Factory</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-hyundai-three-row-suv-fortuner-rival-spied-on-test-in-india/</loc>
+    <lastmod>2026-12-30T12:29:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/New-Hyundai-Three-Row-SUV-1.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-hyundai-three-row-suv-fortuner-rival-spied-on-test-in-india/</loc>
+    <lastmod>2026-12-30T12:29:07+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/New-Hyundai-Three-Row-SUV-1.jpg</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renault-triber-turbo-cng-launch-in-january-2027-details/</loc>
+    <lastmod>2026-12-30T12:23:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/renault-triber-turbo-review-3.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/renault-triber-turbo-cng-launch-in-january-2027-details/</loc>
+    <lastmod>2026-12-30T12:23:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/09/renault-triber-turbo-review-3.jpg</image:loc>
+      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
   <url>
@@ -135,6 +255,26 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/surat_businessman_gifts_bmws_45a03b3fd5.webp</image:loc>
       <image:title>India&#x27;s Diamond King Savji Dholakia Gifts Employees 76 Cars Including 6 BMWs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/10-best-car-launches-of-2026-kia-seltos-to-merc-glc-electric/</loc>
+    <lastmod>2026-12-30T10:00:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Kia-Seltos.jpg</image:loc>
+      <image:title>Inside Look: 10 Best Car Launches Of 2026 - What Every Indian Car Owner Must Know</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/10-best-car-launches-of-2026-kia-seltos-to-merc-glc-electric/</loc>
+    <lastmod>2026-12-30T10:00:35+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Kia-Seltos.jpg</image:loc>
+      <image:title>Inside Look: 10 Best Car Launches Of 2026 - What Every Indian Car Owner Must Know</image:title>
     </image:image>
   </url>
   <url>
@@ -355,6 +495,26 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/triumph-scrambler-tracker-400-tft-screen-cruise-control-cover.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/4-new-maruti-suzuki-hybrid-electric-cars-to-wait-for-in-2027/</loc>
+    <lastmod>2026-12-30T02:30:27+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/New-Maruti-Micro-SUV.jpg</image:loc>
+      <image:title>4 New Maruti Suzuki Hybrid &amp; Electric Cars To Wait For In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/4-new-maruti-suzuki-hybrid-electric-cars-to-wait-for-in-2027/</loc>
+    <lastmod>2026-12-30T02:30:27+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/11/New-Maruti-Micro-SUV.jpg</image:loc>
+      <image:title>4 New Maruti Suzuki Hybrid &amp; Electric Cars To Wait For In 2027</image:title>
     </image:image>
   </url>
   <url>
@@ -2875,166 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/5_new_7_seat_suvs_launching_soon_featured_4a2ebffe57.webp</image:loc>
       <image:title>Five 7 Seat SUVs Launching In 2 Months: Renault Boreal To Mahindra Beacon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-sonet-gets-past-6-lakh-unit-sales-milestone-in-india/</loc>
-    <lastmod>2026-12-25T02:30:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/2026-Kia-Sonet.jpg</image:loc>
-      <image:title>Kia Sonet Gets Past 6 Lakh Unit Sales Milestone In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-sonet-gets-past-6-lakh-unit-sales-milestone-in-india/</loc>
-    <lastmod>2026-12-25T02:30:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/03/2026-Kia-Sonet.jpg</image:loc>
-      <image:title>Kia Sonet Gets Past 6 Lakh Unit Sales Milestone In India</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-beacon-premium-electric-suv-everything-we-know-so-far/</loc>
-    <lastmod>2026-12-25T02:19:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_ev_what_we_know_so_far_featured_4a37855bd6.webp</image:loc>
-      <image:title>Mahindra Beacon Premium Electric SUV: Everything We Know So Far</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-beacon-premium-electric-suv-everything-we-know-so-far/</loc>
-    <lastmod>2026-12-25T02:19:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_ev_what_we_know_so_far_featured_4a37855bd6.webp</image:loc>
-      <image:title>Mahindra Beacon Premium Electric SUV: Everything We Know So Far</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-to-launch-its-sportiest-car-for-india-soon-colour-already-a/</loc>
-    <lastmod>2026-12-25T01:52:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/prelude_colour_featured_f477ba19a5.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/honda-to-launch-its-sportiest-car-for-india-soon-colour-already-a/</loc>
-    <lastmod>2026-12-25T01:52:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/prelude_colour_featured_f477ba19a5.webp</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-toyota-suvs-launching-next-year/</loc>
-    <lastmod>2026-12-25T01:17:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_new_toyota_suvs_launching_2027_featured_433488a1d5.webp</image:loc>
-      <image:title>3 New Toyota SUVs Launching Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-new-toyota-suvs-launching-next-year/</loc>
-    <lastmod>2026-12-25T01:17:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_new_toyota_suvs_launching_2027_featured_433488a1d5.webp</image:loc>
-      <image:title>3 New Toyota SUVs Launching Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/compressed-biogas-cbg-blending-in-transport-cng-to-rise-to-3-perc/</loc>
-    <lastmod>2026-12-24T16:09:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/cbg_blending_in_cng_to_rise_to_3_featured_56a132860d.webp</image:loc>
-      <image:title>Compressed Biogas (CBG) Blending In Transport CNG To Rise To 3 Percent Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/compressed-biogas-cbg-blending-in-transport-cng-to-rise-to-3-perc/</loc>
-    <lastmod>2026-12-24T16:09:32+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/cbg_blending_in_cng_to_rise_to_3_featured_56a132860d.webp</image:loc>
-      <image:title>Compressed Biogas (CBG) Blending In Transport CNG To Rise To 3 Percent Next Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/jaguar-land-rover-loses-copyright-claim-against-byd-but-defender-/</loc>
-    <lastmod>2026-12-24T15:57:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/JLR_Loses_Case_Against_BYD_But_Ti7_Still_Banned_EU_Featured_9d7739d298.webp</image:loc>
-      <image:title>Jaguar-Land Rover Loses Copyright Claim Against BYD, But Defender-Like Ti7 Still Banned In EU</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/jaguar-land-rover-loses-copyright-claim-against-byd-but-defender-/</loc>
-    <lastmod>2026-12-24T15:57:18+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/JLR_Loses_Case_Against_BYD_But_Ti7_Still_Banned_EU_Featured_9d7739d298.webp</image:loc>
-      <image:title>Jaguar-Land Rover Loses Copyright Claim Against BYD, But Defender-Like Ti7 Still Banned In EU</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-motors-wants-to-sell-avinya-luxury-evs-from-separate-dealers/</loc>
-    <lastmod>2026-12-24T14:58:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Tata_Planning_Separate_Dealerships_For_Avinya_Luxury_Electric_Cars_Featured_81c4838034.webp</image:loc>
-      <image:title>Tata Motors Wants To Sell Avinya Luxury EVs From Separate Dealerships</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tata-motors-wants-to-sell-avinya-luxury-evs-from-separate-dealers/</loc>
-    <lastmod>2026-12-24T14:58:59+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Tata_Planning_Separate_Dealerships_For_Avinya_Luxury_Electric_Cars_Featured_81c4838034.webp</image:loc>
-      <image:title>Tata Motors Wants To Sell Avinya Luxury EVs From Separate Dealerships</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/its-official-shoffr-electric-airport-taxi-service-has-shut-down-c/</loc>
-    <lastmod>2026-12-24T13:01:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/shoffr_shuts_down_operations_f844f43ca2.webp</image:loc>
-      <image:title>It&#x27;s Official: Shoffr Electric Airport Taxi Service Has Shut Down, Confirms Co-Founder Vikas Bardia</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/its-official-shoffr-electric-airport-taxi-service-has-shut-down-c/</loc>
-    <lastmod>2026-12-24T13:01:13+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/shoffr_shuts_down_operations_f844f43ca2.webp</image:loc>
-      <image:title>It&#x27;s Official: Shoffr Electric Airport Taxi Service Has Shut Down, Confirms Co-Founder Vikas Bardia</image:title>
     </image:image>
   </url>
 </urlset>
