@@ -3,39 +3,99 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-29T23:48:01Z</lastmod>
+    <lastmod>2026-12-30T03:01:43Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-29T23:48:01Z</lastmod>
+    <lastmod>2026-12-30T03:01:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-29T23:48:01Z</lastmod>
+    <lastmod>2026-12-30T03:01:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-29T23:48:01Z</lastmod>
+    <lastmod>2026-12-30T03:01:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-29T23:48:01Z</lastmod>
+    <lastmod>2026-12-30T03:01:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-29T23:48:01Z</lastmod>
+    <lastmod>2026-12-30T03:01:43Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/upcoming-mahindra-beacon-will-have-5-features-never-seen-on-an-in/</loc>
+    <lastmod>2026-12-30T02:27:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_Beacon_Flagship_Electric_SUV_Segment_Leading_Features_Featured_6014c5e0fd.webp</image:loc>
+      <image:title>Upcoming Mahindra Beacon Will Have 5 Features Never Seen On An Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/upcoming-mahindra-beacon-will-have-5-features-never-seen-on-an-in/</loc>
+    <lastmod>2026-12-30T02:27:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_Beacon_Flagship_Electric_SUV_Segment_Leading_Features_Featured_6014c5e0fd.webp</image:loc>
+      <image:title>Upcoming Mahindra Beacon Will Have 5 Features Never Seen On An Indian Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/5-all-new-toyota-suvs-for-india-next-generation-fortuner-to-corol/</loc>
+    <lastmod>2026-12-30T01:57:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_all_new_toyota_suvs_for_india_ac47d629eb.webp</image:loc>
+      <image:title>5 All-New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/5-all-new-toyota-suvs-for-india-next-generation-fortuner-to-corol/</loc>
+    <lastmod>2026-12-30T01:57:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_all_new_toyota_suvs_for_india_ac47d629eb.webp</image:loc>
+      <image:title>5 All-New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-electric-suvs-confirmed-for-january-2027-from-mahindra-tata-and/</loc>
+    <lastmod>2026-12-30T01:14:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_electric_suv_launches_confirmed_january_2027_featured_7309fb52d5.webp</image:loc>
+      <image:title>3 Electric SUVs Confirmed For January 2027 From Mahindra, Tata And Hyundai</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/3-electric-suvs-confirmed-for-january-2027-from-mahindra-tata-and/</loc>
+    <lastmod>2026-12-30T01:14:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_electric_suv_launches_confirmed_january_2027_featured_7309fb52d5.webp</image:loc>
+      <image:title>3 Electric SUVs Confirmed For January 2027 From Mahindra, Tata And Hyundai</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/transport-minister-no-petrol-diesel-vehicles-in-hyderabad-by-2028/</loc>
@@ -2975,66 +3035,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/2027-mercedes-benz-gle-gls-india-launch-1.jpg</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/renault-boreal-scores-5-stars-in-latin-ncap-india-launch-in-early/</loc>
-    <lastmod>2026-12-24T03:07:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Renault_Boreal_Scores_Five_Stars_Latin_NCAP_Featured_df11cf534b.webp</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/renault-boreal-scores-5-stars-in-latin-ncap-india-launch-in-early/</loc>
-    <lastmod>2026-12-24T03:07:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Renault_Boreal_Scores_Five_Stars_Latin_NCAP_Featured_df11cf534b.webp</image:loc>
-      <image:title>Bharat NCAP Safety Drama: Inside The Shocking Real-World Crash Test Of Indian Car</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-all-new-tata-evs-confirmed-for-2027-safariev-to-avinya-x/</loc>
-    <lastmod>2026-12-24T03:00:40+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_tata_evs_launching_in_2027_9060116c26.webp</image:loc>
-      <image:title>3 All-New Tata EVs Confirmed For 2027: Safari.EV To Avinya X</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/3-all-new-tata-evs-confirmed-for-2027-safariev-to-avinya-x/</loc>
-    <lastmod>2026-12-24T03:00:40+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_tata_evs_launching_in_2027_9060116c26.webp</image:loc>
-      <image:title>3 All-New Tata EVs Confirmed For 2027: Safari.EV To Avinya X</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/newly-launched-honda-adv-160-scooter-first-ride-reviews-out-as-de/</loc>
-    <lastmod>2026-12-24T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_adv_160_video_review_5db8bb6c29.webp</image:loc>
-      <image:title>Newly-Launched Honda ADV 160 Scooter: First Ride Reviews Out As Deliveries Commence [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/newly-launched-honda-adv-160-scooter-first-ride-reviews-out-as-de/</loc>
-    <lastmod>2026-12-24T01:45:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_adv_160_video_review_5db8bb6c29.webp</image:loc>
-      <image:title>Newly-Launched Honda ADV 160 Scooter: First Ride Reviews Out As Deliveries Commence [Video]</image:title>
     </image:image>
   </url>
 </urlset>
