@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/next-gen-hyundai-creta-electric-spied-first-images/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:51:23+00:00</news:publication_date>
+      <news:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Next_Gen_Hyundai_Creta_EV_Spotted_Featured_67e493df9b.webp</image:loc>
+      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-curvv-cng-spied-testing-video/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:27:28+00:00</news:publication_date>
+      <news:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_curvv_cng_spied_2305020dbb.webp</image:loc>
+      <image:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/byd-india-sales-cross-8500-units-in-2026-grows-38/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:21:11+00:00</news:publication_date>
+      <news:title>BYD India Sales Cross 8,500 Units In 2026 - Grows 38%</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2025/02/2025-byd-sealion-7-launch-date-announced.jpg</image:loc>
+      <image:title>BYD India Sales Cross 8,500 Units In 2026 - Grows 38%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/10-upcoming-4wd-cars-suvs-in-2027-you-should-wait-for/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:30:08+00:00</news:publication_date>
+      <news:title>10 Upcoming 4WD Cars &amp; SUVs In 2027 You Should Wait For</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/02/Next-Gen-Toyota-Fortuner-Rendered-1.jpg</image:loc>
+      <image:title>10 Upcoming 4WD Cars &amp; SUVs In 2027 You Should Wait For</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/tata-harrier-ev-facelift-spotted-testing-ahead-of-2027-launch/</loc>
     <news:news>
       <news:publication>
@@ -720,36 +780,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Mahindra_Vision_S_Panoramic_Sunroof_New_Alloy_Wheels_Revealed_Featured_17fe98985e.webp</image:loc>
       <image:title>Production Version Of Mahindra Vision S Shows Panoramic Sunroof And Alloy Wheel Design</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-safari-ev-spied-during-tvc-shoot-without-camouflage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:21:25+00:00</news:publication_date>
-      <news:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tata-safari-ev-tvc-shoot-before-launch-4-cover.jpg</image:loc>
-      <image:title>First Clear Look: Tata Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/125cc-motorcycle-sales-nov-2026-shine-pulsar-raider-splendor-glam/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:32:31+00:00</news:publication_date>
-      <news:title>125cc Motorcycle Sales Nov 2026 - Shine, Pulsar, Raider, Splendor, Glamour, Xtreme</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/10/new-tvs-raider-125-updated-reach-showrooms.jpg</image:loc>
-      <image:title>125cc Motorcycle Sales Nov 2026 - Shine, Pulsar, Raider, Splendor, Glamour, Xtreme</image:title>
     </image:image>
   </url>
 </urlset>
