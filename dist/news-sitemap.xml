@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/break-traffic-rules-pay-more-insurance-premium-govt/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:51:04+00:00</news:publication_date>
+      <news:title>Break Traffic Rules, Pay More Insurance Premium: Govt</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/govt_break_traffic_rules_pay_more_insurance_41412cdfa7.webp</image:loc>
+      <image:title>Break Traffic Rules, Pay More Insurance Premium: Govt</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/next-gen-hyundai-creta-electric-spied-first-images/</loc>
     <news:news>
       <news:publication>
@@ -720,66 +735,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/3_electric_suv_launches_confirmed_january_2027_featured_7309fb52d5.webp</image:loc>
       <image:title>3 Electric SUVs Confirmed For January 2027 From Mahindra, Tata And Hyundai</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/transport-minister-no-petrol-diesel-vehicles-in-hyderabad-by-2028/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:05:50+00:00</news:publication_date>
-      <news:title>Transport Minister: No Petrol, Diesel Vehicles In Hyderabad By 2028</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/telangana_transport_minister_ponnam_prabhakar_about_evs_7ab5d07985.webp</image:loc>
-      <image:title>Transport Minister: No Petrol, Diesel Vehicles In Hyderabad By 2028</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2027-ktm-duke-160-gets-more-power-quickshifter-and-10-year-warran/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T15:13:21+00:00</news:publication_date>
-      <news:title>2027 KTM Duke 160 Gets More Power, Quickshifter And 10-Year Warranty, For Just Rs, 1,200 More Than Old Model</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/2027_KTM_Duke_160_Launched_India_Featured_1cfbbcf3d0.webp</image:loc>
-      <image:title>2027 KTM Duke 160 Gets More Power, Quickshifter And 10-Year Warranty, For Just Rs, 1,200 More Than Old Model</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2027-bajaj-pulsar-ns125-first-look-what-alls-new/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:59:58+00:00</news:publication_date>
-      <news:title>2027 Bajaj Pulsar NS125 First Look - What All&#x27;s New?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://www.carblogindia.com/wp-content/uploads/2026/12/new-bajaj-pulsar-ns125-launch-specs-features-price.jpg</image:loc>
-      <image:title>2027 Bajaj Pulsar NS125 First Look - What All&#x27;s New?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/production-version-of-mahindra-vision-s-shows-panoramic-sunroof-a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:59:37+00:00</news:publication_date>
-      <news:title>Production Version Of Mahindra Vision S Shows Panoramic Sunroof And Alloy Wheel Design</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Mahindra_Vision_S_Panoramic_Sunroof_New_Alloy_Wheels_Revealed_Featured_17fe98985e.webp</image:loc>
-      <image:title>Production Version Of Mahindra Vision S Shows Panoramic Sunroof And Alloy Wheel Design</image:title>
     </image:image>
   </url>
 </urlset>

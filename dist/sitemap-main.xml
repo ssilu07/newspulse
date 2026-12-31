@@ -3,39 +3,59 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-31T13:56:10Z</lastmod>
+    <lastmod>2026-12-31T17:26:42Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-31T13:56:10Z</lastmod>
+    <lastmod>2026-12-31T17:26:42Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-31T13:56:10Z</lastmod>
+    <lastmod>2026-12-31T17:26:42Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-31T13:56:10Z</lastmod>
+    <lastmod>2026-12-31T17:26:42Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-31T13:56:10Z</lastmod>
+    <lastmod>2026-12-31T17:26:42Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-31T13:56:10Z</lastmod>
+    <lastmod>2026-12-31T17:26:42Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/break-traffic-rules-pay-more-insurance-premium-govt/</loc>
+    <lastmod>2026-12-31T15:51:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/govt_break_traffic_rules_pay_more_insurance_41412cdfa7.webp</image:loc>
+      <image:title>Break Traffic Rules, Pay More Insurance Premium: Govt</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/break-traffic-rules-pay-more-insurance-premium-govt/</loc>
+    <lastmod>2026-12-31T15:51:04+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/govt_break_traffic_rules_pay_more_insurance_41412cdfa7.webp</image:loc>
+      <image:title>Break Traffic Rules, Pay More Insurance Premium: Govt</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/next-gen-hyundai-creta-electric-spied-first-images/</loc>
@@ -3015,26 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/Norton_Motorcycles_Launch_India_26th_January_2027_Featured_d78ab72c1e.webp</image:loc>
       <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-sonet-crosses-6-lakh-sales-in-india-nearly-one-in-four-buyers/</loc>
-    <lastmod>2026-12-25T13:44:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kia_sonet_6_lakh_sold_in_india_featured_37f29dc647.webp</image:loc>
-      <image:title>Kia Sonet Crosses 6 Lakh Sales In India: Nearly One In Four Buyers Opt For Automatics</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-sonet-crosses-6-lakh-sales-in-india-nearly-one-in-four-buyers/</loc>
-    <lastmod>2026-12-25T13:44:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/kia_sonet_6_lakh_sold_in_india_featured_37f29dc647.webp</image:loc>
-      <image:title>Kia Sonet Crosses 6 Lakh Sales In India: Nearly One In Four Buyers Opt For Automatics</image:title>
     </image:image>
   </url>
 </urlset>
