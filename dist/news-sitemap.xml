@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/new-gen-mercedes-benz-glb-7-seater-suv-to-debut-in-india-in-feb/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:30:42+00:00</news:publication_date>
+      <news:title>New-Gen Mercedes-Benz GLB 7-Seater SUV To Debut In India In Feb</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mercedes_GLB_01_Rear.jpg</image:loc>
+      <image:title>New-Gen Mercedes-Benz GLB 7-Seater SUV To Debut In India In Feb</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-hyundais-with-3-different-fuels-coming-in-2027-ioniq-p-to-n/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:15:00+00:00</news:publication_date>
+      <news:title>3 New Hyundais With 3 Different Fuels Coming In 2027: Ioniq P To Next-Generation Creta</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_hyundai_3_powertrains_e5bee3df83.webp</image:loc>
+      <image:title>3 New Hyundais With 3 Different Fuels Coming In 2027: Ioniq P To Next-Generation Creta</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-adv-160-indias-first-e85-compliant-scooter-has-a-top-speed-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T01:45:00+00:00</news:publication_date>
+      <news:title>Honda ADV 160: India&#x27;s First E85 Compliant Scooter Has A Top Speed Of 120 kmph [Video]</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_adv_160_top_speed_b0e685bba8.webp</image:loc>
+      <image:title>Honda ADV 160: India&#x27;s First E85 Compliant Scooter Has A Top Speed Of 120 kmph [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renaults-five-big-car-launches-of-2027-starting-january/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T01:15:00+00:00</news:publication_date>
+      <news:title>Renault&#x27;s Five Big Car Launches Of 2027 Starting January</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_upcoming_renaults_india_456350c488.webp</image:loc>
+      <image:title>Renault&#x27;s Five Big Car Launches Of 2027 Starting January</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/how-byd-plans-to-sell-cars-at-prices-european-car-makers-simply-c/</loc>
     <news:news>
       <news:publication>
@@ -705,21 +765,6 @@
     <image:image>
       <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/byd-gods-eye-self-driving-tech-1.jpg</image:loc>
       <image:title>BYD Takes On Tesla FSD With Free Lifetime City Driving Assist In China</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-beacon-teased-again-soft-close-doors-frameless-windows-c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T02:30:19+00:00</news:publication_date>
-      <news:title>Mahindra Beacon Teased Again - Soft-Close Doors &amp; Frameless Windows Confirmed</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/BEacon_Three_Tiles_01_1400x800.jpg</image:loc>
-      <image:title>Mahindra Beacon Teased Again - Soft-Close Doors &amp; Frameless Windows Confirmed</image:title>
     </image:image>
   </url>
 </urlset>

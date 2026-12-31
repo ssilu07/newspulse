@@ -3,39 +3,119 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2026-12-30T23:47:48Z</lastmod>
+    <lastmod>2026-12-31T03:05:49Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2026-12-30T23:47:48Z</lastmod>
+    <lastmod>2026-12-31T03:05:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2026-12-30T23:47:48Z</lastmod>
+    <lastmod>2026-12-31T03:05:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2026-12-30T23:47:48Z</lastmod>
+    <lastmod>2026-12-31T03:05:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2026-12-30T23:47:48Z</lastmod>
+    <lastmod>2026-12-31T03:05:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2026-12-30T23:47:48Z</lastmod>
+    <lastmod>2026-12-31T03:05:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/new-gen-mercedes-benz-glb-7-seater-suv-to-debut-in-india-in-feb/</loc>
+    <lastmod>2026-12-31T02:30:42+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mercedes_GLB_01_Rear.jpg</image:loc>
+      <image:title>New-Gen Mercedes-Benz GLB 7-Seater SUV To Debut In India In Feb</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/new-gen-mercedes-benz-glb-7-seater-suv-to-debut-in-india-in-feb/</loc>
+    <lastmod>2026-12-31T02:30:42+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mercedes_GLB_01_Rear.jpg</image:loc>
+      <image:title>New-Gen Mercedes-Benz GLB 7-Seater SUV To Debut In India In Feb</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/3-new-hyundais-with-3-different-fuels-coming-in-2027-ioniq-p-to-n/</loc>
+    <lastmod>2026-12-31T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_hyundai_3_powertrains_e5bee3df83.webp</image:loc>
+      <image:title>3 New Hyundais With 3 Different Fuels Coming In 2027: Ioniq P To Next-Generation Creta</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/3-new-hyundais-with-3-different-fuels-coming-in-2027-ioniq-p-to-n/</loc>
+    <lastmod>2026-12-31T02:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/3_hyundai_3_powertrains_e5bee3df83.webp</image:loc>
+      <image:title>3 New Hyundais With 3 Different Fuels Coming In 2027: Ioniq P To Next-Generation Creta</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-adv-160-indias-first-e85-compliant-scooter-has-a-top-speed-/</loc>
+    <lastmod>2026-12-31T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_adv_160_top_speed_b0e685bba8.webp</image:loc>
+      <image:title>Honda ADV 160: India&#x27;s First E85 Compliant Scooter Has A Top Speed Of 120 kmph [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-adv-160-indias-first-e85-compliant-scooter-has-a-top-speed-/</loc>
+    <lastmod>2026-12-31T01:45:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/honda_adv_160_top_speed_b0e685bba8.webp</image:loc>
+      <image:title>Honda ADV 160: India&#x27;s First E85 Compliant Scooter Has A Top Speed Of 120 kmph [Video]</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/renaults-five-big-car-launches-of-2027-starting-january/</loc>
+    <lastmod>2026-12-31T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_upcoming_renaults_india_456350c488.webp</image:loc>
+      <image:title>Renault&#x27;s Five Big Car Launches Of 2027 Starting January</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/renaults-five-big-car-launches-of-2027-starting-january/</loc>
+    <lastmod>2026-12-31T01:15:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_upcoming_renaults_india_456350c488.webp</image:loc>
+      <image:title>Renault&#x27;s Five Big Car Launches Of 2027 Starting January</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/how-byd-plans-to-sell-cars-at-prices-european-car-makers-simply-c/</loc>
@@ -2955,86 +3035,6 @@
     <image:image>
       <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/Maruti-Suzuki-YMC-Rendered-2.jpg</image:loc>
       <image:title>6 Upcoming MPVs To Watch Out For In 2027 - Hybrid, EV, PHEV &amp; More</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tata-mulling-arena-nexa-style-showrooms-focus-on-retail-service/</loc>
-    <lastmod>2026-12-25T03:34:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/tata-cars-new-dealership-look.jpg</image:loc>
-      <image:title>Tata Mulling Arena-Nexa Style Showrooms - Focus On Retail, Service</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tata-mulling-arena-nexa-style-showrooms-focus-on-retail-service/</loc>
-    <lastmod>2026-12-25T03:34:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/tata-cars-new-dealership-look.jpg</image:loc>
-      <image:title>Tata Mulling Arena-Nexa Style Showrooms - Focus On Retail, Service</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/your-dashcam-is-worthless-without-this-paper-video/</loc>
-    <lastmod>2026-12-25T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/dashcam_certification_eed77da101.webp</image:loc>
-      <image:title>Your Dashcam Is Worthless Without This Paper [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/your-dashcam-is-worthless-without-this-paper-video/</loc>
-    <lastmod>2026-12-25T03:15:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/dashcam_certification_eed77da101.webp</image:loc>
-      <image:title>Your Dashcam Is Worthless Without This Paper [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/kia-sonet-achieves-6-lakh-sales-milestone-before-new-gen-launch/</loc>
-    <lastmod>2026-12-25T03:12:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2024/03/new-affordable-kia-sonet-sunroof-variants.jpg</image:loc>
-      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/kia-sonet-achieves-6-lakh-sales-milestone-before-new-gen-launch/</loc>
-    <lastmod>2026-12-25T03:12:33+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2024/03/new-affordable-kia-sonet-sunroof-variants.jpg</image:loc>
-      <image:title>First Clear Look: Kia Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/five-7-seat-suvs-launching-in-2-months-renault-boreal-to-mahindra/</loc>
-    <lastmod>2026-12-25T02:48:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_7_seat_suvs_launching_soon_featured_4a2ebffe57.webp</image:loc>
-      <image:title>Five 7 Seat SUVs Launching In 2 Months: Renault Boreal To Mahindra Beacon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/five-7-seat-suvs-launching-in-2-months-renault-boreal-to-mahindra/</loc>
-    <lastmod>2026-12-25T02:48:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_new_7_seat_suvs_launching_soon_featured_4a2ebffe57.webp</image:loc>
-      <image:title>Five 7 Seat SUVs Launching In 2 Months: Renault Boreal To Mahindra Beacon</image:title>
     </image:image>
   </url>
 </urlset>
