@@ -3,6 +3,21 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/maruti-suzuki-sales-drop-19-in-dec-annual-sales-hit-new-record/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:38:59+00:00</news:publication_date>
+      <news:title>Maruti Suzuki Sales Drop 19% In Dec, Annual Sales Hit New Record</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/06/Maruti-Victoris-11.jpg</image:loc>
+      <image:title>Maruti Suzuki Sales Drop 19% In Dec, Annual Sales Hit New Record</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/donald-trump-signs-law-to-keep-chinese-cars-out-of-the-us-for-15-/</loc>
     <news:news>
       <news:publication>
@@ -645,21 +660,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/5_upcoming_renaults_india_456350c488.webp</image:loc>
       <image:title>Renault&#x27;s Five Big Car Launches Of 2027 Starting January</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/how-byd-plans-to-sell-cars-at-prices-european-car-makers-simply-c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:05:00+00:00</news:publication_date>
-      <news:title>The Truth Revealed: How BYD Plans To Sell Cars At Prices European Car Makers Simply Can&#x27;t Match Even In Europe</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/byd_price_gameplan_for_europe_8f6508504b.webp</image:loc>
-      <image:title>The Truth Revealed: How BYD Plans To Sell Cars At Prices European Car Makers Simply Can&#x27;t Match Even In Europe</image:title>
     </image:image>
   </url>
 </urlset>
