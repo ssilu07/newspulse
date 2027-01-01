@@ -3,39 +3,239 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://newsseconds.com/</loc>
-    <lastmod>2027-01-01T09:58:27Z</lastmod>
+    <lastmod>2027-01-01T14:34:08Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/about/</loc>
-    <lastmod>2027-01-01T09:58:27Z</lastmod>
+    <lastmod>2027-01-01T14:34:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/editorial-policy/</loc>
-    <lastmod>2027-01-01T09:58:27Z</lastmod>
+    <lastmod>2027-01-01T14:34:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/privacy/</loc>
-    <lastmod>2027-01-01T09:58:27Z</lastmod>
+    <lastmod>2027-01-01T14:34:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/terms/</loc>
-    <lastmod>2027-01-01T09:58:27Z</lastmod>
+    <lastmod>2027-01-01T14:34:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://newsseconds.com/contact/</loc>
-    <lastmod>2027-01-01T09:58:27Z</lastmod>
+    <lastmod>2027-01-01T14:34:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/donald-trump-signs-law-to-keep-chinese-cars-out-of-the-us-for-15-/</loc>
+    <lastmod>2027-01-01T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/america_bans_chinese_cars_88ab951030.webp</image:loc>
+      <image:title>Donald Trump Signs Law To Keep Chinese Cars Out Of The US For 15 Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/donald-trump-signs-law-to-keep-chinese-cars-out-of-the-us-for-15-/</loc>
+    <lastmod>2027-01-01T13:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/america_bans_chinese_cars_88ab951030.webp</image:loc>
+      <image:title>Donald Trump Signs Law To Keep Chinese Cars Out Of The US For 15 Years</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-beacon-digital-orvms-spied-up-close-19-inch-alloys/</loc>
+    <lastmod>2027-01-01T12:11:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2027/01/new-mahindra-beacon-electric-flagship-suv-spied-up-close-cover.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/mahindra-beacon-digital-orvms-spied-up-close-19-inch-alloys/</loc>
+    <lastmod>2027-01-01T12:11:33+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2027/01/new-mahindra-beacon-electric-flagship-suv-spied-up-close-cover.jpg</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/cng-now-cheaper-than-private-dc-charging-as-ev-fast-charging-sees/</loc>
+    <lastmod>2027-01-01T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/ev_vs_cng_64b9eb3f8e.webp</image:loc>
+      <image:title>CNG Now Cheaper Than Private DC Charging As EV Fast Charging Sees BIG New Year Price Hike</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/cng-now-cheaper-than-private-dc-charging-as-ev-fast-charging-sees/</loc>
+    <lastmod>2027-01-01T12:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/ev_vs_cng_64b9eb3f8e.webp</image:loc>
+      <image:title>CNG Now Cheaper Than Private DC Charging As EV Fast Charging Sees BIG New Year Price Hike</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/toyota-india-sales-dec-2026-nears-35k-annual-sales-359-lakh/</loc>
+    <lastmod>2027-01-01T11:56:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Toyota-Innova-Hycross-Facelift-E85-Flex-Fuel-Hybrid-Launch-Price-Rs-19.99-L-1.jpg</image:loc>
+      <image:title>Toyota India Sales Dec 2026 Nears 35k</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/toyota-india-sales-dec-2026-nears-35k-annual-sales-359-lakh/</loc>
+    <lastmod>2027-01-01T11:56:43+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/Toyota-Innova-Hycross-Facelift-E85-Flex-Fuel-Hybrid-Launch-Price-Rs-19.99-L-1.jpg</image:loc>
+      <image:title>Toyota India Sales Dec 2026 Nears 35k</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/hero-motocorp-sales-dec-2026-up-19-to-545-lakh-units-vida-ev-sale/</loc>
+    <lastmod>2027-01-01T11:34:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2025/07/hero-vida-vx2-first-ride-review-.jpg</image:loc>
+      <image:title>Hero MotoCorp Sales Dec 2026 Up 19% To 5.45 Lakh Units - Vida EV Sales Jump 133%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/hero-motocorp-sales-dec-2026-up-19-to-545-lakh-units-vida-ev-sale/</loc>
+    <lastmod>2027-01-01T11:34:24+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2025/07/hero-vida-vx2-first-ride-review-.jpg</image:loc>
+      <image:title>Hero MotoCorp Sales Dec 2026 Up 19% To 5.45 Lakh Units - Vida EV Sales Jump 133%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/royal-enfield-tripper-navigation-accessory-launched-for-intercept/</loc>
+    <lastmod>2027-01-01T11:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/interceptor_continental_gt_get_tripper_navigation_0127d08557.webp</image:loc>
+      <image:title>Royal Enfield Tripper Navigation Accessory Launched For Interceptor 650 And Continental GT 650</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/royal-enfield-tripper-navigation-accessory-launched-for-intercept/</loc>
+    <lastmod>2027-01-01T11:05:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/interceptor_continental_gt_get_tripper_navigation_0127d08557.webp</image:loc>
+      <image:title>Royal Enfield Tripper Navigation Accessory Launched For Interceptor 650 And Continental GT 650</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/honda-car-sales-dec-2026-up-842-alpha-electric-suv-gets-encouragi/</loc>
+    <lastmod>2027-01-01T11:00:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/honda-alpha-electric-suv-launch-india-price-53.jpg</image:loc>
+      <image:title>Honda Car Sales Dec 2026 Up 8.42%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/honda-car-sales-dec-2026-up-842-alpha-electric-suv-gets-encouragi/</loc>
+    <lastmod>2027-01-01T11:00:06+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/honda-alpha-electric-suv-launch-india-price-53.jpg</image:loc>
+      <image:title>Honda Car Sales Dec 2026 Up 8.42%</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/ather-new-plant-trial-production-starts-with-konarc/</loc>
+    <lastmod>2027-01-01T10:27:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2027/01/ather-new-plant-trial-production-starts.jpg</image:loc>
+      <image:title>Ather New Plant Trial Production Starts With Konarc</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/ather-new-plant-trial-production-starts-with-konarc/</loc>
+    <lastmod>2027-01-01T10:27:36+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2027/01/ather-new-plant-trial-production-starts.jpg</image:loc>
+      <image:title>Ather New Plant Trial Production Starts With Konarc</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/triumph-bonneville-t40-to-get-tubeless-tyres-in-india-in-2027/</loc>
+    <lastmod>2027-01-01T10:27:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/triumph_t40_to_get_tubeless_tyres_5f926f53f9.webp</image:loc>
+      <image:title>Triumph Bonneville T40 To Get Tubeless Tyres In India In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/triumph-bonneville-t40-to-get-tubeless-tyres-in-india-in-2027/</loc>
+    <lastmod>2027-01-01T10:27:15+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/triumph_t40_to_get_tubeless_tyres_5f926f53f9.webp</image:loc>
+      <image:title>Triumph Bonneville T40 To Get Tubeless Tyres In India In 2027</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-car-sales-dec-2026-up-17-nexon-punch-cross-23-lakh-each-in-2/</loc>
+    <lastmod>2027-01-01T10:19:58+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/tata-punch-8-lakh-sales-milestone-achieved.jpg</image:loc>
+      <image:title>Tata Car Sales Dec 2026 Up 17% - Nexon, Punch Cross 2.3 Lakh Each In 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/stories/tata-car-sales-dec-2026-up-17-nexon-punch-cross-23-lakh-each-in-2/</loc>
+    <lastmod>2027-01-01T10:19:58+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/08/tata-punch-8-lakh-sales-milestone-achieved.jpg</image:loc>
+      <image:title>Tata Car Sales Dec 2026 Up 17% - Nexon, Punch Cross 2.3 Lakh Each In 2026</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://newsseconds.com/news/skoda-records-its-highest-ever-sales-in-2026-with-77172-units/</loc>
@@ -2835,206 +3035,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/india_only_flex_fuel_cars_11fd9bae46.webp</image:loc>
       <image:title>The Only Ethanol Proof Petrol Cars You Can Buy In India Today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-ev-can-slow-down-for-potholes-says-anand-mahindra-in-new/</loc>
-    <lastmod>2026-12-26T12:34:27+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-automatic-pothole.jpg</image:loc>
-      <image:title>Mahindra EV Can Slow Down For Potholes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-ev-can-slow-down-for-potholes-says-anand-mahindra-in-new/</loc>
-    <lastmod>2026-12-26T12:34:27+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-automatic-pothole.jpg</image:loc>
-      <image:title>Mahindra EV Can Slow Down For Potholes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-upcoming-royal-enfield-motorcycles-in-2027-continental-gt-750-t/</loc>
-    <lastmod>2026-12-26T11:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_upcoming_royal_enfield_bikes_be9c11505c.webp</image:loc>
-      <image:title>5 Upcoming Royal Enfield Motorcycles In 2027: Continental GT 750 To Flying Flea S6</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-upcoming-royal-enfield-motorcycles-in-2027-continental-gt-750-t/</loc>
-    <lastmod>2026-12-26T11:42:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_upcoming_royal_enfield_bikes_be9c11505c.webp</image:loc>
-      <image:title>5 Upcoming Royal Enfield Motorcycles In 2027: Continental GT 750 To Flying Flea S6</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/tvs-norton-bikes-to-officially-launch-in-india-next-month-3-model/</loc>
-    <lastmod>2026-12-26T10:00:01+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/07/Norton-Atlas-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/tvs-norton-bikes-to-officially-launch-in-india-next-month-3-model/</loc>
-    <lastmod>2026-12-26T10:00:01+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/07/Norton-Atlas-1.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-chery-suv-patented-in-india-likely-to-be-based-on-tivoli/</loc>
-    <lastmod>2026-12-26T09:34:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tivoli-based-chery-suv-patented-in-india-7.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/new-chery-suv-patented-in-india-likely-to-be-based-on-tivoli/</loc>
-    <lastmod>2026-12-26T09:34:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/tivoli-based-chery-suv-patented-in-india-7.jpg</image:loc>
-      <image:title>First Clear Look: Upcoming SUV Leaked With Major Design Upgrades Inside &amp; Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/5-all-new-bike-launches-to-watch-out-for-in-the-new-year/</loc>
-    <lastmod>2026-12-26T08:30:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/BMW-F-450-RR-2.jpg</image:loc>
-      <image:title>5+ All-New Bike Launches To Watch Out For In The New Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/5-all-new-bike-launches-to-watch-out-for-in-the-new-year/</loc>
-    <lastmod>2026-12-26T08:30:07+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/10/BMW-F-450-RR-2.jpg</image:loc>
-      <image:title>5+ All-New Bike Launches To Watch Out For In The New Year</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/mahindra-beacon-flagship-electric-suv-what-it-will-look-like/</loc>
-    <lastmod>2026-12-26T08:29:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_design_unmasked_8dc18f1da0.webp</image:loc>
-      <image:title>Mahindra Beacon Flagship Electric SUV: What It Will Look Like</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/mahindra-beacon-flagship-electric-suv-what-it-will-look-like/</loc>
-    <lastmod>2026-12-26T08:29:34+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/mahindra_beacon_design_unmasked_8dc18f1da0.webp</image:loc>
-      <image:title>Mahindra Beacon Flagship Electric SUV: What It Will Look Like</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/4-upcoming-kia-cars-of-2027-carnival-hybrid-to-all-new-sonet/</loc>
-    <lastmod>2026-12-26T07:29:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Kia_4_New_Cars_2027_Featured_bf989a26a1.webp</image:loc>
-      <image:title>4 Upcoming Kia Cars Of 2027: Carnival Hybrid To All New Sonet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/4-upcoming-kia-cars-of-2027-carnival-hybrid-to-all-new-sonet/</loc>
-    <lastmod>2026-12-26T07:29:26+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Kia_4_New_Cars_2027_Featured_bf989a26a1.webp</image:loc>
-      <image:title>4 Upcoming Kia Cars Of 2027: Carnival Hybrid To All New Sonet</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/maruti-samurai-ymc-7-seat-electric-car-fresh-renders-out/</loc>
-    <lastmod>2026-12-26T06:27:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_ymc_samurai_render_457ac006d0.webp</image:loc>
-      <image:title>Maruti Samurai (YMC) 7-Seat Electric Car: Fresh Renders Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/maruti-samurai-ymc-7-seat-electric-car-fresh-renders-out/</loc>
-    <lastmod>2026-12-26T06:27:44+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/maruti_ymc_samurai_render_457ac006d0.webp</image:loc>
-      <image:title>Maruti Samurai (YMC) 7-Seat Electric Car: Fresh Renders Out</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/top-20-cng-cars-nov-2026-ertiga-brezza-nexon-aura-exter-clavis-vi/</loc>
-    <lastmod>2026-12-26T06:09:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/maruti-ertiga-cng-sales-new.jpeg</image:loc>
-      <image:title>Top 20 CNG Cars Nov 2026 - Ertiga, Brezza, Nexon, Aura, Exter, Clavis, Vitara, Aeris, XUV 3XO</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/top-20-cng-cars-nov-2026-ertiga-brezza-nexon-aura-exter-clavis-vi/</loc>
-    <lastmod>2026-12-26T06:09:57+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/11/maruti-ertiga-cng-sales-new.jpeg</image:loc>
-      <image:title>Top 20 CNG Cars Nov 2026 - Ertiga, Brezza, Nexon, Aura, Exter, Clavis, Vitara, Aeris, XUV 3XO</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny/</loc>
-    <lastmod>2026-12-26T06:06:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg</image:loc>
-      <image:title>2027 Maruti Car Launches - Fronx, WagonR, YMC, Y43, G Vitara, Jimny</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/stories/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny/</loc>
-    <lastmod>2026-12-26T06:06:20+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg</image:loc>
-      <image:title>2027 Maruti Car Launches - Fronx, WagonR, YMC, Y43, G Vitara, Jimny</image:title>
     </image:image>
   </url>
 </urlset>
