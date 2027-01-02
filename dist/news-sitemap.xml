@@ -3,6 +3,51 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/5-new-mahindra-xuv-7xo-challengers-coming-soon-7-seat-nissan-tekt/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:19:52+00:00</news:publication_date>
+      <news:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/5_Mahindra_XUV_7_XO_Rivals_Launching_Soon_Featured_9aab846973.webp</image:loc>
+      <image:title>First Clear Look: Mahindra Leaked With Major Design Upgrades Inside &amp; Out</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tata-motors-sells-more-electric-cars-than-mahindra-jsw-mg-combine/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:05:13+00:00</news:publication_date>
+      <news:title>Tata Motors Sells More Electric Cars Than Mahindra, JSW-MG Combined In December 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/tata_motors_sells_more_electric_cars_than_mahindra_jsw_mg_combined_featured_2d8ad15f51.webp</image:loc>
+      <image:title>Tata Motors Sells More Electric Cars Than Mahindra, JSW-MG Combined In December 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/mahindra-be6-xev-9s-electric-suvs-get-up-to-rs-90000-costlier/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T15:52:03+00:00</news:publication_date>
+      <news:title>Mahindra BE6, XEV 9S Electric SUVs Get Up To Rs. 90,000 Costlier</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/Mahindra_BE_6_Sporteq_XEV_9s_Price_Hike_Featured_42f8a58050.webp</image:loc>
+      <image:title>Mahindra BE6, XEV 9S Electric SUVs Get Up To Rs. 90,000 Costlier</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/vinfasts-most-affordable-electric-car-launching-this-year-as-tata/</loc>
     <news:news>
       <news:publication>
@@ -690,36 +735,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/3_New_Hatchbacks_Launching_2027_Featured_0ef7388462.webp</image:loc>
       <image:title>3 New Hatchbacks Launching Next Year: All You Need To Know</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/break-traffic-rules-pay-more-insurance-premium-govt/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:51:04+00:00</news:publication_date>
-      <news:title>Break Traffic Rules, Pay More Insurance Premium: Govt</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/govt_break_traffic_rules_pay_more_insurance_41412cdfa7.webp</image:loc>
-      <image:title>Break Traffic Rules, Pay More Insurance Premium: Govt</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/next-gen-hyundai-creta-electric-spied-first-images/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:51:23+00:00</news:publication_date>
-      <news:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/Next_Gen_Hyundai_Creta_EV_Spotted_Featured_67e493df9b.webp</image:loc>
-      <image:title>First Clear Look: Hyundai Leaked With Major Design Upgrades Inside &amp; Out</image:title>
     </image:image>
   </url>
 </urlset>
