@@ -3,6 +3,66 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newsseconds.com/news/tata-motors-sells-78-lakh-cars-in-2026-ev-sales-cross-15-lakh-uni/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:51:11+00:00</news:publication_date>
+      <news:title>Tata Motors Sells 7.8 Lakh Cars In 2026, EV Sales Cross 1.5 Lakh Units</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/08/Tata-Nexon-Camo-5.jpg</image:loc>
+      <image:title>Tata Motors Sells 7.8 Lakh Cars In 2026, EV Sales Cross 1.5 Lakh Units</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/jsw-mg-motor-gets-past-10000-monthly-unit-sales-for-the-first-tim/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:30:13+00:00</news:publication_date>
+      <news:title>JSW MG Motor Gets Past 10,000 Monthly Unit Sales For The First Time</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/MG_M9_1400x800.jpg</image:loc>
+      <image:title>JSW MG Motor Gets Past 10,000 Monthly Unit Sales For The First Time</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/4-new-renaults-with-4-new-powertrains-launching-this-year-triber-/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:26:00+00:00</news:publication_date>
+      <news:title>4 New Renaults With 4 New Powertrains Launching This Year: Triber Turbo CNG To Bridger EV</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://cdn.cartoq.com/photos/4_new_renaults_4_new_powertrains_235f991602.webp</image:loc>
+      <image:title>4 New Renaults With 4 New Powertrains Launching This Year: Triber Turbo CNG To Bridger EV</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://newsseconds.com/news/tvs-motor-crosses-6-lakh-monthly-sales-in-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>News Seconds</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T01:30:07+00:00</news:publication_date>
+      <news:title>TVS Motor Crosses 6 Lakh Monthly Sales In December 2026</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/09/2026-tvs-apache-rtr-160-4v-200-4v-310-1.jpg</image:loc>
+      <image:title>TVS Motor Crosses 6 Lakh Monthly Sales In December 2026</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newsseconds.com/news/maruti-suzuki-sales-drop-19-in-dec-annual-sales-hit-new-record/</loc>
     <news:news>
       <news:publication>
@@ -600,66 +660,6 @@
     <image:image>
       <image:loc>https://cdn.cartoq.com/photos/farm_waste_to_fuel_cars_bio_cng_c9b7841fdc.webp</image:loc>
       <image:title>Gadkari Wants 3,000 Bio-CNG Projects: Farm Waste To Fuel Future Cars</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/new-gen-mercedes-benz-glb-7-seater-suv-to-debut-in-india-in-feb/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:30:42+00:00</news:publication_date>
-      <news:title>New-Gen Mercedes-Benz GLB 7-Seater SUV To Debut In India In Feb</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://gaadiwaadi.com/wp-content/uploads/2026/12/Mercedes_GLB_01_Rear.jpg</image:loc>
-      <image:title>New-Gen Mercedes-Benz GLB 7-Seater SUV To Debut In India In Feb</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/3-new-hyundais-with-3-different-fuels-coming-in-2027-ioniq-p-to-n/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:15:00+00:00</news:publication_date>
-      <news:title>3 New Hyundais With 3 Different Fuels Coming In 2027: Ioniq P To Next-Generation Creta</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/3_hyundai_3_powertrains_e5bee3df83.webp</image:loc>
-      <image:title>3 New Hyundais With 3 Different Fuels Coming In 2027: Ioniq P To Next-Generation Creta</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/honda-adv-160-indias-first-e85-compliant-scooter-has-a-top-speed-/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T01:45:00+00:00</news:publication_date>
-      <news:title>Honda ADV 160: India&#x27;s First E85 Compliant Scooter Has A Top Speed Of 120 kmph [Video]</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/honda_adv_160_top_speed_b0e685bba8.webp</image:loc>
-      <image:title>Honda ADV 160: India&#x27;s First E85 Compliant Scooter Has A Top Speed Of 120 kmph [Video]</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://newsseconds.com/news/renaults-five-big-car-launches-of-2027-starting-january/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>News Seconds</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T01:15:00+00:00</news:publication_date>
-      <news:title>Renault&#x27;s Five Big Car Launches Of 2027 Starting January</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://cdn.cartoq.com/photos/5_upcoming_renaults_india_456350c488.webp</image:loc>
-      <image:title>Renault&#x27;s Five Big Car Launches Of 2027 Starting January</image:title>
     </image:image>
   </url>
 </urlset>
